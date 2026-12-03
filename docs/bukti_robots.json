@@ -1,0 +1,11 @@
+{
+  "robots_url": "https://en.wikipedia.org/robots.txt",
+  "target_url": "https://en.wikipedia.org/wiki/List_of_regencies_and_cities_in_Bali",
+  "user_agent": "INSTIKI-UTS-DAM",
+  "kontak_kampus_digunakan": true,
+  "can_fetch": true,
+  "crawl_delay": null,
+  "jeda_digunakan": 6,
+  "status_code": 200,
+  "tanggal_akses": "2026-12-04T05:23:11.688128+08:00"
+}

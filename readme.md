@@ -1,4 +1,4 @@
-# UTS Data Aqcuisition & Management
+# UTS Data Aqcuisition & Management (REVISI)
 
 ## Profil Mahasiswa
 | **Name**   | **Value**                            |
@@ -9,142 +9,183 @@
 | Jurusan | Informatika Manajemen Data Analis |
 
 
-## Sumber Data
-| Sumber | Judul | URL| Waktu Akses |
-| :---: | --- | --- | :---: | 
-| Kaggle | Bali Tourist Destinations (1000+ Places) - 2026 | https://www.kaggle.com/datasets/bertnardomariouskono/bali-tourist-destinations | 26 November 2026 |
-| Portal Data KKP | Jumlah Kawasan Wisata Bahari yang dikelola oleh Kementerian Kelautan dan Perikanan | https://portaldata.kkp.go.id/api/portal/list_kawasan_bahari | 26 November 2026 |
-| Satu Data Indonesia | Pencarian Dataset dengan Keyword "Budaya" | https://data.go.id/dataset?q=budaya | 26 November 2026 |
+## 1. Deskripsi Project
 
-## Data Ethics Checklist
-| Aspek | Status (Ya/Tidak/NA) |
-| :--- | :---: |
-| Sumber data dan URL dicantumkan | YA |
-| Lisensi data diperiksa dan dicatat | YA |
-| robots.txt / Terms of Service diperiksa | YA |
-| Kolom PII diidentifikasi | TIDAK |
-| PII dihapus, di-mask, atau di-pseudonimisasi | NA |
-| Prinsip minimalisasi data diterapkan | YA |
-| Potensi bias sampel dianalisis | NA |
-| Tujuan penggunaan data dinyatakan eksplisit | NA |
-| Rencana retensi dan penghapusan data ada | NA |
+Project ini mengintegrasikan data destinasi wisata Bali dengan data ketinggian lokasi dan karakteristik administratif wilayah. Akuisisi data menggunakan tiga metode, yaitu download manual dataset terbuka, REST API, dan web scraping.
 
-## Data Provenance Notes
-### Berkas
-#### A. Informasi Sumber Data
-| Komponen           | Keterangan                                                              |
-| :----------------- | :---------------------------------------------------------------------- |
-| Nama sumber        | Kaggel                                                                  |
-| Website            | https://www.kaggle.com                                                  |
-| Halaman Target     | https://www.kaggle.com/datasets/martinsambulare/indonesia-tourism-and-financial-economic                         |
-| Format Data | CSV                                                             |
-| Bahasa pemrograman | Python 3.11                                                             |
-| Library            | `Pandas`, `OS`, `Datetime` |
-| Format output      | CSV                                                                     |
-| Jenis Data      | `Terstruktur`                                                                     |
+Tujuan project ini adalah menghasilkan dataset terintegrasi yang dapat digunakan untuk menganalisis distribusi destinasi wisata berdasarkan lokasi geografis, elevasi, dan karakteristik kabupaten/kota di Bali.
 
-#### B. Informasi yang dikumpulkan
-| Nama kolom | Keterangan |
-| :--- | :--- |
-| `id_tempat` | ID unik tempat wisata |
-| `nama_tempat_wisata` | Nama tempat wisata |
-| `kategori` | Kategori atau jenis tempat wisata |
-| `kecamatan` | Nama kecamatan lokasi tempat wisata |
-| `kabupaten_kota` | Nama kabupaten atau kota lokasi tempat wisata |
-| `rating` | Skor rating rata-rata tempat wisata |
-| `jumlah_rating` | Total jumlah pengguna yang memberikan rating |
-| `latitude` | Koordinat garis lintang lokasi tempat wisata |
-| `longitude` | Koordinat garis bujur lokasi tempat wisata |
-| `link_google_maps` | Tautan menuju lokasi tempat wisata di Google Maps |
-| `link_gambar` | Tautan gambar tempat wisata |
+## 2. Sumber Data
 
-#### C. Tahapan pengumpulan data
-| No | Tahapan | Deskripsi |
-| :--- | :--- | :--- |
-| 1 | Impor library | Mengimpor library `pandas`, `os`, dan `datetime` untuk kebutuhan pengolahan data serta pengelolaan file. |
-| 2 | Pembacaan dataset | Memuat dataset mentah dari file `bali_tourist_destination.csv` pada direktori `../data/raw/` ke dalam DataFrame menggunakan Pandas. |
-| 3 | Pemeriksaan struktur data | Memeriksa daftar nama kolom dan dimensi awal dataset yang terdiri dari 1.452 baris dan 11 kolom. |
-| 4 | Seleksi kolom | Menghapus kolom `id_tempat` dan `link_gambar` yang tidak digunakan sehingga menyisakan 9 kolom utama. |
-| 5 | Penyimpanan dataset | Menyimpan hasil akhir pengolahan data ke dalam format CSV dengan penamaan file berbasis waktu (*timestamp*) di direktori `../data/process/`. |
+| Sumber | Data | Metode |
+|---|---|---|
+| [Kaggle](https://www.kaggle.com/datasets/bertnardomariouskono/bali-tourist-destinations) | Bali Tourist Destinations | Download manual CSV |
+| [Open-Meteo Elevation API](https://open-meteo.com/en/docs/elevation-api) | Ketinggian lokasi destinasi dalam meter | REST API |
+| [Wikipedia](https://en.wikipedia.org/wiki/List_of_regencies_and_cities_in_Bali) | Kabupaten/kota, luas wilayah, penduduk, dan jumlah kecamatan | Web scraping |
 
+Dataset Kaggle tetap digunakan sebagai dataset utama. Data elevasi dan data wilayah berfungsi sebagai sumber tambahan untuk penggabungan. Data penduduk Wikipedia merujuk pada periode Juni 2022, sesuai tabel yang direncanakan sebagai sumber scraping.
 
+## 3. Teknologi yang Digunakan
 
-### REST API
-#### A. Informasi Sumber Data
+- Python
+- Jupyter Notebook
+- Pandas
+- Requests
+- BeautifulSoup4
+- Lxml
+- Matplotlib
+- Hashlib dan urllib.robotparser
 
-| Komponen | Keterangan |
-| :--- | :--- |
-| Nama sumber | REST API Wisata Bahari Indonesia |
-| Website | Mengacu pada variabel lingkungan `URL_API` |
-| Halaman Target | Endpoint REST API (`URL_API`) dengan parameter `limit=200` |
-| Format Data | JSON (respons REST API) |
-| Bahasa pemrograman | Python 3.11 (3.11.4) |
-| Library | `Requests`, `Pandas`, `JSON`, `OS`, `Datetime` |
-| Format output | CSV |
-| Jenis Data | `Semi Terstruktur` |
+## 4. Struktur Project
 
-#### B. Informasi yang dikumpulkan
+Struktur berikut menunjukkan target susunan project setelah seluruh tahapan revisi dijalankan.
 
-| Nama kolom | Keterangan |
-| :--- | :--- |
-| `id` | ID unik data kelompok pengelola wisata bahari |
-| `tahun` | Tahun pembentukan atau pencatatan data kelompok pengelola |
-| `provinsi` | Nama provinsi lokasi wisata bahari |
-| `id_prov` | Kode ID wilayah provinsi |
-| `kabupaten` | Nama kabupaten atau kota lokasi wisata bahari |
-| `id_kab` | Kode ID wilayah kabupaten atau kota |
-| `kecamatan` | Nama kecamatan lokasi wisata bahari |
-| `id_kec` | Kode ID wilayah kecamatan |
-| `desa` | Nama desa atau kelurahan lokasi wisata bahari |
-| `id_desa` | Kode ID wilayah desa atau kelurahan |
-| `kelompok_pengelola` | Nama kelompok masyarakat atau lembaga pengelola wisata bahari |
-| `lat` | Koordinat lokasi (tercatat nilai garis bujur pada respons API) |
-| `long` | Koordinat lokasi (tercatat nilai garis lintang pada respons API) |
-| `created_on` | Waktu (*timestamp*) pembuatan rekaman data pada sistem |
-| `created_by` | Identitas pembuat rekaman data pada sistem |
-| `updated_on` | Waktu (*timestamp*) pembaruan terakhir rekaman data |
-| `updated_by` | Identitas pengguna yang terakhir memperbarui rekaman data |
+```text
+uts_dam/
+├── data/
+│   ├── raw/
+│   │   ├── bali_tourist_destination.csv
+│   │   ├── elevation_001.json
+│   │   ├── ...
+│   │   ├── wikipedia_bali.html
+│   │   └── wikipedia_robots.txt
+│   ├── interim/
+│   │   ├── destinasi_clean.csv
+│   │   ├── elevation.csv
+│   │   └── wilayah_bali.csv
+│   └── processed/
+│       ├── destinasi_wisata_bali_final.csv
+│       └── ringkasan_wilayah.csv
+├── docs/
+│   ├── provenance.csv
+│   ├── data_ethics_checklist.md
+│   ├── bukti_lisensi_kaggle.png
+│   ├── bukti_pii.json
+│   ├── bukti_robots.json
+│   ├── request_log.csv
+│   ├── validasi_merge.csv
+│   ├── validasi_integritas.csv
+│   └── metadata.json
+├── uts_dam_revisi.ipynb
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
-#### C. Tahapan pengumpulan data
+## 5. Tahapan Pengerjaan
 
-| No | Tahapan | Deskripsi |
-| :--- | :--- | :--- |
-| 1 | Impor library | Mengimpor library `requests`, `pandas`, `json`, `os`, dan `datetime` untuk kebutuhan pengambilan data API, pengolahan JSON/DataFrame, serta pengelolaan file. |
-| 2 | Pengambilan data API | Mengambil URL endpoint dari environment variable `URL_API`, mengirim permintaan HTTP `GET` dengan parameter `limit=200` dan *timeout* 30 detik, memvalidasi status respons (`200 OK`), serta memetakannya ke format JSON. |
-| 3 | Konversi & penyimpanan data mentah | Mengekstrak array `"data"` dari respons JSON menjadi DataFrame Pandas (`df`) dan menyimpannya ke direktori `../data/raw/` dengan penamaan `wisata_bahari_indonesia_<DD-MM-YYYY_HH-MM>.csv`. |
-| 4 | Pemeriksaan struktur data | Memeriksa daftar nama kolom (17 kolom), dimensi dataset (`141` baris dan `17` kolom), serta membandingkan jumlah data dengan nilai `total_count` dari respons API (`141` data). |
-| 5 | Seleksi kolom & pengurutan data | Menghapus 4 kolom metadata (`created_on`, `created_by`, `updated_on`, dan `updated_by`) sehingga menyisakan 13 kolom utama (`df_cropped`), serta membuat versi data yang diurutkan berdasarkan kolom `tahun` secara menaik/terlama (`df_order_by_year_old`). |
-| 6 | Penyimpanan dataset hasil olahan | Menyimpan dua file hasil pengolahan ke format CSV berbasis waktu (*timestamp*) di direktori `../data/process/`, yaitu `wisata_bahari_indonesia_<DD-MM-YYYY_HH-MM>.csv` dan `wisata_bahari_indonesia_order-by-year_<DD-MM-YYYY_HH-MM>.csv`. |
+### Soal 1: Pembacaan dan Identifikasi Dataset
 
+Dataset CSV dibaca menggunakan Pandas dengan parameter pembacaan yang disesuaikan dengan format berkas. Identifikasi meliputi jumlah baris dan kolom, tipe data, satuan, missing value, cakupan wilayah dan waktu, serta ukuran berkas.
 
+Estimasi kebutuhan storage selama satu tahun dihitung menggunakan rumus:
 
-### Web Scrapping
-#### A. Informasi Sumber Data
-| Komponen           | Keterangan                                                              |
-| :----------------- | :---------------------------------------------------------------------- |
-| Nama sumber        | Portal Satu Data Indonesia                                              |
-| Website            | https://data.go.id/                                                     |
-| Halaman Target     | https://data.go.id/dataset?q=budaya&perPage=100                         |
-| Format Data | HTML                                                             |
-| Bahasa pemrograman | Python 3.11                                                             |
-| Library            | `Requests`, `BeautifulSoup`, `Pandas`, `OS`, `Datetime`, `RobotFileParser`, `URLJoin` |
-| Format output      | CSV                                                                     |
-| Jenis Data      | `Tidak Terstruktur`                                                                     |
+```text
+Storage tahunan = ukuran berkas × 12 × 1.30
+```
 
-#### B. Informasi yang dikumpulkan
-| Nama kolom | Sumber HTML | Keterangan |
-| :--- | :--- | :--- |
-| `judul_dataset` | Tag `<h3>` | Judul dataset |
-| `deskripsi` | `<div class="text-muted-foreground">` | Deskripsi dataset |
-| `url_dataset` | Atribut `href` pada `<a>` | Tautan menuju halaman dataset |
+Perhitungan mengasumsikan satu pembaruan dataset setiap bulan dengan ukuran yang sama dan cadangan penyimpanan sebesar 30%.
 
-#### C. Tahapan pengumpulan data
-| No | Tahapan | Deskripsi |
-| :--- | :--- | :--- |
-| 1 | Pemeriksaan sumber | Membaca `robots.txt` dan memeriksa aturan crawling sebelum mengakses halaman target. |
-| 2 | Pengambilan HTML | Menggunakan Requests untuk mengirim HTTP GET request ke halaman pencarian dataset budaya. |
-| 3 | Parsing HTML | Menggunakan BeautifulSoup dengan parser `lxml` untuk membaca struktur HTML. |
-| 4 | Ekstraksi informasi | Mengambil judul dari tag `<h3>`, deskripsi dari class `text-muted-foreground`, dan URL dari atribut `href`. |
-| 5 | Pembentukan DataFrame | Menggabungkan hasil ekstraksi menjadi DataFrame menggunakan Pandas. |
-| 6 | Pembersihan data | Menghapus duplikasi berdasarkan URL dataset dan memeriksa kelengkapan kolom. |
-| 7 | Penyimpanan | Menyimpan hasil akhir dalam format CSV untuk proses pengolahan selanjutnya. |
+### Soal 2: Data Ethics
+
+Pemeriksaan etika data meliputi lisensi, ketentuan portal, PII, quasi-identifier, minimalisasi data, tujuan penggunaan, potensi bias, kepatuhan akses, dan retensi data. Hasil pemeriksaan didokumentasikan dalam Data Ethics Checklist sembilan butir beserta bukti pendukung.
+
+### Soal 3: Akuisisi REST API
+
+Open-Meteo Elevation API digunakan untuk mendapatkan ketinggian lokasi berdasarkan latitude dan longitude destinasi wisata. Request dilakukan secara bertahap dengan timeout, jeda antar-request, penanganan status HTTP, dan retry. Respons JSON asli disimpan dalam folder `data/raw/`, kemudian dinormalisasi menjadi tabel dengan target minimal 30 baris.
+
+Endpoint:
+
+```text
+https://api.open-meteo.com/v1/elevation
+```
+
+### Soal 4: Web Scraping
+
+Scraping dilakukan pada halaman Wikipedia yang memuat tabel kabupaten dan kota di Bali. Sebelum mengakses halaman target, notebook memeriksa [robots.txt](https://en.wikipedia.org/robots.txt) menggunakan `can_fetch()`. Scraping hanya dilanjutkan jika hasil pemeriksaan mengizinkan akses.
+
+HTML asli, robots.txt, dan bukti pemeriksaan disimpan untuk keperluan verifikasi.
+
+### Soal 5: Penggabungan Data
+
+Penggabungan dilakukan dalam dua tahap menggunakan `pandas.merge()`.
+
+| Tahap | Sumber | Kunci penggabungan | Metode | Validasi |
+|---|---|---|---|---|
+| 1 | Kaggle dan Elevation API | `latitude`, `longitude` | Left join | `many_to_one` |
+| 2 | Hasil tahap 1 dan Wikipedia | `wilayah_key` | Left join | `many_to_one` |
+
+Left join mempertahankan destinasi pada dataset utama. Parameter `validate="many_to_one"` memastikan kunci pada tabel sebelah kanan unik. Pemeriksaan juga mencakup jumlah baris sebelum dan sesudah merge, keunikan `id_tempat`, duplikasi baris, data yang tidak cocok, dan missing value.
+
+## 6. Data Provenance
+
+Setiap berkas mentah dicatat dalam `docs/provenance.csv` dengan informasi berikut:
+
+- Nama sumber dan URL.
+- Tanggal akses atau download.
+- Lisensi dan metode akuisisi.
+- Nama serta ukuran berkas.
+- Hash MD5 untuk pemeriksaan integritas berkas.
+
+Data mentah tidak diubah selama pengolahan. Pembersihan dan normalisasi dilakukan pada salinan data.
+
+## 7. Etika Akuisisi Data
+
+Setiap request menggunakan User-Agent dengan identitas bot akademik dan email kampus mahasiswa sendiri, timeout, serta jeda antar-request. Email dimasukkan saat notebook dijalankan dan tidak ditulis langsung dalam kode. API key atau kredensial tidak boleh disimpan dalam repository.
+
+Project tidak melakukan request ke Google Maps maupun platform lain yang dilarang dalam soal UTS. Lisensi dataset Kaggle dan izin publikasi ulang harus diperiksa sebelum mengunggah data. Apabila asal data Kaggle berkaitan dengan platform yang dilarang, kesesuaiannya perlu dikonfirmasi kepada dosen.
+
+## 8. Cara Menjalankan Project
+
+1. Clone repository:
+
+   ```bash
+   git clone https://github.com/ideionatra/uts_dam.git
+   cd uts_dam
+   ```
+
+2. Instal library:
+
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+
+3. Download dataset Kaggle secara manual dan ekstrak CSV asli ke folder `data/raw/` dengan nama `bali_tourist_destination.csv`.
+4. Catat tanggal download dan lisensi dataset. Simpan bukti lisensi pada folder `docs/`.
+5. Buka `uts_dam_revisi.ipynb` melalui VS Code atau Jupyter Notebook.
+6. Jalankan seluruh cell secara berurutan. Masukkan email kampus dan informasi lisensi saat diminta.
+7. Periksa hasil penggabungan, provenance, metadata, dan seluruh bukti validasi.
+
+## 9. Hasil Project
+
+Target keluaran project meliputi:
+
+| Berkas | Keterangan |
+|---|---|
+| `data/processed/destinasi_wisata_bali_final.csv` | Dataset hasil penggabungan |
+| `data/processed/ringkasan_wilayah.csv` | Ringkasan karakteristik destinasi per wilayah |
+| `docs/validasi_merge.csv` | Bukti validasi penggabungan |
+| `docs/provenance.csv` | Riwayat akuisisi dan hash MD5 |
+| `docs/metadata.json` | Metadata dataset akhir |
+| `docs/data_ethics_checklist.md` | Checklist etika data beserta bukti |
+
+Visualisasi dalam notebook mencakup jumlah destinasi per wilayah, distribusi elevasi, dan persebaran koordinat destinasi berdasarkan ketinggian.
+
+Jumlah baris akhir, tingkat kecocokan merge, dan hasil validasi aktual perlu diperbarui setelah seluruh notebook berhasil dijalankan.
+
+## 10. Keterbatasan
+
+Dataset Kaggle belum tentu mencakup seluruh destinasi wisata di Bali. Data elevasi berbasis Copernicus DEM memiliki keterbatasan resolusi spasial, sedangkan data penduduk wilayah menggunakan periode historis. Perbedaan cakupan dan periode data perlu diperhatikan ketika menafsirkan hasil analisis.
+
+## 11. Atribusi dan Referensi
+
+- [Bali Tourist Destinations, Kaggle](https://www.kaggle.com/datasets/bertnardomariouskono/bali-tourist-destinations). Lisensi spesifik mengikuti halaman dataset yang telah diverifikasi.
+- [Kaggle Terms of Use](https://www.kaggle.com/terms).
+- [Open-Meteo Elevation API](https://open-meteo.com/en/docs/elevation-api).
+- [Open-Meteo Terms](https://open-meteo.com/en/terms).
+- [Copernicus DEM GLO-90](https://doi.org/10.5270/ESA-c5d3d65).
+- [Wikipedia contributors: List of regencies and cities in Bali](https://en.wikipedia.org/wiki/List_of_regencies_and_cities_in_Bali), CC BY-SA 4.0 untuk konten yang tercakup lisensi tersebut.
+- [Wikimedia Terms of Use](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use).
+- [Wikimedia User-Agent Policy](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy/en).
+
+Project ini disusun untuk kebutuhan akademik mata kuliah Data Acquisition & Management.

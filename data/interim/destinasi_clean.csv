@@ -1,0 +1,1453 @@
+id_tempat,nama_tempat_wisata,kategori,kecamatan,kabupaten_kota,latitude,longitude,wilayah_key,koordinat_valid
+BL0101001,Patung Titi Banda,Umum,Denpasar Barat,Kota Denpasar,-8.649292,115.255043,denpasar,True
+BL0101002,Uma.palak.(parkir.2),Rekreasi,Denpasar Barat,Kota Denpasar,-8.617877,115.212975,denpasar,True
+BL0101003,Tukad Bindu Park,Rekreasi,Denpasar Barat,Kota Denpasar,-8.643791,115.235812,denpasar,True
+BL0101004,Pantai Padang Galak,Alam,Denpasar Barat,Kota Denpasar,-8.661138,115.263301,denpasar,True
+BL0101005,Museum Le Mayeur,Budaya,Denpasar Barat,Kota Denpasar,-8.674877,115.263678,denpasar,True
+BL0101006,Lapangan Puputan Badung (I Gusti Ngurah Made Agung),Umum,Denpasar Barat,Kota Denpasar,-8.656933,115.217653,denpasar,True
+BL0101007,Lapangan Lumintang,Umum,Denpasar Barat,Kota Denpasar,-8.637853,115.212993,denpasar,True
+BL0101008,Air Terjun Juwuk Manis,Alam,Denpasar Barat,Kota Denpasar,-8.39109,114.907913,denpasar,True
+BL0101009,Pasar Sindu,Umum,Denpasar Barat,Kota Denpasar,-8.685235,115.259996,denpasar,True
+BL0101010,Taman Radha Bali (TRB),Rekreasi,Denpasar Barat,Kota Denpasar,-8.675988,115.209724,denpasar,True
+BL0101011,Tukad Loloan Sanur,Umum,Denpasar Barat,Kota Denpasar,-8.70945,115.245918,denpasar,True
+BL0101012,DERMAGA 2 WISATA AIR KAMPUNG ISLAM KEPAON,Umum,Denpasar Barat,Kota Denpasar,-8.698279,115.195089,denpasar,True
+BL0101013,Pantai Muntig Siokan Sidakarya,Alam,Denpasar Barat,Kota Denpasar,-8.717088,115.238701,denpasar,True
+BL0101014,Pantai Double - Six,Alam,Denpasar Barat,Kota Denpasar,-8.697541,115.162138,denpasar,True
+BL0101015,Daiin Aquarium,Umum,Denpasar Barat,Kota Denpasar,-8.680497,115.181482,denpasar,True
+BL0101016,Lapangan Puputan Renon,Umum,Denpasar Barat,Kota Denpasar,-8.670163,115.233956,denpasar,True
+BL0101017,Liburan murah bali,Umum,Denpasar Barat,Kota Denpasar,-8.688192,115.205245,denpasar,True
+BL0101018,Monumen Bajra Sandhi,Budaya,Denpasar Barat,Kota Denpasar,-8.671782,115.233896,denpasar,True
+BL0101019,Desa Budaya Kertalangu,Umum,Denpasar Barat,Kota Denpasar,-8.642287,115.256493,denpasar,True
+BL0101020,Duyung Beach,Alam,Denpasar Barat,Kota Denpasar,-8.703832,115.264274,denpasar,True
+BL0101021,Bali Tours Club,Umum,Denpasar Barat,Kota Denpasar,-8.653422,115.182117,denpasar,True
+BL0101022,Pantai Perancak,Alam,Denpasar Barat,Kota Denpasar,-8.407351,114.629411,denpasar,True
+BL0101023,Dom Tour and Travel,Umum,Denpasar Barat,Kota Denpasar,-8.701205,115.183458,denpasar,True
+BL0101024,Taman Janggan Renon Denpasar,Rekreasi,Denpasar Barat,Kota Denpasar,-8.673189,115.237406,denpasar,True
+BL0101025,Bali Aquarium. CV,Umum,Denpasar Barat,Kota Denpasar,-8.645007,115.181724,denpasar,True
+BL0101026,Pasar Seni Kumbasari,Umum,Denpasar Barat,Kota Denpasar,-8.656034,115.211965,denpasar,True
+BL0101027,Bendungan Palasari,Umum,Denpasar Barat,Kota Denpasar,-8.254165,114.550648,denpasar,True
+BL0101028,Pantai Sindhu,Alam,Denpasar Barat,Kota Denpasar,-8.684175,115.26463,denpasar,True
+BL0101029,Taman Wisata Hotel,Rekreasi,Denpasar Barat,Kota Denpasar,-8.637358,115.22297,denpasar,True
+BL0101030,Taman Nasional Bali Barat,Rekreasi,Denpasar Barat,Kota Denpasar,-8.127611,114.47534,denpasar,True
+BL0101031,Taman Kumbasari,Rekreasi,Denpasar Barat,Kota Denpasar,-8.656322,115.21187,denpasar,True
+BL0101032,Taman Kota Sewaka Dharma,Rekreasi,Denpasar Barat,Kota Denpasar,-8.635922,115.212988,denpasar,True
+BL0101033,Bunut Bolong,Umum,Denpasar Barat,Kota Denpasar,-8.386631,114.873784,denpasar,True
+BL0101034,Obyek Wisata Alam Green Cliff,Umum,Denpasar Barat,Kota Denpasar,-8.365682,114.796312,denpasar,True
+BL0101035,Kos Ling Ling Penatih Denpasar,Umum,Denpasar Barat,Kota Denpasar,-8.600989,115.236053,denpasar,True
+BL0101036,"MainDiBali Rental Car , Vespa , dan Tour",Umum,Denpasar Barat,Kota Denpasar,-8.683952,115.193476,denpasar,True
+BL0101037,Pura Bedugul,Budaya,Denpasar Barat,Kota Denpasar,-8.621566,115.217624,denpasar,True
+BL0101038,dream island bali beach club,Alam,Denpasar Barat,Kota Denpasar,-8.712157,115.247186,denpasar,True
+BL0101039,Pantai Matahari Terbit Sanur,Alam,Denpasar Barat,Kota Denpasar,-8.670786,115.261685,denpasar,True
+BL0101040,Taman Pancing,Rekreasi,Denpasar Barat,Kota Denpasar,-8.718505,115.188055,denpasar,True
+BL0101041,Trans Studio Theme Park Bali,Rekreasi,Denpasar Barat,Kota Denpasar,-8.701992,115.183057,denpasar,True
+BL0101042,Pura Blanjong,Budaya,Denpasar Barat,Kota Denpasar,-8.705909,115.25414,denpasar,True
+BL0101043,Pantai Candikusuma,Alam,Denpasar Barat,Kota Denpasar,-8.308076,114.518058,denpasar,True
+BL0101044,Taman Inspirasi Mertasari,Rekreasi,Denpasar Barat,Kota Denpasar,-8.712001,115.24822,denpasar,True
+BL0101045,Tanah Lot,Budaya,Denpasar Barat,Kota Denpasar,-8.621213,115.086807,denpasar,True
+BL0101046,Lapangan Niti Mandala Renon - Monumen Perjuangan Rakyat Bali,Budaya,Denpasar Barat,Kota Denpasar,-8.672218,115.232702,denpasar,True
+BL0101047,"Taman Bali, Padang Galak",Rekreasi,Denpasar Barat,Kota Denpasar,-8.657512,115.265403,denpasar,True
+BL0101048,Taman Werdhi Budaya Art Centre,Rekreasi,Denpasar Barat,Kota Denpasar,-8.655524,115.234375,denpasar,True
+BL0101049,Dewata Bali Travel - Paket Wisata dan Liburan di Bali,Umum,Denpasar Barat,Kota Denpasar,-8.672871,115.209128,denpasar,True
+BL0101050,"Ekowisata Subak Sembung, Peguyangan",Umum,Denpasar Barat,Kota Denpasar,-8.613631,115.213964,denpasar,True
+BL0101051,Bali Wake Park & Aqualand,Rekreasi,Denpasar Barat,Kota Denpasar,-8.724054,115.214723,denpasar,True
+BL0101052,Upside Down World Bali,Umum,Denpasar Barat,Kota Denpasar,-8.716674,115.205233,denpasar,True
+BL0101053,Pantai Soan Galuh,Alam,Denpasar Barat,Kota Denpasar,-8.509582,114.9749,denpasar,True
+BL0101054,Pantai Sanur,Alam,Denpasar Barat,Kota Denpasar,-8.673641,115.263471,denpasar,True
+BL0101055,Turtle Conservation And Education Center,Umum,Denpasar Barat,Kota Denpasar,-8.724098,115.238138,denpasar,True
+BL0101056,Pantai,Alam,Denpasar Barat,Kota Denpasar,-8.694737,115.263014,denpasar,True
+BL0101057,Big Garden Corner,Umum,Denpasar Barat,Kota Denpasar,-8.656814,115.253258,denpasar,True
+BL0101058,Gili Putih Sumberkima,Umum,Denpasar Barat,Kota Denpasar,-8.119986,114.604966,denpasar,True
+BL0101059,Taman Kota Br. Buagan,Rekreasi,Denpasar Barat,Kota Denpasar,-8.680315,115.197978,denpasar,True
+BL0101060,Dermaga Serangan,Umum,Denpasar Barat,Kota Denpasar,-8.721417,115.238939,denpasar,True
+BL0101061,Pondok wisata teratai indah,Umum,Denpasar Barat,Kota Denpasar,-8.638346,115.192481,denpasar,True
+BL0102001,Kolam renang Citraland,Umum,Denpasar Selatan,Kota Denpasar,-8.627387,115.193274,denpasar,True
+BL0102002,Pantai Serangan,Alam,Denpasar Selatan,Kota Denpasar,-8.739947,115.241935,denpasar,True
+BL0102003,Bali Dolphin interaction,Umum,Denpasar Selatan,Kota Denpasar,-8.723791,115.214269,denpasar,True
+BL0102004,Rekreasi Kano,Rekreasi,Denpasar Selatan,Kota Denpasar,-8.734306,115.188065,denpasar,True
+BL0102005,Embung Sanur,Umum,Denpasar Selatan,Kota Denpasar,-8.706672,115.243389,denpasar,True
+BL0102006,Segara Ayu Beach,Alam,Denpasar Selatan,Kota Denpasar,-8.682463,115.2643,denpasar,True
+BL0102007,Pantai Bopel,Alam,Denpasar Selatan,Kota Denpasar,-8.711775,115.255344,denpasar,True
+BL0102008,Pantai Bangsal,Alam,Denpasar Selatan,Kota Denpasar,-8.673573,115.263302,denpasar,True
+BL0102009,Wisata Bali Penida,Umum,Denpasar Selatan,Kota Denpasar,-8.704623,115.198731,denpasar,True
+BL0102010,Pantai Gumicik,Alam,Denpasar Selatan,Kota Denpasar,-8.644942,115.281443,denpasar,True
+BL0102011,Taman Gong Perdamaian Kertalangu,Rekreasi,Denpasar Selatan,Kota Denpasar,-8.643786,115.256676,denpasar,True
+BL0102012,Pura Sakenan,Budaya,Denpasar Selatan,Kota Denpasar,-8.725249,115.229424,denpasar,True
+BL0102013,Taman Pancing Timur,Rekreasi,Denpasar Selatan,Kota Denpasar,-8.717179,115.189425,denpasar,True
+BL0102014,Bali and Nusa Penida Tour,Umum,Denpasar Selatan,Kota Denpasar,-8.669261,115.260261,denpasar,True
+BL0102015,Taman Hutan Raya (Tahura) Ngurah Rai,Alam,Denpasar Selatan,Kota Denpasar,-8.727025,115.190073,denpasar,True
+BL0102016,KUB SIMBAR SEGARA,Umum,Denpasar Selatan,Kota Denpasar,-8.725983,115.200354,denpasar,True
+BL0102017,Pantai Biaung,Alam,Denpasar Selatan,Kota Denpasar,-8.652843,115.270263,denpasar,True
+BL0102018,Pengembak beach,Alam,Denpasar Selatan,Kota Denpasar,-8.712406,115.247632,denpasar,True
+BL0102019,Vihara Satya Dharma,Umum,Denpasar Selatan,Kota Denpasar,-8.721026,115.214448,denpasar,True
+BL0102020,Pelabuhan SANUR,Umum,Denpasar Selatan,Kota Denpasar,-8.669574,115.260827,denpasar,True
+BL0102021,Pantai Duyung,Alam,Denpasar Selatan,Kota Denpasar,-8.703832,115.264274,denpasar,True
+BL0102022,TAMAN PANCING BARAT,Rekreasi,Denpasar Selatan,Kota Denpasar,-8.699235,115.193566,denpasar,True
+BL0102023,Patung Catur Muka Denpasar,Umum,Denpasar Selatan,Kota Denpasar,-8.655967,115.216941,denpasar,True
+BL0102024,Andaru Bhumi,Umum,Denpasar Selatan,Kota Denpasar,-8.683499,115.225457,denpasar,True
+BL0102025,Pura Dalem Pengembak,Budaya,Denpasar Selatan,Kota Denpasar,-8.711233,115.244974,denpasar,True
+BL0102026,Tukad Grodogan banjar Gunung Pemogan | Tempat Wisata Melihat Ikan Banjar Gunung,Alam,Denpasar Selatan,Kota Denpasar,-8.690477,115.193482,denpasar,True
+BL0102027,Bali Exotic Marine Park,Rekreasi,Denpasar Selatan,Kota Denpasar,-8.723798,115.216503,denpasar,True
+BL0102028,Pantai Karang,Alam,Denpasar Selatan,Kota Denpasar,-8.69366,115.266678,denpasar,True
+BL0102029,Pantai Segara Ayu,Alam,Denpasar Selatan,Kota Denpasar,-8.682463,115.2643,denpasar,True
+BL0102030,Mertasari Beach,Alam,Denpasar Selatan,Kota Denpasar,-8.712503,115.251783,denpasar,True
+BL0103001,Agung Jagatnatha Temple,Budaya,Denpasar Timur,Kota Denpasar,-8.656282,115.218642,denpasar,True
+BL0103002,Barong Dance Uma Dewi,Budaya,Denpasar Timur,Kota Denpasar,-8.65453,115.252367,denpasar,True
+BL0103003,Puri Agung Kesiman,Budaya,Denpasar Timur,Kota Denpasar,-8.648014,115.239942,denpasar,True
+BL0103004,Pura Campuhan Windhu Segara Padanggalak Denpasar,Alam,Denpasar Timur,Kota Denpasar,-8.655049,115.267937,denpasar,True
+BL0103005,Museum Lukisan Sidik Jari,Budaya,Denpasar Timur,Kota Denpasar,-8.663407,115.240441,denpasar,True
+BL0103006,carihariinvest - Drone Photographer,Umum,Denpasar Timur,Kota Denpasar,-8.654847,115.251328,denpasar,True
+BL0103007,Padang Galak Beach,Alam,Denpasar Timur,Kota Denpasar,-8.658191,115.26538,denpasar,True
+BL0103008,Museum Bali,Budaya,Denpasar Timur,Kota Denpasar,-8.657574,115.218591,denpasar,True
+BL0103009,Hayam Wuruk Expo,Umum,Denpasar Timur,Kota Denpasar,-8.657425,115.224082,denpasar,True
+BL0103010,TUDE HOUSE,Umum,Denpasar Timur,Kota Denpasar,-8.659651,115.233373,denpasar,True
+BL0103011,Taman Layang-layang,Rekreasi,Denpasar Timur,Kota Denpasar,-8.663352,115.261553,denpasar,True
+BL0103012,Taman Cemara Pantai Padang Galak,Alam,Denpasar Timur,Kota Denpasar,-8.658194,115.265021,denpasar,True
+BL0103013,Jamur tiram ARERA,Umum,Denpasar Timur,Kota Denpasar,-8.622196,115.231039,denpasar,True
+BL0103014,Banjar Ujung,Alam,Denpasar Timur,Kota Denpasar,-8.641645,115.234722,denpasar,True
+BL0103015,Pantai Dermaga,Alam,Denpasar Timur,Kota Denpasar,-8.666303,115.260963,denpasar,True
+BL0103016,Istana Taman Jepun | Bali Frangipani Palace,Rekreasi,Denpasar Timur,Kota Denpasar,-8.66732,115.24359,denpasar,True
+BL0103017,Muara Adventure,Umum,Denpasar Timur,Kota Denpasar,-8.654501,115.26544,denpasar,True
+BL0103018,Taman Agung Proklamasi,Rekreasi,Denpasar Timur,Kota Denpasar,-8.669732,115.222395,denpasar,True
+BL0103019,Taman Wisata mangrove,Rekreasi,Denpasar Timur,Kota Denpasar,-8.727896,115.194004,denpasar,True
+BL0103020,Sumber Sari Garden,Umum,Denpasar Timur,Kota Denpasar,-8.668674,115.243361,denpasar,True
+BL0103021,Pantai Muara Beach Tangtu,Alam,Denpasar Timur,Kota Denpasar,-8.654517,115.268378,denpasar,True
+BL0103022,D'Tukad Mancing,Umum,Denpasar Timur,Kota Denpasar,-8.64295,115.257279,denpasar,True
+BL0103023,Pantai Campuhan,Alam,Denpasar Timur,Kota Denpasar,-8.655232,115.268211,denpasar,True
+BL0103024,Taman Dam Oongan,Rekreasi,Denpasar Timur,Kota Denpasar,-8.632376,115.233272,denpasar,True
+BL0103025,Biaung Beach,Alam,Denpasar Timur,Kota Denpasar,-8.652684,115.270419,denpasar,True
+BL0103026,BALI BALI CHARTER 🇮🇩🇯🇵 バリバリチャーター（日本語対応）,Budaya,Denpasar Timur,Kota Denpasar,-8.645677,115.270624,denpasar,True
+BL0103027,HEPI Garden,Umum,Denpasar Timur,Kota Denpasar,-8.646127,115.267693,denpasar,True
+BL0103028,Museum Bung Karno,Budaya,Denpasar Timur,Kota Denpasar,-8.672388,115.225477,denpasar,True
+BL0103029,Wisata Edukasi Subak Teba Majalangu,Umum,Denpasar Timur,Kota Denpasar,-8.642915,115.259744,denpasar,True
+BL0104001,Puri Agung Jrokuta Denpasar,Budaya,Denpasar Utara,Kota Denpasar,-8.651977,115.210958,denpasar,True
+BL0104002,Puri Agung Denpasar,Budaya,Denpasar Utara,Kota Denpasar,-8.65101,115.217482,denpasar,True
+BL0104003,YOUTH PARK,Rekreasi,Denpasar Utara,Kota Denpasar,-8.636256,115.213343,denpasar,True
+BL0104004,Taman Lalu Lintas Kota Denpasar,Rekreasi,Denpasar Utara,Kota Denpasar,-8.638498,115.21296,denpasar,True
+BL0104005,Pura Mekah,Budaya,Denpasar Utara,Kota Denpasar,-8.623348,115.203688,denpasar,True
+BL0104006,Agrowisata Tupai Emas,Umum,Denpasar Utara,Kota Denpasar,-8.61949,115.214501,denpasar,True
+BL0104007,Badung river side,Umum,Denpasar Utara,Kota Denpasar,-8.655732,115.212202,denpasar,True
+BL0104008,Uma Palak Lestari,Budaya,Denpasar Utara,Kota Denpasar,-8.618144,115.213283,denpasar,True
+BL0104009,Wisata family cafe,Umum,Denpasar Utara,Kota Denpasar,-8.649845,115.19528,denpasar,True
+BL0104010,Perum SekarAntasura Denpasar Utara,Umum,Denpasar Utara,Kota Denpasar,-8.613401,115.222079,denpasar,True
+BL0201001,Bali Agritours. Farming and Culinary Experience,Umum,Abiansemal,Kabupaten Badung,-8.546915,115.229606,badung,True
+BL0201002,Taman Beji Griya Waterfall Temple,Alam,Abiansemal,Kabupaten Badung,-8.503022,115.218628,badung,True
+BL0201003,Pandora Bali Rafting,Umum,Abiansemal,Kabupaten Badung,-8.528905,115.22671,badung,True
+BL0201004,Balai Subak Jempeng,Umum,Abiansemal,Kabupaten Badung,-8.457406,115.230083,badung,True
+BL0201005,Taman Mumbul Sangeh,Rekreasi,Abiansemal,Kabupaten Badung,-8.483959,115.212288,badung,True
+BL0201006,Taman samudra sedang,Rekreasi,Abiansemal,Kabupaten Badung,-8.567521,115.242794,badung,True
+BL0201007,Taman Gili Dukuh,Rekreasi,Abiansemal,Kabupaten Badung,-8.510136,115.206692,badung,True
+BL0201008,S A PLAY GROUND,Umum,Abiansemal,Kabupaten Badung,-8.567104,115.235358,badung,True
+BL0201009,Yellow Garden Adventures & Experiences,Umum,Abiansemal,Kabupaten Badung,-8.493379,115.23986,badung,True
+BL0201010,Tanah Wuk – Hidden Jungle Retreat,Umum,Abiansemal,Kabupaten Badung,-8.474568,115.205722,badung,True
+BL0201011,Taman Anyar - Traditional Balinese House,Rekreasi,Abiansemal,Kabupaten Badung,-8.547766,115.203059,badung,True
+BL0201012,"Puri Belangsinga Punggul - Abiansemal, Badung, Bali",Budaya,Abiansemal,Kabupaten Badung,-8.503376,115.220904,badung,True
+BL0201013,"Bali Tarantula Adventure - ATV , RAFTING AND SWING",Rekreasi,Abiansemal,Kabupaten Badung,-8.494282,115.239439,badung,True
+BL0201014,Pertiwi Adventure,Umum,Abiansemal,Kabupaten Badung,-8.465838,115.237982,badung,True
+BL0201015,Tirta taman mumbul pancoran solas sangeh,Rekreasi,Abiansemal,Kabupaten Badung,-8.48453,115.212745,badung,True
+BL0201016,Pasar Mambal,Umum,Abiansemal,Kabupaten Badung,-8.549694,115.219983,badung,True
+BL0201017,"LUMBUNGASRI | Puri Lumbung Waterpark, restaurant & cottage Managed by GHAYATRI Management",Rekreasi,Abiansemal,Kabupaten Badung,-8.540811,115.207551,badung,True
+BL0201018,Jogging Track Tegeh Aban,Umum,Abiansemal,Kabupaten Badung,-8.583078,115.201332,badung,True
+BL0201019,Objek Wisata Sangeh,Umum,Abiansemal,Kabupaten Badung,-8.481566,115.206546,badung,True
+BL0201020,Swing Heaven,Rekreasi,Abiansemal,Kabupaten Badung,-8.501114,115.236304,badung,True
+BL0201021,Pertigaan sangeh,Umum,Abiansemal,Kabupaten Badung,-8.476504,115.208085,badung,True
+BL0201022,Jogging Track Penarungan,Umum,Abiansemal,Kabupaten Badung,-8.547655,115.195408,badung,True
+BL0201023,SAWAH ADVENTURES,Alam,Abiansemal,Kabupaten Badung,-8.480562,115.241688,badung,True
+BL0201024,Bhuanabaliswing,Rekreasi,Abiansemal,Kabupaten Badung,-8.517065,115.229366,badung,True
+BL0201025,My Swing Bali,Rekreasi,Abiansemal,Kabupaten Badung,-8.493182,115.240421,badung,True
+BL0201026,Puri Banyuning Bongkasa,Budaya,Abiansemal,Kabupaten Badung,-8.504611,115.23438,badung,True
+BL0201027,Pura Kawitan Warga Bendesa Gerih (Pura Sari),Budaya,Abiansemal,Kabupaten Badung,-8.552014,115.211808,badung,True
+BL0201028,Pondok Jaka Sangeh Bali,Umum,Abiansemal,Kabupaten Badung,-8.494491,115.205492,badung,True
+BL0201029,Sangeh Monkey Forest,Alam,Abiansemal,Kabupaten Badung,-8.481823,115.206464,badung,True
+BL0201030,Pura Taman Ayun ᬧᬸᬭ ᬢᬫᬦ᭄ ᬅᬬᬸᬦ᭄᭟,Rekreasi,Abiansemal,Kabupaten Badung,-8.541842,115.172484,badung,True
+BL0201031,Bumi Perkemahan Blahkiuh,Umum,Abiansemal,Kabupaten Badung,-8.510357,115.205185,badung,True
+BL0201032,Bulan Madu ke Bali,Umum,Abiansemal,Kabupaten Badung,-8.472523,115.186109,badung,True
+BL0201033,Taman Langsia,Rekreasi,Abiansemal,Kabupaten Badung,-8.550756,115.213839,badung,True
+BL0201034,Taman Beji Samuan,Rekreasi,Abiansemal,Kabupaten Badung,-8.456819,115.212511,badung,True
+BL0201035,Pura Puru Sada (Kahyangan Jagat),Budaya,Abiansemal,Kabupaten Badung,-8.569802,115.178186,badung,True
+BL0201036,Kolam Renang Tirta Arum,Umum,Abiansemal,Kabupaten Badung,-8.510617,115.206634,badung,True
+BL0201037,Wisata blumbungan,Umum,Abiansemal,Kabupaten Badung,-8.562893,115.213665,badung,True
+BL0201038,Bale Tudor,Umum,Abiansemal,Kabupaten Badung,-8.493133,115.240849,badung,True
+BL0201039,Lapangan Umum Desa Adat Mambal,Budaya,Abiansemal,Kabupaten Badung,-8.552237,115.216492,badung,True
+BL0201040,Markas Gradag Grudug,Umum,Abiansemal,Kabupaten Badung,-8.506448,115.233563,badung,True
+BL0201041,Puri Lanang Sibang Kaja,Budaya,Abiansemal,Kabupaten Badung,-8.567585,115.220112,badung,True
+BL0201042,Rimba swing Bali,Rekreasi,Abiansemal,Kabupaten Badung,-8.461071,115.236984,badung,True
+BL0201043,Spring bali,Umum,Abiansemal,Kabupaten Badung,-8.504064,115.23638,badung,True
+BL0201044,Sky Swing Bali,Rekreasi,Abiansemal,Kabupaten Badung,-8.461048,115.236567,badung,True
+BL0201045,The Ogoh Ogoh Bali Museum,Budaya,Abiansemal,Kabupaten Badung,-8.543801,115.170623,badung,True
+BL0201046,DAM Tanah Putih,Umum,Abiansemal,Kabupaten Badung,-8.566523,115.203792,badung,True
+BL0201047,Dtukad Adventure Club Bali,Umum,Abiansemal,Kabupaten Badung,-8.503354,115.236646,badung,True
+BL0201048,DESA WISATA BONGKASA PERTIWI,Umum,Abiansemal,Kabupaten Badung,-8.469642,115.238702,badung,True
+BL0201049,"Puri Punggul, Abiansemal-Badung",Budaya,Abiansemal,Kabupaten Badung,-8.501598,115.219635,badung,True
+BL0201050,Pura Sada Pacung Blahkiuh,Budaya,Abiansemal,Kabupaten Badung,-8.466504,115.209287,badung,True
+BL0201051,Kebon Bunga Bu Mangku,Umum,Abiansemal,Kabupaten Badung,-8.562128,115.243596,badung,True
+BL0201052,KAWASAN WISATA SELAT,Umum,Abiansemal,Kabupaten Badung,-8.482983,115.215822,badung,True
+BL0201053,Air terjun Jemeng,Alam,Abiansemal,Kabupaten Badung,-8.456719,115.212566,badung,True
+BL0201054,Swing Pioneer,Rekreasi,Abiansemal,Kabupaten Badung,-8.489503,115.240669,badung,True
+BL0201055,Bali Alaska Adventure Rafting,Umum,Abiansemal,Kabupaten Badung,-8.493582,115.240309,badung,True
+BL0201056,Taman Rama Shinta,Rekreasi,Abiansemal,Kabupaten Badung,-8.561594,115.171217,badung,True
+BL0201057,Pemandian kayu kunyit,Umum,Abiansemal,Kabupaten Badung,-8.527483,115.197847,badung,True
+BL0201058,Gumuh Sari Rekreasi,Rekreasi,Abiansemal,Kabupaten Badung,-8.579931,115.207598,badung,True
+BL0201059,Puri Selat,Budaya,Abiansemal,Kabupaten Badung,-8.483362,115.216162,badung,True
+BL0201060,Taman beji pancoran tengah,Rekreasi,Abiansemal,Kabupaten Badung,-8.462853,115.208317,badung,True
+BL0201061,My Adventure,Umum,Abiansemal,Kabupaten Badung,-8.560708,115.235172,badung,True
+BL0201062,Desa Wisata Penarungan,Umum,Abiansemal,Kabupaten Badung,-8.539637,115.198893,badung,True
+BL0201063,Bongkasa Rice Terrace,Umum,Abiansemal,Kabupaten Badung,-8.511032,115.224491,badung,True
+BL0201064,Picheaven Bali - Swing,Rekreasi,Abiansemal,Kabupaten Badung,-8.489628,115.240264,badung,True
+BL0201065,Bali Desa Swing,Rekreasi,Abiansemal,Kabupaten Badung,-8.502116,115.235859,badung,True
+BL0201066,Pucak Sari,Umum,Abiansemal,Kabupaten Badung,-8.469354,115.213865,badung,True
+BL0201067,Tunas Mekar Unggul (Suksma Garden),Umum,Abiansemal,Kabupaten Badung,-8.566827,115.234254,badung,True
+BL0201068,Alam Tirta Outbound,Rekreasi,Abiansemal,Kabupaten Badung,-8.458932,115.221619,badung,True
+BL0201069,Bali jungle swing,Rekreasi,Abiansemal,Kabupaten Badung,-8.501675,115.236888,badung,True
+BL0201070,Bali Swing,Rekreasi,Abiansemal,Kabupaten Badung,-8.490635,115.239979,badung,True
+BL0201071,Puri Gerana Abiansemal,Budaya,Abiansemal,Kabupaten Badung,-8.466958,115.211447,badung,True
+BL0202001,Pantai Pandawa,Alam,Kuta,Kabupaten Badung,-8.844452,115.185842,badung,True
+BL0202002,Monumen Taman Mumbul,Rekreasi,Kuta,Kabupaten Badung,-8.785699,115.194214,badung,True
+BL0202003,Tari Kecak & Api Uluwatu,Budaya,Kuta,Kabupaten Badung,-8.830573,115.085409,badung,True
+BL0202004,Balangan Beach,Alam,Kuta,Kabupaten Badung,-8.791097,115.124338,badung,True
+BL0202005,Pantai Nyang Nyang,Alam,Kuta,Kabupaten Badung,-8.839164,115.093417,badung,True
+BL0202006,Pantai Kuta Bali,Alam,Kuta,Kabupaten Badung,-8.722655,115.16954,badung,True
+BL0202007,Kubu Beach,Alam,Kuta,Kabupaten Badung,-8.789391,115.131855,badung,True
+BL0202008,Tanjung Benoa Beach,Alam,Kuta,Kabupaten Badung,-8.756475,115.22218,badung,True
+BL0202009,GWK Festival Park,Rekreasi,Kuta,Kabupaten Badung,-8.810902,115.167195,badung,True
+BL0202010,Wisata Kuta Beach,Alam,Kuta,Kabupaten Badung,-8.718493,115.168632,badung,True
+BL0202011,Geger Beach,Alam,Kuta,Kabupaten Badung,-8.815487,115.226234,badung,True
+BL0202012,Southernmost Point Of Bali Island,Umum,Kuta,Kabupaten Badung,-8.849991,115.161684,badung,True
+BL0202013,Pantai Mesari,Alam,Kuta,Kabupaten Badung,-8.69403,115.159462,badung,True
+BL0202014,Surfer Tree,Umum,Kuta,Kabupaten Badung,-8.713574,115.167467,badung,True
+BL0202015,Pura Masceti,Budaya,Kuta,Kabupaten Badung,-8.681856,115.152446,badung,True
+BL0202016,Vihara Dharmayana,Umum,Kuta,Kabupaten Badung,-8.72386,115.177899,badung,True
+BL0202017,Sunset Deck @ Beachwalk Shopping Center,Alam,Kuta,Kabupaten Badung,-8.716632,115.168855,badung,True
+BL0202018,Pura Luhur Uluwatu,Budaya,Kuta,Kabupaten Badung,-8.829143,115.084907,badung,True
+BL0202019,Pantai Mengening,Alam,Kuta,Kabupaten Badung,-8.639532,115.100719,badung,True
+BL0202020,Pandora Experience Escape Room Bali,Umum,Kuta,Kabupaten Badung,-8.706545,115.178058,badung,True
+BL0202021,Honeymoon Beach,Alam,Kuta,Kabupaten Badung,-8.779792,115.143947,badung,True
+BL0202022,Happy sunset batujaran,Umum,Kuta,Kabupaten Badung,-8.824755,115.08417,badung,True
+BL0202023,5GX Bali,Umum,Kuta,Kabupaten Badung,-8.717851,115.174477,badung,True
+BL0202024,Pantai Sempaning,Alam,Kuta,Kabupaten Badung,-8.779751,115.149052,badung,True
+BL0202025,Pantai Petitenget,Alam,Kuta,Kabupaten Badung,-8.682358,115.150964,badung,True
+BL0202026,Batu Belig Beach,Alam,Kuta,Kabupaten Badung,-8.674245,115.145955,badung,True
+BL0202027,Taman Underpass Dewa Ruci,Rekreasi,Kuta,Kabupaten Badung,-8.721989,115.182503,badung,True
+BL0202028,Segara Beach,Alam,Kuta,Kabupaten Badung,-8.724321,115.169281,badung,True
+BL0202029,Parasailing Bali,Umum,Kuta,Kabupaten Badung,-8.760352,115.22253,badung,True
+BL0202030,Pura Goa Gong,Alam,Kuta,Kabupaten Badung,-8.806177,115.176391,badung,True
+BL0202031,Plaza Wisnu,Umum,Kuta,Kabupaten Badung,-8.809828,115.168323,badung,True
+BL0202032,Coast Rock Walk,Umum,Kuta,Kabupaten Badung,-8.727405,115.165577,badung,True
+BL0202033,Waterbom Bali,Umum,Kuta,Kabupaten Badung,-8.728582,115.169289,badung,True
+BL0202034,Taman Budaya Garuda Wisnu Kencana,Rekreasi,Kuta,Kabupaten Badung,-8.810423,115.167599,badung,True
+BL0202035,EBC Experience Bali Culture Authentic Workshop - More than a Cultural Tour,Umum,Kuta,Kabupaten Badung,-8.718134,115.179112,badung,True
+BL0202036,Komunitas Peduli Sungai Tukad Mati Lestari Kuta,Budaya,Kuta,Kabupaten Badung,-8.730868,115.18044,badung,True
+BL0202037,Pantai Berawa,Alam,Kuta,Kabupaten Badung,-8.667363,115.139404,badung,True
+BL0202038,Kedonganan,Umum,Kuta,Kabupaten Badung,-8.761771,115.174094,badung,True
+BL0202039,Taman Sari Water Sport,Rekreasi,Kuta,Kabupaten Badung,-8.754191,115.221179,badung,True
+BL0202040,Sunset Kecak Fire Dance - Kuta,Budaya,Kuta,Kabupaten Badung,-8.727789,115.166983,badung,True
+BL0202041,Sastra Bali Tour & Taxi,Umum,Kuta,Kabupaten Badung,-8.691276,115.162966,badung,True
+BL0202042,Patung Satria Gatot Kaca,Umum,Kuta,Kabupaten Badung,-8.74438,115.17879,badung,True
+BL0202043,Teluk pantai geger,Alam,Kuta,Kabupaten Badung,-8.818082,115.224605,badung,True
+BL0202044,Pantai Jimbaran,Alam,Kuta,Kabupaten Badung,-8.781365,115.163432,badung,True
+BL0202045,The Sunset Ship Bali,Umum,Kuta,Kabupaten Badung,-8.753126,115.164233,badung,True
+BL0202046,Pantai Sarinande Seminyak,Alam,Kuta,Kabupaten Badung,-8.691089,115.15715,badung,True
+BL0202047,Rockbottom bali,Umum,Kuta,Kabupaten Badung,-8.809128,115.150433,badung,True
+BL0202048,Patung Triratna Amreta Bhuwana,Umum,Kuta,Kabupaten Badung,-8.737444,115.160361,badung,True
+BL0202049,"Baruna Statue, God of the Sea",Umum,Kuta,Kabupaten Badung,-8.737509,115.160469,badung,True
+BL0202050,Pantai Kuta,Alam,Kuta,Kabupaten Badung,-8.718493,115.168632,badung,True
+BL0202051,Sekeh Beach,Alam,Kuta,Kabupaten Badung,-8.741392,115.160601,badung,True
+BL0202052,Tanjungbenoabali.com,Umum,Kuta,Kabupaten Badung,-8.753048,115.220486,badung,True
+BL0202053,Waterblow,Umum,Kuta,Kabupaten Badung,-8.803857,115.239864,badung,True
+BL0202054,Pantai Melasti Ungasan,Alam,Kuta,Kabupaten Badung,-8.847742,115.16067,badung,True
+BL0202055,Nusa Gede,Umum,Kuta,Kabupaten Badung,-8.802572,115.238595,badung,True
+BL0202056,Pura Pakendungan,Budaya,Kuta,Kabupaten Badung,-8.724919,115.169855,badung,True
+BL0202057,Pantai Tanah Barak,Alam,Kuta,Kabupaten Badung,-8.845005,115.17429,badung,True
+BL0202058,Pantai Perancak,Alam,Kuta,Kabupaten Badung,-8.663778,115.135935,badung,True
+BL0203001,Mangrove & Turtle Island Tour,Umum,Kuta Selatan,Kabupaten Badung,-8.76471,115.216916,badung,True
+BL0203002,Jaran Hill,Alam,Kuta Selatan,Kabupaten Badung,-8.823932,115.085191,badung,True
+BL0203003,Pantai Blue Point,Alam,Kuta Selatan,Kabupaten Badung,-8.815234,115.089362,badung,True
+BL0203004,Pantai Mengiat,Alam,Kuta Selatan,Kabupaten Badung,-8.807927,115.231359,badung,True
+BL0203005,Pulau Penyu Bulih Bali,Umum,Kuta Selatan,Kabupaten Badung,-8.762966,115.216276,badung,True
+BL0203006,Pantai Jimbaran,Alam,Kuta Selatan,Kabupaten Badung,-8.771751,115.17084,badung,True
+BL0203007,Kawasan Pariwisata Nusa Dua,Umum,Kuta Selatan,Kabupaten Badung,-8.803442,115.228279,badung,True
+BL0203008,Jet Ski Bali,Umum,Kuta Selatan,Kabupaten Badung,-8.760829,115.223038,badung,True
+BL0203009,Pantai Muaya,Alam,Kuta Selatan,Kabupaten Badung,-8.782424,115.161883,badung,True
+BL0203010,Kelan Beach,Alam,Kuta Selatan,Kabupaten Badung,-8.75512,115.166502,badung,True
+BL0203011,Jimbaran Beach,Alam,Kuta Selatan,Kabupaten Badung,-8.772435,115.168345,badung,True
+BL0203012,Sunset Point Pantai Cemongkak,Alam,Kuta Selatan,Kabupaten Badung,-8.803064,115.11675,badung,True
+BL0203013,pantai suluban blue point pecatu bali,Alam,Kuta Selatan,Kabupaten Badung,-8.821916,115.08961,badung,True
+BL0203014,Pantai Samuh,Alam,Kuta Selatan,Kabupaten Badung,-8.787167,115.228491,badung,True
+BL0203015,Virtual deeTOUR,Umum,Kuta Selatan,Kabupaten Badung,-8.801635,115.177175,badung,True
+BL0203016,Pura Muaya᭛ᬧᬸᬭᬫ᭄ᬯᬬ᭛,Budaya,Kuta Selatan,Kabupaten Badung,-8.782809,115.161887,badung,True
+BL0203017,PANDAN SARI WATERSPORT,Rekreasi,Kuta Selatan,Kabupaten Badung,-8.756759,115.221324,badung,True
+BL0203018,Pantai Gunung Payung,Alam,Kuta Selatan,Kabupaten Badung,-8.840776,115.199836,badung,True
+BL0203019,Pura Geger Dalem Pemutih,Budaya,Kuta Selatan,Kabupaten Badung,-8.819307,115.224625,badung,True
+BL0203020,Timbis Paragliding Bali,Umum,Kuta Selatan,Kabupaten Badung,-8.842329,115.190564,badung,True
+BL0203021,Puja Mandala Worship Complex,Umum,Kuta Selatan,Kabupaten Badung,-8.800297,115.213835,badung,True
+BL0203022,Plaza Garuda,Umum,Kuta Selatan,Kabupaten Badung,-8.810275,115.168145,badung,True
+BL0203023,Pura Segara Tegalwangi,Budaya,Kuta Selatan,Kabupaten Badung,-8.781198,115.141554,badung,True
+BL0203024,Bali Paragliding Tandem,Umum,Kuta Selatan,Kabupaten Badung,-8.836552,115.20466,badung,True
+BL0203025,Tuun Tuun an Liding,Umum,Kuta Selatan,Kabupaten Badung,-8.808412,115.115041,badung,True
+BL0203026,Pura Ulun Swi Kahyangan Jagat,Budaya,Kuta Selatan,Kabupaten Badung,-8.770711,115.173212,badung,True
+BL0203027,ITDC Nusa Dua West Gate,Umum,Kuta Selatan,Kabupaten Badung,-8.79779,115.225366,badung,True
+BL0203028,DELUANG SARI Penangkaran Penyu Bali Tanjung Benoa,Rekreasi,Kuta Selatan,Kabupaten Badung,-8.762476,115.216594,badung,True
+BL0203029,Pantai Pemutih,Alam,Kuta Selatan,Kabupaten Badung,-8.808727,115.107126,badung,True
+BL0203030,Benoa Tirta Harum Dive & Watersport,Rekreasi,Kuta Selatan,Kabupaten Badung,-8.784319,115.226264,badung,True
+BL0203031,Tebing Panorama Melasti Beach (Tebing Kembar),Alam,Kuta Selatan,Kabupaten Badung,-8.848019,115.162528,badung,True
+BL0203032,Ulu Paragliding Site,Umum,Kuta Selatan,Kabupaten Badung,-8.838347,115.097246,badung,True
+BL0204001,Tanjung Benoa Watersports,Rekreasi,Kuta Utara,Kabupaten Badung,-8.755674,115.218994,badung,True
+BL0204002,Taman Jiwa,Rekreasi,Kuta Utara,Kabupaten Badung,-8.625195,115.178906,badung,True
+BL0204003,Monumen Tragedi Kemanusiaan,Budaya,Kuta Utara,Kabupaten Badung,-8.71727,115.17449,badung,True
+BL0204004,Shooters Bali,Umum,Kuta Utara,Kabupaten Badung,-8.674339,115.157148,badung,True
+BL0204005,ekowisata tuban bali - nelayan wanasari,Umum,Kuta Utara,Kabupaten Badung,-8.743954,115.183356,badung,True
+BL0204006,Pura Ulun Danu Beratan Bedugul,Alam,Kuta Utara,Kabupaten Badung,-8.275181,115.166823,badung,True
+BL0204007,The Flea Market Seminyak Bali,Umum,Kuta Utara,Kabupaten Badung,-8.686231,115.156159,badung,True
+BL0204008,Taman Rekreasi Bethesda,Rekreasi,Kuta Utara,Kabupaten Badung,-8.654452,115.148225,badung,True
+BL0204009,Uma Desa Canggu,Umum,Kuta Utara,Kabupaten Badung,-8.629828,115.14527,badung,True
+BL0204010,Amphitheatre at Desa Potato Head,Rekreasi,Kuta Utara,Kabupaten Badung,-8.67868,115.149582,badung,True
+BL0204011,Pura Dalem Kelaci,Budaya,Kuta Utara,Kabupaten Badung,-8.638357,115.169173,badung,True
+BL0204012,Mybestbalitour,Umum,Kuta Utara,Kabupaten Badung,-8.635199,115.165687,badung,True
+BL0204013,Pantai Batu Bolong,Alam,Kuta Utara,Kabupaten Badung,-8.659482,115.130136,badung,True
+BL0204014,Taman desa Dalung,Rekreasi,Kuta Utara,Kabupaten Badung,-8.610541,115.173905,badung,True
+BL0204015,Monumen Perjuangan Bangsal Bali,Budaya,Kuta Utara,Kabupaten Badung,-8.61095,115.175692,badung,True
+BL0204016,Taman Rekreasi Delta Dalung,Rekreasi,Kuta Utara,Kabupaten Badung,-8.610506,115.173863,badung,True
+BL0204017,Pantai Kayu Putih,Alam,Kuta Utara,Kabupaten Badung,-8.670751,115.14279,badung,True
+BL0204018,LAGUNA BEACH BALI,Alam,Kuta Utara,Kabupaten Badung,-8.669785,115.143603,badung,True
+BL0204019,Pantai Canggu,Alam,Kuta Utara,Kabupaten Badung,-8.660993,115.132126,badung,True
+BL0204020,Pantai Batu Belig,Alam,Kuta Utara,Kabupaten Badung,-8.674245,115.145955,badung,True
+BL0204021,JET SKI CANGGU,Umum,Kuta Utara,Kabupaten Badung,-8.66095,115.139445,badung,True
+BL0204022,ECHO BEACH Parking Area,Alam,Kuta Utara,Kabupaten Badung,-8.655138,115.12536,badung,True
+BL0204023,Canggu beach,Alam,Kuta Utara,Kabupaten Badung,-8.658039,115.128711,badung,True
+BL0205001,Pura Gede Luhur Batu Ngaus,Budaya,Mengwi,Kabupaten Badung,-8.639731,115.099825,badung,True
+BL0205002,Beji Penglukatan Waringin Pitu,Umum,Mengwi,Kabupaten Badung,-8.562438,115.179021,badung,True
+BL0205003,Badung,Umum,Mengwi,Kabupaten Badung,-8.581768,115.177219,badung,True
+BL0205004,Museum Yadnya,Budaya,Mengwi,Kabupaten Badung,-8.543317,115.171294,badung,True
+BL0205005,Desa Wisata Munggu,Umum,Mengwi,Kabupaten Badung,-8.618231,115.128321,badung,True
+BL0205006,Muara JEH POH,Umum,Mengwi,Kabupaten Badung,-8.637215,115.097956,badung,True
+BL0205007,Alas Kedaton,Umum,Mengwi,Kabupaten Badung,-8.527534,115.15439,badung,True
+BL0205008,Taman Kupu-kupu Bali,Rekreasi,Mengwi,Kabupaten Badung,-8.479505,115.134815,badung,True
+BL0205009,Seseh Beach,Alam,Mengwi,Kabupaten Badung,-8.6474,115.114227,badung,True
+BL0205010,"Desa Cemagi, Mengwi",Umum,Mengwi,Kabupaten Badung,-8.631968,115.111835,badung,True
+BL0205011,Pererenan Beach,Alam,Mengwi,Kabupaten Badung,-8.651846,115.121541,badung,True
+BL0205012,Cemagi Beach,Alam,Mengwi,Kabupaten Badung,-8.641004,115.102426,badung,True
+BL0205013,Tempat Lomba Ogoh-Ogoh Badung,Umum,Mengwi,Kabupaten Badung,-8.60661,115.178657,badung,True
+BL0205014,Taman Bencingah Puri Ageng Mengwi,Rekreasi,Mengwi,Kabupaten Badung,-8.544065,115.170223,badung,True
+BL0205015,Babadan beach,Alam,Mengwi,Kabupaten Badung,-8.650251,115.119063,badung,True
+BL0205016,secret waterfall,Alam,Mengwi,Kabupaten Badung,-8.505986,115.163017,badung,True
+BL0205017,Grubugan Waterfall Sading,Alam,Mengwi,Kabupaten Badung,-8.595917,115.199453,badung,True
+BL0205018,Mangupura Badung,Budaya,Mengwi,Kabupaten Badung,-8.601093,115.185793,badung,True
+BL0205019,Pesisir pantai cemangi,Alam,Mengwi,Kabupaten Badung,-8.6425,115.102981,badung,True
+BL0205020,Taman Puspem Badung,Rekreasi,Mengwi,Kabupaten Badung,-8.600655,115.185987,badung,True
+BL0205021,Pura Kereban Langit,Budaya,Mengwi,Kabupaten Badung,-8.598107,115.191269,badung,True
+BL0205022,Patung Sri Rama,Umum,Mengwi,Kabupaten Badung,-8.605298,115.185909,badung,True
+BL0205023,Pantai Nyanyi,Alam,Mengwi,Kabupaten Badung,-8.633662,115.097835,badung,True
+BL0206001,Subak Piak,Umum,Petang,Kabupaten Badung,-8.405558,115.104982,badung,True
+BL0206002,Bedugul Bali,Umum,Petang,Kabupaten Badung,-8.268831,115.166652,badung,True
+BL0206003,Air Terjun Nungnung,Alam,Petang,Kabupaten Badung,-8.331764,115.22733,badung,True
+BL0206004,Desa Wisata Penglipuran,Budaya,Petang,Kabupaten Badung,-8.422504,115.359753,badung,True
+BL0206005,Taman Sari Gading,Rekreasi,Petang,Kabupaten Badung,-8.388189,115.21091,badung,True
+BL0206006,Bali Jhon Swing and Luwak Coffee Pageh Gelang,Rekreasi,Petang,Kabupaten Badung,-8.332234,115.228075,badung,True
+BL0206007,GoaGong Waterfall,Alam,Petang,Kabupaten Badung,-8.348809,115.215589,badung,True
+BL0206008,objek wisata seganing,Umum,Petang,Kabupaten Badung,-8.451671,115.347111,badung,True
+BL0206009,Hidden Garden Coffee,Umum,Petang,Kabupaten Badung,-8.350745,115.188877,badung,True
+BL0206010,BUKIT USADHA BALI,Alam,Petang,Kabupaten Badung,-8.279366,115.216945,badung,True
+BL0206011,Secret Garden Village,Umum,Petang,Kabupaten Badung,-8.37263,115.193382,badung,True
+BL0206012,Suwat Waterfall,Alam,Petang,Kabupaten Badung,-8.487664,115.317864,badung,True
+BL0206013,La Fresa Bali,Umum,Petang,Kabupaten Badung,-8.282266,115.306947,badung,True
+BL0206014,Wisata Kayu Putih,Umum,Petang,Kabupaten Badung,-8.406469,115.187089,badung,True
+BL0206015,Bagus Agro Pelaga Resort,Umum,Petang,Kabupaten Badung,-8.284527,115.225461,badung,True
+BL0206016,Obyek Wisata Bedugul,Umum,Petang,Kabupaten Badung,-8.275232,115.165633,badung,True
+BL0206017,Taman Sari Waterfall & Natural Pool,Alam,Petang,Kabupaten Badung,-8.502219,115.328322,badung,True
+BL0206018,Air Terjun Yeh Hoo,Alam,Petang,Kabupaten Badung,-8.358676,115.13604,badung,True
+BL0206019,Gembleng Waterfall,Alam,Petang,Kabupaten Badung,-8.492683,115.460857,badung,True
+BL0206020,Banjar Bukian desa Pelaga,Alam,Petang,Kabupaten Badung,-8.3067,115.230034,badung,True
+BL0206021,Puri Kawan Carangsari,Budaya,Petang,Kabupaten Badung,-8.449298,115.220601,badung,True
+BL0206022,Pura Pucak Mangu,Budaya,Petang,Kabupaten Badung,-8.255349,115.1901,badung,True
+BL0206023,Wisata Petik Strawberry Bedugul,Umum,Petang,Kabupaten Badung,-8.270612,115.163627,badung,True
+BL0206024,Air Terjun Tukad Bangkung,Alam,Petang,Kabupaten Badung,-8.304904,115.234848,badung,True
+BL0206025,Desa Coklat Bali,Umum,Petang,Kabupaten Badung,-8.419915,115.178668,badung,True
+BL0206026,Air Terjun Dedari,Alam,Petang,Kabupaten Badung,-8.500606,115.356702,badung,True
+BL0206027,Kembengan Sari Waterpark,Rekreasi,Petang,Kabupaten Badung,-8.392287,115.211833,badung,True
+BL0206028,Pelisan waterfall,Alam,Petang,Kabupaten Badung,-8.320577,115.272437,badung,True
+BL0206029,Bidadari Ayung Petang Waterfall,Alam,Petang,Kabupaten Badung,-8.383614,115.224447,badung,True
+BL0206030,Pura Kahyangan Jagat Kancing Gumi,Budaya,Petang,Kabupaten Badung,-8.352884,115.216163,badung,True
+BL0206031,Spot view gunung,Alam,Petang,Kabupaten Badung,-8.270678,115.225657,badung,True
+BL0206032,Pura Pucak Mangu,Budaya,Petang,Kabupaten Badung,-8.269989,115.21984,badung,True
+BL0206033,Blahmantung Waterfall,Alam,Petang,Kabupaten Badung,-8.299492,114.998932,badung,True
+BL0206034,True Bali Experience,Umum,Petang,Kabupaten Badung,-8.432866,115.227283,badung,True
+BL0206035,Marigold (Gumitir Garden),Umum,Petang,Kabupaten Badung,-8.281006,115.238715,badung,True
+BL0206036,Pelaga Eco Park,Rekreasi,Petang,Kabupaten Badung,-8.346322,115.216656,badung,True
+BL0206037,Air Terjun Lipah Petang,Alam,Petang,Kabupaten Badung,-8.378979,115.209964,badung,True
+BL0206038,Air Terjun Leke Leke,Alam,Petang,Kabupaten Badung,-8.366983,115.198286,badung,True
+BL0206039,Lembah Bidadari,Umum,Petang,Kabupaten Badung,-8.392553,115.288037,badung,True
+BL0206040,Batulantang Waterfall,Alam,Petang,Kabupaten Badung,-8.34406,115.214474,badung,True
+BL0206041,Air Terjun Penikit,Alam,Petang,Kabupaten Badung,-8.342816,115.233716,badung,True
+BL0206042,Secret Garden Village,Umum,Petang,Kabupaten Badung,-8.37263,115.193382,badung,True
+BL0206043,Desa Wisata Pucak Tinggan,Umum,Petang,Kabupaten Badung,-8.271504,115.220581,badung,True
+BL0206044,Lapangan umum petang,Umum,Petang,Kabupaten Badung,-8.393808,115.214515,badung,True
+BL0206045,Air Terjun Pengempu,Alam,Petang,Kabupaten Badung,-8.469335,115.203466,badung,True
+BL0206046,Hutan Pinus Glagalinggah Lestari,Alam,Petang,Kabupaten Badung,-8.248042,115.314753,badung,True
+BL0206047,waterboom sidembunut,Rekreasi,Petang,Kabupaten Badung,-8.449321,115.370529,badung,True
+BL0206048,Air Terjun Kuning,Alam,Petang,Kabupaten Badung,-8.491141,115.357483,badung,True
+BL0206049,Objek Ekowisata Bukit Cemeng,Alam,Petang,Kabupaten Badung,-8.4392,115.36936,badung,True
+BL0206050,Agro Puncak Bedugul,Umum,Petang,Kabupaten Badung,-8.292769,115.150157,badung,True
+BL0206051,Wisata Tukad Ngongkong,Umum,Petang,Kabupaten Badung,-8.367475,115.226488,badung,True
+BL0206052,Jembatan Tukad Bangkung,Umum,Petang,Kabupaten Badung,-8.296371,115.233185,badung,True
+BL0206053,Desa Wisata Petang,Umum,Petang,Kabupaten Badung,-8.400794,115.218442,badung,True
+BL0206054,Taman Rekreasi Kembengan Sari,Rekreasi,Petang,Kabupaten Badung,-8.391792,115.212554,badung,True
+BL0301001,Sungai petanu blahbatuhᬰᬸᬗᬿᬧᭂᬢᬦᬸᬩ᭄ᬮᬄᬩᬢᬸᬄ᭟,Umum,Blahbatuh,Kabupaten Gianyar,-8.566146,115.292419,gianyar,True
+BL0301002,Tegal sepih water fall,Umum,Blahbatuh,Kabupaten Gianyar,-8.520912,115.305877,gianyar,True
+BL0301003,Campuhan Ridge Walk,Alam,Blahbatuh,Kabupaten Gianyar,-8.503581,115.254758,gianyar,True
+BL0301004,Taman Kota Ciung Wanara Gianyar,Rekreasi,Blahbatuh,Kabupaten Gianyar,-8.54091,115.322686,gianyar,True
+BL0301005,"PURI AGENG BLAHBATUH,ᬧᬸᬭᬶᬅᬕᭂᬂᬩ᭄ᬮᬄᬩᬢᬸᬄ",Budaya,Blahbatuh,Kabupaten Gianyar,-8.565496,115.300914,gianyar,True
+BL0301006,PUSPA AMAN DESA SABA,Umum,Blahbatuh,Kabupaten Gianyar,-8.599245,115.303099,gianyar,True
+BL0301007,Pantai Selukat,Alam,Blahbatuh,Kabupaten Gianyar,-8.599113,115.337695,gianyar,True
+BL0301008,Gulung Tikeh Natural Pool and Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.503952,115.315551,gianyar,True
+BL0301009,Bukit Yehpulu,Alam,Blahbatuh,Kabupaten Gianyar,-8.530063,115.293087,gianyar,True
+BL0301010,Krisna Oleh-Oleh Khas Bali Desa Wisata Blangsinga,Umum,Blahbatuh,Kabupaten Gianyar,-8.57531,115.291909,gianyar,True
+BL0301011,Pantai Pering,Alam,Blahbatuh,Kabupaten Gianyar,-8.602147,115.331481,gianyar,True
+BL0301012,Pantai Saba,Alam,Blahbatuh,Kabupaten Gianyar,-8.611864,115.322168,gianyar,True
+BL0301013,Tari Barong Dan Keris Batubulan,Budaya,Blahbatuh,Kabupaten Gianyar,-8.609878,115.253322,gianyar,True
+BL0301014,Krisna Adventures Blangsinga,Umum,Blahbatuh,Kabupaten Gianyar,-8.575306,115.291756,gianyar,True
+BL0301015,Pura Puseh Desa Batuan,Budaya,Blahbatuh,Kabupaten Gianyar,-8.582258,115.275749,gianyar,True
+BL0301016,Taman Sari Bebengan Bukit Jangkrik,Alam,Blahbatuh,Kabupaten Gianyar,-8.526553,115.344438,gianyar,True
+BL0301017,Vihara Amurva Bhumi Blahbatuh,Umum,Blahbatuh,Kabupaten Gianyar,-8.565876,115.292545,gianyar,True
+BL0301018,Pantai Masceti,Alam,Blahbatuh,Kabupaten Gianyar,-8.594602,115.345937,gianyar,True
+BL0301019,The Amazing Taman Safari Bali,Rekreasi,Blahbatuh,Kabupaten Gianyar,-8.582203,115.347257,gianyar,True
+BL0301020,BaliHiddenCanyon.com,Umum,Blahbatuh,Kabupaten Gianyar,-8.609527,115.289042,gianyar,True
+BL0301021,Keramas Park,Rekreasi,Blahbatuh,Kabupaten Gianyar,-8.571808,115.327158,gianyar,True
+BL0301022,Goa Rang Reng Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.515593,115.331344,gianyar,True
+BL0301023,Relief Bebitra,Umum,Blahbatuh,Kabupaten Gianyar,-8.539156,115.316887,gianyar,True
+BL0301024,Pura Gaduh,Budaya,Blahbatuh,Kabupaten Gianyar,-8.575535,115.338198,gianyar,True
+BL0301025,Desa wisata blangsinga ᬤᬰᬯᬶᬲᬢᬩ᭄ᬮᬗ᭄ᬲᬶᬗ᭟,Umum,Blahbatuh,Kabupaten Gianyar,-8.575538,115.291896,gianyar,True
+BL0301026,Pura Yeh Pulu,Budaya,Blahbatuh,Kabupaten Gianyar,-8.530063,115.293087,gianyar,True
+BL0301027,Sumampan Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.551492,115.290398,gianyar,True
+BL0301028,Saba Beach,Alam,Blahbatuh,Kabupaten Gianyar,-8.613388,115.320156,gianyar,True
+BL0301029,Bali Zoo,Rekreasi,Blahbatuh,Kabupaten Gianyar,-8.591888,115.265675,gianyar,True
+BL0301030,Kemenuh Orchid Garden,Umum,Blahbatuh,Kabupaten Gianyar,-8.573111,115.28667,gianyar,True
+BL0301031,Candi Tebing Tegallinggah,Umum,Blahbatuh,Kabupaten Gianyar,-8.527768,115.306036,gianyar,True
+BL0301032,Bli Ngurah Desa Bona,Umum,Blahbatuh,Kabupaten Gianyar,-8.554547,115.317765,gianyar,True
+BL0301033,Goa Gajah,Alam,Blahbatuh,Kabupaten Gianyar,-8.523438,115.287157,gianyar,True
+BL0301034,Bandung Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.519397,115.308005,gianyar,True
+BL0301035,Puri Agung Peliatan,Budaya,Blahbatuh,Kabupaten Gianyar,-8.517802,115.269372,gianyar,True
+BL0301036,Kanto Lampo Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.532507,115.332861,gianyar,True
+BL0301037,Desa wisata keramas,Umum,Blahbatuh,Kabupaten Gianyar,-8.572059,115.326863,gianyar,True
+BL0301038,Bali Bird Park,Rekreasi,Blahbatuh,Kabupaten Gianyar,-8.599643,115.252057,gianyar,True
+BL0301039,JEMBATAN KACA BALI BLANGSINGA,Umum,Blahbatuh,Kabupaten Gianyar,-8.576121,115.29065,gianyar,True
+BL0301040,Asa suka Tubing,Umum,Blahbatuh,Kabupaten Gianyar,-8.602948,115.271661,gianyar,True
+BL0301041,Pantai Pering/Segara Wilis,Alam,Blahbatuh,Kabupaten Gianyar,-8.60901,115.324073,gianyar,True
+BL0301042,"Bali Spiritual, Open Cakra, Palm Reading & Tour",Umum,Blahbatuh,Kabupaten Gianyar,-8.545233,115.31592,gianyar,True
+BL0301043,Pantai Segara Wilis,Alam,Blahbatuh,Kabupaten Gianyar,-8.60766,115.32331,gianyar,True
+BL0301044,Tegenungan Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.575362,115.28896,gianyar,True
+BL0301045,Pantai Saba,Alam,Blahbatuh,Kabupaten Gianyar,-8.608998,115.324073,gianyar,True
+BL0301046,Temesi Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.55259,115.346867,gianyar,True
+BL0301047,Pantai Keramas,Alam,Blahbatuh,Kabupaten Gianyar,-8.597746,115.339038,gianyar,True
+BL0301048,Skcript Waterfalls,Alam,Blahbatuh,Kabupaten Gianyar,-8.522172,115.284817,gianyar,True
+BL0301049,Hidden Mini Zoo Bali,Rekreasi,Blahbatuh,Kabupaten Gianyar,-8.611428,115.286545,gianyar,True
+BL0301050,Mandala Suci Wenara Wana,Umum,Blahbatuh,Kabupaten Gianyar,-8.519373,115.26063,gianyar,True
+BL0301051,"Kemenuh Butterfly Park, Bali",Rekreasi,Blahbatuh,Kabupaten Gianyar,-8.572696,115.286663,gianyar,True
+BL0301052,Blangsinga Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.575543,115.291425,gianyar,True
+BL0301053,Pura Samuan Tiga,Budaya,Blahbatuh,Kabupaten Gianyar,-8.523579,115.295319,gianyar,True
+BL0301054,Pantai Purnama ᬧᬦ᭄ᬢᬳᬶᬧᬸᬃᬡᬫ᭟,Alam,Blahbatuh,Kabupaten Gianyar,-8.619298,115.309972,gianyar,True
+BL0301055,Pondok Padang Legi Beach,Alam,Blahbatuh,Kabupaten Gianyar,-8.591642,115.348573,gianyar,True
+BL0301056,Kemenuh Monkey River,Umum,Blahbatuh,Kabupaten Gianyar,-8.568728,115.288677,gianyar,True
+BL0301057,Goa Garba,Alam,Blahbatuh,Kabupaten Gianyar,-8.508125,115.302096,gianyar,True
+BL0301058,Linggih Bali,Umum,Blahbatuh,Kabupaten Gianyar,-8.591278,115.250715,gianyar,True
+BL0301059,Seraya Budaya,Umum,Blahbatuh,Kabupaten Gianyar,-8.601307,115.253713,gianyar,True
+BL0301060,Uma Anyar Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.55927,115.291687,gianyar,True
+BL0301061,Jembatan kaca Bali Tegenungan /Bali Glass Bridge Main entrance,Umum,Blahbatuh,Kabupaten Gianyar,-8.577029,115.288962,gianyar,True
+BL0301062,Secret Waterfall,Alam,Blahbatuh,Kabupaten Gianyar,-8.506023,115.277888,gianyar,True
+BL0302001,Pura Tirta Empul,Budaya,Gianyar,Kabupaten Gianyar,-8.415659,115.315328,gianyar,True
+BL0302002,Pasar Seni Sukawati (Sukawati Art Market),Budaya,Gianyar,Kabupaten Gianyar,-8.596427,115.282425,gianyar,True
+BL0302003,Kintamani Sunrise Jeep,Rekreasi,Gianyar,Kabupaten Gianyar,-8.511232,115.26204,gianyar,True
+BL0302004,Pura Gunung Kawi Sebatu,Alam,Gianyar,Kabupaten Gianyar,-8.4046,115.293458,gianyar,True
+BL0302005,Pura Dalem Agung Padangtegal,Budaya,Gianyar,Kabupaten Gianyar,-8.518843,115.25853,gianyar,True
+BL0302006,Istana Kepresidenan Tampaksiring Bali,Budaya,Gianyar,Kabupaten Gianyar,-8.414921,115.310939,gianyar,True
+BL0302007,Pada Wareg Eco Park,Rekreasi,Gianyar,Kabupaten Gianyar,-8.454442,115.304928,gianyar,True
+BL0302008,Ubud Water Palace,Umum,Gianyar,Kabupaten Gianyar,-8.506341,115.261302,gianyar,True
+BL0302009,The Blanco Renaissance Museum,Budaya,Gianyar,Kabupaten Gianyar,-8.504956,115.2542,gianyar,True
+BL0302010,Manyar Beach,Alam,Gianyar,Kabupaten Gianyar,-8.641038,115.286982,gianyar,True
+BL0302011,Toya Selaka Waterfall,Alam,Gianyar,Kabupaten Gianyar,-8.47348,115.313265,gianyar,True
+BL0302012,Desa Wisata Taro,Umum,Gianyar,Kabupaten Gianyar,-8.385553,115.28062,gianyar,True
+BL0302013,Banjar mancingan Rice trekking,Alam,Gianyar,Kabupaten Gianyar,-8.422231,115.316958,gianyar,True
+BL0302014,Patung Bayi,Umum,Gianyar,Kabupaten Gianyar,-8.563685,115.273926,gianyar,True
+BL0302015,Tegallalang Rice Terrace,Umum,Gianyar,Kabupaten Gianyar,-8.431711,115.279303,gianyar,True
+BL0302016,KISSIDAN ECO HILL RETREAT & RESTO,Alam,Gianyar,Kabupaten Gianyar,-8.534244,115.347358,gianyar,True
+BL0302017,"Delodsema Traditional Village, Tegallalang",Budaya,Gianyar,Kabupaten Gianyar,-8.397187,115.285367,gianyar,True
+BL0302018,Desa Wisata Sayan,Umum,Gianyar,Kabupaten Gianyar,-8.506521,115.24047,gianyar,True
+BL0302019,Air Terjun Manuaba,Alam,Gianyar,Kabupaten Gianyar,-8.446642,115.290026,gianyar,True
+BL0302020,Tukad cepung waterfall,Alam,Gianyar,Kabupaten Gianyar,-8.441017,115.386808,gianyar,True
+BL0302021,Bukit Jati Sunrise Point,Alam,Gianyar,Kabupaten Gianyar,-8.534341,115.33926,gianyar,True
+BL0302022,Bangkiang Jaran,Umum,Gianyar,Kabupaten Gianyar,-8.512175,115.328465,gianyar,True
+BL0302023,Museum Puri Lukisan,Budaya,Gianyar,Kabupaten Gianyar,-8.505242,115.2603,gianyar,True
+BL0302024,Pura Mengening,Budaya,Gianyar,Kabupaten Gianyar,-8.420025,115.312027,gianyar,True
+BL0302025,Siyut Beach,Alam,Gianyar,Kabupaten Gianyar,-8.574526,115.37005,gianyar,True
+BL0302026,Subak Pulagan,Umum,Gianyar,Kabupaten Gianyar,-8.429407,115.3133,gianyar,True
+BL0302027,Pantai Pabean Ketewel ᬧᬲᬶᬄᬧᬩᬾᬬᬦ᭄ᬓᭂᬢᬾᬯᬾᬮ᭄᭟,Alam,Gianyar,Kabupaten Gianyar,-8.629426,115.299481,gianyar,True
+BL0302028,Desa Kokokan,Umum,Gianyar,Kabupaten Gianyar,-8.478438,115.276565,gianyar,True
+BL0302029,Candi Tebing Kerobokan,Umum,Gianyar,Kabupaten Gianyar,-8.485522,115.306835,gianyar,True
+BL0302030,Alun-Alun Kota Gianyar,Umum,Gianyar,Kabupaten Gianyar,-8.542445,115.329863,gianyar,True
+BL0303001,Bendungan Sidan Gianyar,Umum,Payangan,Kabupaten Gianyar,-8.317542,115.250991,gianyar,True
+BL0303002,Toyo Bulan Waterfall,Alam,Payangan,Kabupaten Gianyar,-8.450389,115.374934,gianyar,True
+BL0303003,Bali Pulina,Umum,Payangan,Kabupaten Gianyar,-8.422796,115.279038,gianyar,True
+BL0303004,Rice fields,Umum,Payangan,Kabupaten Gianyar,-8.457292,115.243507,gianyar,True
+BL0303005,Sekar Bumi Tropical Farm,Umum,Payangan,Kabupaten Gianyar,-8.343746,115.291781,gianyar,True
+BL0303006,Taman Magenda Eco Park Payangan,Rekreasi,Payangan,Kabupaten Gianyar,-8.413962,115.250167,gianyar,True
+BL0303007,Pura Gunung Lebah,Alam,Payangan,Kabupaten Gianyar,-8.504028,115.25462,gianyar,True
+BL0303008,Tukad yeh bulan,Umum,Payangan,Kabupaten Gianyar,-8.34947,115.319132,gianyar,True
+BL0303009,Kelusa Village Experience,Umum,Payangan,Kabupaten Gianyar,-8.442546,115.257188,gianyar,True
+BL0303010,Kebun Raya Gianyar,Umum,Payangan,Kabupaten Gianyar,-8.350801,115.267482,gianyar,True
+BL0303011,BALI ATV QUAD with Water Rafting Ubud,Umum,Payangan,Kabupaten Gianyar,-8.438308,115.244089,gianyar,True
+BL0303012,Jungle Swing Bali,Rekreasi,Payangan,Kabupaten Gianyar,-8.407092,115.239238,gianyar,True
+BL0303013,Yasa Putra Sedana - BALINESE SHOW,Umum,Payangan,Kabupaten Gianyar,-8.439456,115.244203,gianyar,True
+BL0303014,Abian Desa Rice Terrace,Umum,Payangan,Kabupaten Gianyar,-8.428356,115.279205,gianyar,True
+BL0303015,Bali Mesari Cycling Tours,Umum,Payangan,Kabupaten Gianyar,-8.441486,115.256755,gianyar,True
+BL0303016,Puri Agung Payangan,Budaya,Payangan,Kabupaten Gianyar,-8.432496,115.245403,gianyar,True
+BL0303017,Jembatan Kuning,Umum,Payangan,Kabupaten Gianyar,-8.350747,115.274925,gianyar,True
+BL0303018,Bali Quad Discovery Tours,Umum,Payangan,Kabupaten Gianyar,-8.328889,115.273145,gianyar,True
+BL0303019,Bali ATV n Rafting Adventure,Umum,Payangan,Kabupaten Gianyar,-8.444348,115.243583,gianyar,True
+BL0303020,U Fun Field- Swing zipline & more,Rekreasi,Payangan,Kabupaten Gianyar,-8.433414,115.27344,gianyar,True
+BL0303021,ATV Ubud Adventure,Umum,Payangan,Kabupaten Gianyar,-8.453386,115.243221,gianyar,True
+BL0303022,Love Swing Ubud,Rekreasi,Payangan,Kabupaten Gianyar,-8.501839,115.254805,gianyar,True
+BL0303023,Wisata Bukit Belong,Alam,Payangan,Kabupaten Gianyar,-8.544949,115.427654,gianyar,True
+BL0303024,Ubud Palace,Umum,Payangan,Kabupaten Gianyar,-8.506598,115.262588,gianyar,True
+BL0303025,Nukuwera Tubing Adventure & Pandawa Cafe,Umum,Payangan,Kabupaten Gianyar,-8.475464,115.279009,gianyar,True
+BL0303026,Lateng kayu Waterfall,Alam,Payangan,Kabupaten Gianyar,-8.374484,115.310078,gianyar,True
+BL0303027,Kedisan Palace,Umum,Payangan,Kabupaten Gianyar,-8.422367,115.292144,gianyar,True
+BL0303028,SURYA BINTANG SWING,Rekreasi,Payangan,Kabupaten Gianyar,-8.443279,115.231293,gianyar,True
+BL0303029,Pasar Payangan,Umum,Payangan,Kabupaten Gianyar,-8.432997,115.244957,gianyar,True
+BL0303030,Pura Agung Gunung Raung Taro,Alam,Payangan,Kabupaten Gianyar,-8.384829,115.279008,gianyar,True
+BL0303031,Jasan Waterfall,Alam,Payangan,Kabupaten Gianyar,-8.37543,115.307825,gianyar,True
+BL0303032,Desa Bukian,Umum,Payangan,Kabupaten Gianyar,-8.406617,115.265713,gianyar,True
+BL0303033,Payung Rafting Bali,Umum,Payangan,Kabupaten Gianyar,-8.443368,115.243309,gianyar,True
+BL0303034,Dukuh Asri Organic Farm,Umum,Payangan,Kabupaten Gianyar,-8.37296,115.237534,gianyar,True
+BL0303035,MADU AMERTA BHUANA,Umum,Payangan,Kabupaten Gianyar,-8.381873,115.23641,gianyar,True
+BL0303036,Pont de Campuhan,Alam,Payangan,Kabupaten Gianyar,-8.504901,115.2546,gianyar,True
+BL0303037,KUBER BALI ADVENTURE,Umum,Payangan,Kabupaten Gianyar,-8.451262,115.246112,gianyar,True
+BL0303038,Hanging Gardens Of Bali,Umum,Payangan,Kabupaten Gianyar,-8.412754,115.238639,gianyar,True
+BL0303039,Green Gadjah Ubud Bali,Umum,Payangan,Kabupaten Gianyar,-8.438256,115.251572,gianyar,True
+BL0303040,Dukuh Asri Organic Farm & Rice Field,Umum,Payangan,Kabupaten Gianyar,-8.386173,115.231437,gianyar,True
+BL0303041,Hutan Bambu,Alam,Payangan,Kabupaten Gianyar,-8.383607,115.268638,gianyar,True
+BL0304001,DESA WISATA SUKAWATI,Umum,Sukawati,Kabupaten Gianyar,-8.591766,115.28627,gianyar,True
+BL0304002,Pura Desa Lan Puseh Sukawati,Budaya,Sukawati,Kabupaten Gianyar,-8.591726,115.286252,gianyar,True
+BL0304003,Pasar Seni Guwang,Umum,Sukawati,Kabupaten Gianyar,-8.604661,115.280342,gianyar,True
+BL0304004,Pasar sukawati,Umum,Sukawati,Kabupaten Gianyar,-8.598721,115.282793,gianyar,True
+BL0304005,Taman Nusa,Rekreasi,Sukawati,Kabupaten Gianyar,-8.528812,115.356524,gianyar,True
+BL0304006,Pasar Wisata Sukawati Bali,Umum,Sukawati,Kabupaten Gianyar,-8.594962,115.28287,gianyar,True
+BL0305001,TAMAN APIS CARANA,Rekreasi,Tampaksiring,Kabupaten Gianyar,-8.414072,115.3061,gianyar,True
+BL0305002,Pura Kebo Edan,Budaya,Tampaksiring,Kabupaten Gianyar,-8.517759,115.292636,gianyar,True
+BL0305003,Tampak Siring,Umum,Tampaksiring,Kabupaten Gianyar,-8.415761,115.315076,gianyar,True
+BL0305004,Candi Tebing Gunung Kawi,Alam,Tampaksiring,Kabupaten Gianyar,-8.423066,115.312323,gianyar,True
+BL0305005,Ancut Petanu River & Waterfall,Alam,Tampaksiring,Kabupaten Gianyar,-8.419579,115.303085,gianyar,True
+BL0305006,Sangaya camping ground,Umum,Tampaksiring,Kabupaten Gianyar,-8.440249,115.313604,gianyar,True
+BL0305007,The Sukarno Center,Umum,Tampaksiring,Kabupaten Gianyar,-8.451532,115.307425,gianyar,True
+BL0305008,"Obyek Wisata Gunung Kawi, Sebatu",Alam,Tampaksiring,Kabupaten Gianyar,-8.40458,115.293439,gianyar,True
+BL0305009,Candi tebing kelebutan,Umum,Tampaksiring,Kabupaten Gianyar,-8.516388,115.287067,gianyar,True
+BL0305010,Penestanan stairs,Umum,Tampaksiring,Kabupaten Gianyar,-8.503247,115.252675,gianyar,True
+BL0305011,Pura Bukit Gundul,Alam,Tampaksiring,Kabupaten Gianyar,-8.424339,115.311928,gianyar,True
+BL0305012,Rimba Garden,Umum,Tampaksiring,Kabupaten Gianyar,-8.444729,115.310876,gianyar,True
+BL0305013,"Campuhan, Tampaksiring",Alam,Tampaksiring,Kabupaten Gianyar,-8.432522,115.317995,gianyar,True
+BL0305014,Subak Kulu,Umum,Tampaksiring,Kabupaten Gianyar,-8.443967,115.303512,gianyar,True
+BL0305015,Open Stage Pura Dalem Ubud,Budaya,Tampaksiring,Kabupaten Gianyar,-8.504634,115.258245,gianyar,True
+BL0305016,Goa Rajo Waterfall,Alam,Tampaksiring,Kabupaten Gianyar,-8.441662,115.37601,gianyar,True
+BL0305017,Puri Agung Tampaksiring,Budaya,Tampaksiring,Kabupaten Gianyar,-8.429728,115.307732,gianyar,True
+BL0305018,Pasar Tampaksiring,Umum,Tampaksiring,Kabupaten Gianyar,-8.430108,115.307909,gianyar,True
+BL0305019,Pura Pegulingan,Budaya,Tampaksiring,Kabupaten Gianyar,-8.414963,115.317681,gianyar,True
+BL0305020,Mancingan Rice Terrace Bali,Umum,Tampaksiring,Kabupaten Gianyar,-8.422935,115.31703,gianyar,True
+BL0305021,Paras Petanu Camp Club,Umum,Tampaksiring,Kabupaten Gianyar,-8.417509,115.301755,gianyar,True
+BL0305022,Pura Tirta Sudamala,Budaya,Tampaksiring,Kabupaten Gianyar,-8.475141,115.345524,gianyar,True
+BL0305023,Segara Windhu Coffee Plantation LUWAK COFFEE,Umum,Tampaksiring,Kabupaten Gianyar,-8.38713,115.334273,gianyar,True
+BL0305024,Gunung Kawi Tampaksiring,Alam,Tampaksiring,Kabupaten Gianyar,-8.42359,115.310597,gianyar,True
+BL0305025,Melayang Waterfall,Alam,Tampaksiring,Kabupaten Gianyar,-8.486745,115.284206,gianyar,True
+BL0305026,Bali Cat Poo Chino,Umum,Tampaksiring,Kabupaten Gianyar,-8.404709,115.321781,gianyar,True
+BL0305027,Pura Penataran Sasih,Budaya,Tampaksiring,Kabupaten Gianyar,-8.513991,115.293195,gianyar,True
+BL0305028,Ricefield banjar kulub,Alam,Tampaksiring,Kabupaten Gianyar,-8.448486,115.314265,gianyar,True
+BL0305029,Umah Bali Kuno coffee,Umum,Tampaksiring,Kabupaten Gianyar,-8.405964,115.320501,gianyar,True
+BL0305030,Tanah Ampo Waterfall,Alam,Tampaksiring,Kabupaten Gianyar,-8.457111,115.323667,gianyar,True
+BL0306001,Rice Terrace Trekking & Swing Uma Ceking,Rekreasi,Tegallalang,Kabupaten Gianyar,-8.43493,115.279189,gianyar,True
+BL0306002,Lingga Yoga by The Jungle Pots,Umum,Tegallalang,Kabupaten Gianyar,-8.369394,115.280332,gianyar,True
+BL0306003,Mupu Rice Terrace,Umum,Tegallalang,Kabupaten Gianyar,-8.429997,115.279454,gianyar,True
+BL0306004,WAHANA ALAM BALI PT,Rekreasi,Tegallalang,Kabupaten Gianyar,-8.430019,115.279449,gianyar,True
+BL0306005,The Fireflies Garden,Umum,Tegallalang,Kabupaten Gianyar,-8.387439,115.277521,gianyar,True
+BL0306006,Pura Dalem Kangin,Budaya,Tegallalang,Kabupaten Gianyar,-8.45251,115.279816,gianyar,True
+BL0306007,Alas Harum Bali,Umum,Tegallalang,Kabupaten Gianyar,-8.4398,115.280727,gianyar,True
+BL0306008,Ricefields Tegalalang Real,Alam,Tegallalang,Kabupaten Gianyar,-8.431839,115.281506,gianyar,True
+BL0306009,Sari Timbul Art Galery,Budaya,Tegallalang,Kabupaten Gianyar,-8.408119,115.291289,gianyar,True
+BL0306010,Ubud Jungle Swing,Rekreasi,Tegallalang,Kabupaten Gianyar,-8.452805,115.280064,gianyar,True
+BL0306011,Uma Pakel Agro Tourism & swing,Rekreasi,Tegallalang,Kabupaten Gianyar,-8.441765,115.280584,gianyar,True
+BL0306012,Bali Wana Adventure,Umum,Tegallalang,Kabupaten Gianyar,-8.434688,115.281188,gianyar,True
+BL0306013,HAPPY SWING BALI,Rekreasi,Tegallalang,Kabupaten Gianyar,-8.43146,115.276491,gianyar,True
+BL0306014,Graha Adventure Rafting,Umum,Tegallalang,Kabupaten Gianyar,-8.467846,115.249027,gianyar,True
+BL0306015,Batu Belah Waterfall,Alam,Tegallalang,Kabupaten Gianyar,-8.38935,115.300376,gianyar,True
+BL0306016,Tegallalang Rice Terrace Parking Ground,Rekreasi,Tegallalang,Kabupaten Gianyar,-8.434837,115.281322,gianyar,True
+BL0306017,Pemulan Bali Experience | Ubud Firefly Night Tour,Umum,Tegallalang,Kabupaten Gianyar,-8.357672,115.300027,gianyar,True
+BL0306018,Parking point Jasan waterfall,Alam,Tegallalang,Kabupaten Gianyar,-8.374939,115.307203,gianyar,True
+BL0306019,Sari Timbul,Umum,Tegallalang,Kabupaten Gianyar,-8.407807,115.291214,gianyar,True
+BL0306020,Pura DUUR BINGIN,Budaya,Tegallalang,Kabupaten Gianyar,-8.457812,115.27691,gianyar,True
+BL0306021,BAS De ATAYANA,Umum,Tegallalang,Kabupaten Gianyar,-8.370442,115.340412,gianyar,True
+BL0306022,Bali Local Experience,Umum,Tegallalang,Kabupaten Gianyar,-8.381519,115.27905,gianyar,True
+BL0306023,ATV Base,Umum,Tegallalang,Kabupaten Gianyar,-8.414707,115.271882,gianyar,True
+BL0306024,Air Terjun Desa Bayad,Alam,Tegallalang,Kabupaten Gianyar,-8.414473,115.301219,gianyar,True
+BL0306025,Tangkup waterfall,Alam,Tegallalang,Kabupaten Gianyar,-8.373555,115.310393,gianyar,True
+BL0306026,Yeh Pikat Waterfall,Alam,Tegallalang,Kabupaten Gianyar,-8.381105,115.279211,gianyar,True
+BL0306027,Kubu Bali Experience,Umum,Tegallalang,Kabupaten Gianyar,-8.411516,115.293195,gianyar,True
+BL0306028,Ada Garuda Museum,Budaya,Tegallalang,Kabupaten Gianyar,-8.414171,115.283177,gianyar,True
+BL0306029,ALAS TIRTA TREKKING,Umum,Tegallalang,Kabupaten Gianyar,-8.414493,115.281264,gianyar,True
+BL0306030,Pura Griya Sakti Manuaba,Budaya,Tegallalang,Kabupaten Gianyar,-8.447061,115.290067,gianyar,True
+BL0307001,Puri Saren Agung Ubud ( Puri Saren Ubud ),Budaya,Ubud,Kabupaten Gianyar,-8.506719,115.262722,gianyar,True
+BL0307002,Ubud Kecak & Fire Dance Show by Bali Performance,Budaya,Ubud,Kabupaten Gianyar,-8.503338,115.269285,gianyar,True
+BL0307003,Ubud Tourist Information Center by Putu Yoga,Umum,Ubud,Kabupaten Gianyar,-8.516375,115.265168,gianyar,True
+BL0307004,Museum Seni Agung Rai,Budaya,Ubud,Kabupaten Gianyar,-8.522807,115.263862,gianyar,True
+BL0307005,Ubud Rafting id,Umum,Ubud,Kabupaten Gianyar,-8.490176,115.246098,gianyar,True
+BL0307006,Pura Desa Adat Ubud,Budaya,Ubud,Kabupaten Gianyar,-8.506396,115.262064,gianyar,True
+BL0307007,Bali Bird Walks,Umum,Ubud,Kabupaten Gianyar,-8.508157,115.247746,gianyar,True
+BL0307008,Pura Dalem Taman Kaja,Rekreasi,Ubud,Kabupaten Gianyar,-8.506341,115.265662,gianyar,True
+BL0307009,Pasar Seni Ubud,Umum,Ubud,Kabupaten Gianyar,-8.507443,115.262985,gianyar,True
+BL0307010,Green Tunnel - Ubud Main Street,Umum,Ubud,Kabupaten Gianyar,-8.504816,115.256546,gianyar,True
+BL0307011,Kajeng Rice Field,Umum,Ubud,Kabupaten Gianyar,-8.500623,115.261832,gianyar,True
+BL0307012,ATV Ubud Bali ATVUBUD.ID,Umum,Ubud,Kabupaten Gianyar,-8.541007,115.24704,gianyar,True
+BL0307013,Puri Langon Ubud,Budaya,Ubud,Kabupaten Gianyar,-8.497598,115.264232,gianyar,True
+BL0307014,Pura Dalem Ubud,Budaya,Ubud,Kabupaten Gianyar,-8.505133,115.258299,gianyar,True
+BL0307015,Pura Taman Kemuda Saraswati,Rekreasi,Ubud,Kabupaten Gianyar,-8.506084,115.261085,gianyar,True
+BL0307016,"Ubud, bali",Umum,Ubud,Kabupaten Gianyar,-8.517393,115.259632,gianyar,True
+BL0401001,Ojear Bali HILL ( TAMAN TIRTA SARI outbound ),Alam,Baturiti,Kabupaten Tabanan,-8.302736,115.172565,tabanan,True
+BL0401002,Puri Anom Tabanan,Budaya,Baturiti,Kabupaten Tabanan,-8.536931,115.125866,tabanan,True
+BL0401003,Pura Ulun Siwi,Budaya,Baturiti,Kabupaten Tabanan,-8.539932,115.082814,tabanan,True
+BL0401004,Wisata Hutan Bambu Sandan,Alam,Baturiti,Kabupaten Tabanan,-8.327307,115.161925,tabanan,True
+BL0401005,Bukit Kahyangan,Alam,Baturiti,Kabupaten Tabanan,-8.301371,115.175333,tabanan,True
+BL0401006,Uma Kawan,Umum,Baturiti,Kabupaten Tabanan,-8.538549,115.079236,tabanan,True
+BL0401007,Pura Teratai Bang ᬧᬸᬭᬢᭂᬭᬢᬿᬩᬂ᭟,Budaya,Baturiti,Kabupaten Tabanan,-8.276199,115.148415,tabanan,True
+BL0401008,Desa wisata Baturiti,Alam,Baturiti,Kabupaten Tabanan,-8.539501,115.082345,tabanan,True
+BL0401009,Puri Anyar,Budaya,Baturiti,Kabupaten Tabanan,-8.542336,115.083399,tabanan,True
+BL0401010,Warung Rekreasi Bedugul,Rekreasi,Baturiti,Kabupaten Tabanan,-8.282154,115.163116,tabanan,True
+BL0401011,Nature camp bedugul,Alam,Baturiti,Kabupaten Tabanan,-8.261642,115.172896,tabanan,True
+BL0401012,Ayudia Camp,Umum,Baturiti,Kabupaten Tabanan,-8.283667,115.162356,tabanan,True
+BL0401013,Air Panas Angseri,Umum,Baturiti,Kabupaten Tabanan,-8.354649,115.157524,tabanan,True
+BL0401014,Bali Outbound & Farmstay (BOF),Rekreasi,Baturiti,Kabupaten Tabanan,-8.321742,115.176986,tabanan,True
+BL0401015,Loket Kebun Raya Bedugul,Umum,Baturiti,Kabupaten Tabanan,-8.281522,115.156322,tabanan,True
+BL0401016,Besikalung Waterfall,Alam,Baturiti,Kabupaten Tabanan,-8.369276,115.140891,tabanan,True
+BL0401017,Tirta Mampeh Waterfall,Alam,Baturiti,Kabupaten Tabanan,-8.25423,115.179959,tabanan,True
+BL0401018,The polumb garden bedugul,Umum,Baturiti,Kabupaten Tabanan,-8.263609,115.182624,tabanan,True
+BL0401019,B'Duur Camping Bedugul,Umum,Baturiti,Kabupaten Tabanan,-8.284792,115.16244,tabanan,True
+BL0401020,GHANA Wibisana strawberry gardens,Umum,Baturiti,Kabupaten Tabanan,-8.257881,115.157131,tabanan,True
+BL0401021,NAPAK TILAS HERBS GARDEN,Umum,Baturiti,Kabupaten Tabanan,-8.315035,115.1764,tabanan,True
+BL0401022,ᬯ᬴ᬶᬳᬭᬫᬳᬯ᬴ᬶᬭᬤᬾᬲᬅᬤᬢ᭄ᬩᬢᬸᬜ᭟ Vihara Mahavira Desa Adat Batunya,Budaya,Baturiti,Kabupaten Tabanan,-8.285803,115.167745,tabanan,True
+BL0401023,Taman bunga bedugul,Rekreasi,Baturiti,Kabupaten Tabanan,-8.301971,115.15916,tabanan,True
+BL0401024,Dermaga Bedugul,Umum,Baturiti,Kabupaten Tabanan,-8.283877,115.174744,tabanan,True
+BL0401025,Botanical Garden Lake View,Alam,Baturiti,Kabupaten Tabanan,-8.271377,115.156588,tabanan,True
+BL0401026,Taman Wisata Luih,Rekreasi,Baturiti,Kabupaten Tabanan,-8.522596,115.106955,tabanan,True
+BL0401027,Puri Agung Kerambitan,Budaya,Baturiti,Kabupaten Tabanan,-8.547026,115.079887,tabanan,True
+BL0401028,Taman Danu Camp Bedugul,Rekreasi,Baturiti,Kabupaten Tabanan,-8.263128,115.172274,tabanan,True
+BL0401029,ᬩᬮᬾᬓᬸᬮ᭄ᬓᬸᬮ᭄ᬧᬸᬭᬉᬮᬸᬦ᭄ᬤᬦᬸᬩᭂᬭᬢᬦ᭄᭟ Bale Kulkul Pura Ulun Danu Beratan,Alam,Baturiti,Kabupaten Tabanan,-8.275886,115.166048,tabanan,True
+BL0401030,Air Terjun Sing Sing Angin,Alam,Baturiti,Kabupaten Tabanan,-8.44839,115.0524,tabanan,True
+BL0401031,Wisata Grembengan,Umum,Baturiti,Kabupaten Tabanan,-8.567842,115.115156,tabanan,True
+BL0401032,"Joko Strawberry, Bedugul",Umum,Baturiti,Kabupaten Tabanan,-8.263369,115.181198,tabanan,True
+BL0401033,New Rekreasi Tepi Danau Beratan,Alam,Baturiti,Kabupaten Tabanan,-8.283882,115.174201,tabanan,True
+BL0401034,Jatiluwih,Alam,Baturiti,Kabupaten Tabanan,-8.370094,115.131227,tabanan,True
+BL0401035,Bali Strawberry Panoramic Terrace,Umum,Baturiti,Kabupaten Tabanan,-8.296339,115.175517,tabanan,True
+BL0401036,Pos Siaga Bedugul*,Umum,Baturiti,Kabupaten Tabanan,-8.27812,115.165285,tabanan,True
+BL0401037,View pinggir danau Beratan Bedugul Bali,Alam,Baturiti,Kabupaten Tabanan,-8.264791,115.183628,tabanan,True
+BL0401038,Fresh Strawberry,Umum,Baturiti,Kabupaten Tabanan,-8.28234,115.157477,tabanan,True
+BL0401039,Pemandian Air Panas Belulang,Alam,Baturiti,Kabupaten Tabanan,-8.396634,115.140749,tabanan,True
+BL0401040,The SILA'S Agrotourism,Umum,Baturiti,Kabupaten Tabanan,-8.300645,115.160688,tabanan,True
+BL0401041,Ulun Danu Temple Boat Tour,Budaya,Baturiti,Kabupaten Tabanan,-8.280434,115.165425,tabanan,True
+BL0401042,Tibu Sampi Waterfall,Alam,Baturiti,Kabupaten Tabanan,-8.434664,115.065817,tabanan,True
+BL0401043,08. Life Farm,Umum,Baturiti,Kabupaten Tabanan,-8.25753,115.158225,tabanan,True
+BL0401044,Campuhan Antapan Waterfall,Alam,Baturiti,Kabupaten Tabanan,-8.359339,115.194714,tabanan,True
+BL0401045,Bayan Ancient Tree,Umum,Baturiti,Kabupaten Tabanan,-8.406553,115.18692,tabanan,True
+BL0401046,Cocoa Land Bali,Umum,Baturiti,Kabupaten Tabanan,-8.37801,115.194611,tabanan,True
+BL0401047,"Br. Kerobokan, Mekarsari, Baturiti, Tabanan.",Alam,Baturiti,Kabupaten Tabanan,-8.3663,115.19654,tabanan,True
+BL0401048,The Blooms,Umum,Baturiti,Kabupaten Tabanan,-8.302095,115.158774,tabanan,True
+BL0401049,Petik stroberi bu made,Umum,Baturiti,Kabupaten Tabanan,-8.264458,115.164935,tabanan,True
+BL0401050,Puncak Indah Bedugul,Umum,Baturiti,Kabupaten Tabanan,-8.278235,115.165348,tabanan,True
+BL0401051,Kebun Raya Eka Karya Bali,Umum,Baturiti,Kabupaten Tabanan,-8.276122,115.154203,tabanan,True
+BL0401052,Eka Tirta Natural Hot Spring,Alam,Baturiti,Kabupaten Tabanan,-8.371906,115.166001,tabanan,True
+BL0401053,TAPSA (Taman Alas Permata Sari),Rekreasi,Baturiti,Kabupaten Tabanan,-8.451188,115.139642,tabanan,True
+BL0401054,DESA WISATA PINGE,Umum,Baturiti,Kabupaten Tabanan,-8.390309,115.179033,tabanan,True
+BL0401055,Pasar Tradisional Bedugul,Umum,Baturiti,Kabupaten Tabanan,-8.282517,115.162253,tabanan,True
+BL0402001,Goa Selomangleng,Alam,Kediri,Kabupaten Tabanan,-7.807188,111.972672,tabanan,True
+BL0402002,Pura Malen,Budaya,Kediri,Kabupaten Tabanan,-8.328639,115.063962,tabanan,True
+BL0402003,Nuanu,Umum,Kediri,Kabupaten Tabanan,-8.630496,115.100459,tabanan,True
+BL0402004,Carik Padang Village,Umum,Kediri,Kabupaten Tabanan,-8.565882,115.151584,tabanan,True
+BL0402005,Air Terjun Blemantung,Alam,Kediri,Kabupaten Tabanan,-8.31907,115.044453,tabanan,True
+BL0402006,Laduma Pinge,Umum,Kediri,Kabupaten Tabanan,-8.384878,115.18052,tabanan,True
+BL0402007,Pantai Kutikan,Alam,Kediri,Kabupaten Tabanan,-8.615876,115.08512,tabanan,True
+BL0402008,Pantai Yeh Leh,Alam,Kediri,Kabupaten Tabanan,-8.465667,114.914131,tabanan,True
+BL0402009,Belimbing Rice Terraces,Umum,Kediri,Kabupaten Tabanan,-8.421042,115.030256,tabanan,True
+BL0402010,Taman Wisata Tirtoyoso Park,Rekreasi,Kediri,Kabupaten Tabanan,-7.816438,112.029748,tabanan,True
+BL0402011,Taman Pujaan Bangsa Margarana,Rekreasi,Kediri,Kabupaten Tabanan,-8.465014,115.163749,tabanan,True
+BL0402012,Pantai Bonian,Alam,Kediri,Kabupaten Tabanan,-8.51559,114.98218,tabanan,True
+BL0402013,Air Terjun Dolo,Alam,Kediri,Kabupaten Tabanan,-7.867689,111.833469,tabanan,True
+BL0402014,Wahana Wisata Sambhrama Ashram,Rekreasi,Kediri,Kabupaten Tabanan,-8.377287,115.151757,tabanan,True
+BL0402015,Taman Sari Buwana - Balinese Traditional Farming,Rekreasi,Kediri,Kabupaten Tabanan,-8.47766,115.149152,tabanan,True
+BL0402016,BHUMA Light House,Umum,Kediri,Kabupaten Tabanan,-8.63039,115.094509,tabanan,True
+BL0402017,Babahan Crystal Water,Umum,Kediri,Kabupaten Tabanan,-8.372416,115.144134,tabanan,True
+BL0402018,Gumul Paradise Island,Umum,Kediri,Kabupaten Tabanan,-7.811681,112.061169,tabanan,True
+BL0402019,Tanjung Kedungu,Umum,Kediri,Kabupaten Tabanan,-8.612747,115.083216,tabanan,True
+BL0402020,Air terjun pangkung tibah,Alam,Kediri,Kabupaten Tabanan,-8.591984,115.09353,tabanan,True
+BL0402021,Taman Sri Wedari(ᬢᬫᬦ᭄ᬱ᭄ᬭᬶᬯᭂᬤᬭᬶ),Rekreasi,Kediri,Kabupaten Tabanan,-8.540288,115.137453,tabanan,True
+BL0402022,Taman Hutan Joyoboyo Kediri,Alam,Kediri,Kabupaten Tabanan,-7.818138,112.029716,tabanan,True
+BL0402023,Air terjun Timan Agung,Alam,Kediri,Kabupaten Tabanan,-8.574044,115.048971,tabanan,True
+BL0402024,Wisata Sempu Exotic Park,Rekreasi,Kediri,Kabupaten Tabanan,-7.960526,112.217889,tabanan,True
+BL0402025,Air terjun buwit,Alam,Kediri,Kabupaten Tabanan,-8.614873,115.114429,tabanan,True
+BL0402026,Pangkung Tibah River Tour_mancing,Umum,Kediri,Kabupaten Tabanan,-8.589287,115.072118,tabanan,True
+BL0402027,Tempat wisata,Umum,Kediri,Kabupaten Tabanan,-8.547744,115.137384,tabanan,True
+BL0402028,Air Terjun Irenggolo,Alam,Kediri,Kabupaten Tabanan,-7.863541,111.850352,tabanan,True
+BL0402029,Gerbang Tanah Lot,Budaya,Kediri,Kabupaten Tabanan,-8.616065,115.090966,tabanan,True
+BL0402030,Pantai Panggungan,Alam,Kediri,Kabupaten Tabanan,-8.61316,115.083832,tabanan,True
+BL0402031,Yeh Panes Penatahan,Umum,Kediri,Kabupaten Tabanan,-8.434062,115.124881,tabanan,True
+BL0402032,Pantai Kelecung,Alam,Kediri,Kabupaten Tabanan,-8.546741,115.014082,tabanan,True
+BL0402033,Tanah Lot Temple Square,Budaya,Kediri,Kabupaten Tabanan,-8.616699,115.086899,tabanan,True
+BL0402034,Pantai Abian Kapas,Alam,Kediri,Kabupaten Tabanan,-8.558909,115.03153,tabanan,True
+BL0402035,Pantai Selabih,Alam,Kediri,Kabupaten Tabanan,-8.467699,114.917475,tabanan,True
+BL0402036,Daya Tarik Wisata Jogging Track Jalan Usaha Tani Desa Cepaka,Budaya,Kediri,Kabupaten Tabanan,-8.597078,115.148796,tabanan,True
+BL0403001,Pantai Batu Tampih,Alam,Kerambitan,Kabupaten Tabanan,-8.595406,115.07176,tabanan,True
+BL0403002,Pantai Kelating,Alam,Kerambitan,Kabupaten Tabanan,-8.579111,115.055931,tabanan,True
+BL0403003,Pantai Pasut,Alam,Kerambitan,Kabupaten Tabanan,-8.563438,115.036742,tabanan,True
+BL0403004,Pantai Pasut,Alam,Kerambitan,Kabupaten Tabanan,-8.563438,115.036742,tabanan,True
+BL0403005,Uma Urip Timpag,Umum,Kerambitan,Kabupaten Tabanan,-8.488475,115.089867,tabanan,True
+BL0403006,Subak Tegal Seka,Umum,Kerambitan,Kabupaten Tabanan,-8.473141,115.09636,tabanan,True
+BL0403007,Wisata Alam Dudu,Umum,Kerambitan,Kabupaten Tabanan,-8.540791,115.072036,tabanan,True
+BL0403008,TBK Bali,Umum,Kerambitan,Kabupaten Tabanan,-8.557555,115.047354,tabanan,True
+BL0403009,Saren Kawan Artistic,Budaya,Kerambitan,Kabupaten Tabanan,-8.549964,115.118027,tabanan,True
+BL0403010,Kelating Beach,Alam,Kerambitan,Kabupaten Tabanan,-8.579111,115.055931,tabanan,True
+BL0403011,Jogging Track Meliling Kangin,Umum,Kerambitan,Kabupaten Tabanan,-8.511249,115.081556,tabanan,True
+BL0403012,Baturiti Bersemi Desa Wisata,Alam,Kerambitan,Kabupaten Tabanan,-8.543422,115.080056,tabanan,True
+BL0403013,Bendungan Telaga Tunjung,Umum,Kerambitan,Kabupaten Tabanan,-8.473829,115.098255,tabanan,True
+BL0404001,PURI TAMAN MARGA,Rekreasi,Marga,Kabupaten Tabanan,-8.471061,115.167314,tabanan,True
+BL0404002,Wisata Spiritual Tirtha Nadi,Umum,Marga,Kabupaten Tabanan,-8.46875,115.174746,tabanan,True
+BL0404003,Pantai Pandawa,Alam,Marga,Kabupaten Tabanan,-8.409518,115.188916,tabanan,True
+BL0404004,Bali Experience Adventure,Umum,Marga,Kabupaten Tabanan,-8.450625,115.203844,tabanan,True
+BL0404005,ᬫᭀᬦᬸᬫᬾᬦ᭄ᬧᬜ᭄ᬘᬪᬓ᭄ᬢᬶ᭟ Monumen Panca Bhakti,Budaya,Marga,Kabupaten Tabanan,-8.465812,115.163484,tabanan,True
+BL0404006,Lumbung view,Umum,Marga,Kabupaten Tabanan,-8.475587,114.998248,tabanan,True
+BL0404007,Wisata Uma Piak,Umum,Marga,Kabupaten Tabanan,-8.405552,115.104979,tabanan,True
+BL0404008,Taman Griya Traditional Living and Sport Activity,Rekreasi,Marga,Kabupaten Tabanan,-8.495588,115.154835,tabanan,True
+BL0404009,Centre Point Jatiluwih,Alam,Marga,Kabupaten Tabanan,-8.370917,115.136459,tabanan,True
+BL0404010,Pantai Soka,Alam,Marga,Kabupaten Tabanan,-8.528046,114.99525,tabanan,True
+BL0404011,Wisata Mini rafting & Penglukatan Yeh Sungi Belayu,Umum,Marga,Kabupaten Tabanan,-8.512004,115.16976,tabanan,True
+BL0404012,Desa Wisata Tajen,Umum,Marga,Kabupaten Tabanan,-8.444892,115.148582,tabanan,True
+BL0404013,Pantai Mejan,Alam,Marga,Kabupaten Tabanan,-8.499046,114.958636,tabanan,True
+BL0404014,"Taman Rekreasi Kolam Renang ""Campuhan Yeh Kakul""",Alam,Marga,Kabupaten Tabanan,-8.415823,115.183772,tabanan,True
+BL0404015,Pantai Antap,Alam,Marga,Kabupaten Tabanan,-8.538218,115.001203,tabanan,True
+BL0404016,Bumi Perkemahan Wana Harum Sekartaji,Budaya,Marga,Kabupaten Tabanan,-8.477378,115.143688,tabanan,True
+BL0404017,pantai kuta,Alam,Marga,Kabupaten Tabanan,-8.409518,115.188916,tabanan,True
+BL0404018,Taman Bung Karno ᬢᬫᬦ᭄ ᬩᬸᬂ ᬓᬃᬡᭀ᭟,Rekreasi,Marga,Kabupaten Tabanan,-8.537492,115.126406,tabanan,True
+BL0404019,Argo Wisata Marga Jaya,Umum,Marga,Kabupaten Tabanan,-8.414699,115.181554,tabanan,True
+BL0404020,Patung Buddha Tidur Pupuan Tabanan,Umum,Marga,Kabupaten Tabanan,-8.31969,115.017687,tabanan,True
+BL0405001,Air Panas Penatahan,Umum,Penebel,Kabupaten Tabanan,-8.438534,115.130981,tabanan,True
+BL0405002,The Valley Batukaru,Umum,Penebel,Kabupaten Tabanan,-8.444871,115.115467,tabanan,True
+BL0405003,Desa Wisata Jatiluwih Rice Terrace,Alam,Penebel,Kabupaten Tabanan,-8.362628,115.1379,tabanan,True
+BL0405004,Bendungan Yeh Aya Hulu,Umum,Penebel,Kabupaten Tabanan,-8.364263,115.137981,tabanan,True
+BL0405005,Pura Luhur Batukaru,Budaya,Penebel,Kabupaten Tabanan,-8.372008,115.10258,tabanan,True
+BL0406001,Pura Luhur Tambawaras ᬧᬸᬭ ᬮᬸᬳᬸᬃ ᬢᬫ᭄ᬩᬯᬭᬲ᭄,Budaya,Pupuan,Kabupaten Tabanan,-8.410826,115.090857,tabanan,True
+BL0406002,Pemandian Air Panas Penatahan Kaja,Alam,Pupuan,Kabupaten Tabanan,-8.434072,115.124781,tabanan,True
+BL0406003,Taman Cinta Hidden Camp,Rekreasi,Pupuan,Kabupaten Tabanan,-8.356067,115.046019,tabanan,True
+BL0406004,Kubu Bali WCC,Umum,Pupuan,Kabupaten Tabanan,-8.443456,115.127349,tabanan,True
+BL0406005,Vihara Dharma Giri,Umum,Pupuan,Kabupaten Tabanan,-8.319541,115.017628,tabanan,True
+BL0406006,Yeh Aya Waterfall,Alam,Pupuan,Kabupaten Tabanan,-8.388456,114.94938,tabanan,True
+BL0406007,Pura Siwa -,Budaya,Pupuan,Kabupaten Tabanan,-8.328005,115.065266,tabanan,True
+BL0406008,Waterfall Pupuan,Alam,Pupuan,Kabupaten Tabanan,-8.319437,115.044438,tabanan,True
+BL0406009,I LOVE SANDA VILLAGE,Umum,Pupuan,Kabupaten Tabanan,-8.369855,115.030124,tabanan,True
+BL0406010,Ranggon d'tukad,Umum,Pupuan,Kabupaten Tabanan,-8.363734,115.032441,tabanan,True
+BL0406011,Singing Sade Waterfall,Alam,Pupuan,Kabupaten Tabanan,-8.405106,115.028249,tabanan,True
+BL0406012,Dauh Saba Culture Farm,Umum,Pupuan,Kabupaten Tabanan,-8.31564,115.037846,tabanan,True
+BL0406013,Embung Sanda,Umum,Pupuan,Kabupaten Tabanan,-8.358773,115.052706,tabanan,True
+BL0406014,Pura Luhur Mekori,Budaya,Pupuan,Kabupaten Tabanan,-8.38747,115.035241,tabanan,True
+BL0406015,Rice Field Viewpoint,Umum,Pupuan,Kabupaten Tabanan,-8.402981,115.041626,tabanan,True
+BL0406016,Rest Area Yeh Leh Beach,Alam,Pupuan,Kabupaten Tabanan,-8.466412,114.915006,tabanan,True
+BL0408001,pertigaan sawah--belimbing,Alam,Selemadeg Barat,Kabupaten Tabanan,-8.431818,115.045338,tabanan,True
+BL0408002,Grojogan ning,Umum,Selemadeg Barat,Kabupaten Tabanan,-8.45625,114.932686,tabanan,True
+BL0408003,Pantai Batu Lumbang,Alam,Selemadeg Barat,Kabupaten Tabanan,-8.524184,114.990497,tabanan,True
+BL0408004,Nagasari Adventure,Umum,Selemadeg Barat,Kabupaten Tabanan,-8.463598,115.00388,tabanan,True
+BL0408005,Pura luhur semulungan,Budaya,Selemadeg Barat,Kabupaten Tabanan,-8.558208,115.029728,tabanan,True
+BL0408006,Selabih Village,Umum,Selemadeg Barat,Kabupaten Tabanan,-8.46775,114.929244,tabanan,True
+BL0408007,Bali SELFIE Sesandan Heritage SWING,Rekreasi,Selemadeg Barat,Kabupaten Tabanan,-8.46479,115.053013,tabanan,True
+BL0408008,CEKIK BERSERI,Umum,Selemadeg Barat,Kabupaten Tabanan,-8.525916,115.027769,tabanan,True
+BL0408009,Tebing Balian,Umum,Selemadeg Barat,Kabupaten Tabanan,-8.501933,114.960358,tabanan,True
+BL0408010,LOVE RIVE WATERFALL,Alam,Selemadeg Barat,Kabupaten Tabanan,-8.463678,115.052992,tabanan,True
+BL0408011,Umadhatu Waterpark,Rekreasi,Selemadeg Barat,Kabupaten Tabanan,-8.4986,115.054052,tabanan,True
+BL0408012,Desa Wisata Kaba-Kaba,Umum,Selemadeg Barat,Kabupaten Tabanan,-8.606214,115.139045,tabanan,True
+BL0408013,View persawahan,Alam,Selemadeg Barat,Kabupaten Tabanan,-8.529178,115.014945,tabanan,True
+BL0408014,WISATA LUMBUNG,Umum,Selemadeg Barat,Kabupaten Tabanan,-8.474754,114.998155,tabanan,True
+BL0409001,Batur Garden,Alam,Selemadeg Timur,Kabupaten Tabanan,-8.48377,115.074703,tabanan,True
+BL0409002,Pura Luhur Srijong,Budaya,Selemadeg Timur,Kabupaten Tabanan,-8.525915,114.993459,tabanan,True
+BL0409003,Kemetug Eco Reserve,Umum,Selemadeg Timur,Kabupaten Tabanan,-8.439718,115.067858,tabanan,True
+BL0409004,The Hidden Waterfall of Pangkung Bengkel,Alam,Selemadeg Timur,Kabupaten Tabanan,-8.453837,114.943821,tabanan,True
+BL0409005,Pantai Bebali,Alam,Selemadeg Timur,Kabupaten Tabanan,-8.541873,115.008672,tabanan,True
+BL0410001,Pura Batu Bolong ᬧᬸᬭ ᬩᬢᬸᬩᭀᬮᭀᬂ᭟,Budaya,Tabanan,Kabupaten Tabanan,-8.618294,115.086024,tabanan,True
+BL0410002,Hutan Bambu,Alam,Tabanan,Kabupaten Tabanan,-8.352099,115.161729,tabanan,True
+BL0410003,Pewaregan puraluhur tanah lot,Budaya,Tabanan,Kabupaten Tabanan,-8.6193,115.087128,tabanan,True
+BL0410004,Pantai Nyanyi,Alam,Tabanan,Kabupaten Tabanan,-8.633662,115.097835,tabanan,True
+BL0410005,Wisata ATV Bali,Umum,Tabanan,Kabupaten Tabanan,-8.572982,115.095752,tabanan,True
+BL0410006,PANGKUNG TIBAH BEACH,Alam,Tabanan,Kabupaten Tabanan,-8.60636,115.081725,tabanan,True
+BL0501001,Pemandian Air Panas Banjar,Alam,Banjar,Kabupaten Buleleng,-8.210606,114.967019,buleleng,True
+BL0501002,Gitgit Waterfall,Alam,Banjar,Kabupaten Buleleng,-8.187898,115.13654,buleleng,True
+BL0501003,Air Terjun Bertingkat,Alam,Banjar,Kabupaten Buleleng,-8.198176,115.13948,buleleng,True
+BL0501004,Air Terjun Kroya Sambangan,Alam,Banjar,Kabupaten Buleleng,-8.172779,115.104605,buleleng,True
+BL0501005,Banyumala Waterfall,Alam,Banjar,Kabupaten Buleleng,-8.217187,115.101681,buleleng,True
+BL0501006,Pantai Kerobokan Singaraja,Alam,Banjar,Kabupaten Buleleng,-8.081773,115.118592,buleleng,True
+BL0501007,"Air Terjun Jembong, Ambengan",Alam,Banjar,Kabupaten Buleleng,-8.188461,115.11713,buleleng,True
+BL0501008,Air Terjun Sing Sing,Alam,Banjar,Kabupaten Buleleng,-8.184787,115.000866,buleleng,True
+BL0501009,Air Terjun Melanting,Alam,Banjar,Kabupaten Buleleng,-8.260884,115.062733,buleleng,True
+BL0501010,Krisna Funtasticland,Umum,Banjar,Kabupaten Buleleng,-8.178919,114.994278,buleleng,True
+BL0501011,Puri Agung Singaraja,Budaya,Banjar,Kabupaten Buleleng,-8.126016,115.096926,buleleng,True
+BL0501012,Grokgak Dam,Umum,Banjar,Kabupaten Buleleng,-8.212034,114.780805,buleleng,True
+BL0501013,Puncak Wanagiri,Umum,Banjar,Kabupaten Buleleng,-8.237139,115.141779,buleleng,True
+BL0501014,Pantai Giri Emas,Alam,Banjar,Kabupaten Buleleng,-8.07642,115.133918,buleleng,True
+BL0501015,wisata lumba lumba lovina_dolphin35,Umum,Banjar,Kabupaten Buleleng,-8.164044,115.021541,buleleng,True
+BL0501016,Aling-Aling Waterfall,Alam,Banjar,Kabupaten Buleleng,-8.174612,115.104728,buleleng,True
+BL0501017,Wanagiri Hidden Hill Bali,Alam,Banjar,Kabupaten Buleleng,-8.23966,115.107787,buleleng,True
+BL0501018,Kawasan Wisata Ex. Pelabuhan Buleleng,Umum,Banjar,Kabupaten Buleleng,-8.103931,115.090031,buleleng,True
+BL0502001,Bengbengan Waterfall,Alam,Buleleng,Kabupaten Buleleng,-8.202812,115.189938,buleleng,True
+BL0502002,Pantai Celuk Agung Anturan,Alam,Buleleng,Kabupaten Buleleng,-8.146209,115.043589,buleleng,True
+BL0502003,MRX LOVINA BALI,Umum,Buleleng,Kabupaten Buleleng,-8.152583,115.03234,buleleng,True
+BL0502004,Lovina Dolphin Watching,Umum,Buleleng,Kabupaten Buleleng,-8.164124,115.02145,buleleng,True
+BL0502005,Happy Beach Tukad Mungga,Alam,Buleleng,Kabupaten Buleleng,-8.136004,115.053823,buleleng,True
+BL0502006,Taman Bidadari,Rekreasi,Buleleng,Kabupaten Buleleng,-8.237912,114.968191,buleleng,True
+BL0502007,Taman Kota Singaraja,Rekreasi,Buleleng,Kabupaten Buleleng,-8.117233,115.091353,buleleng,True
+BL0502008,Air Terjun Candikuning,Alam,Buleleng,Kabupaten Buleleng,-8.181932,115.150499,buleleng,True
+BL0502009,Krisna Water Sports,Umum,Buleleng,Kabupaten Buleleng,-8.180541,114.986529,buleleng,True
+BL0502010,Wana Ayu Waterfall,Alam,Buleleng,Kabupaten Buleleng,-8.155694,115.116858,buleleng,True
+BL0502011,Fiji Waterfall,Alam,Buleleng,Kabupaten Buleleng,-8.180456,115.18156,buleleng,True
+BL0502012,Monumen Perjuangan,Budaya,Buleleng,Kabupaten Buleleng,-8.113089,115.089331,buleleng,True
+BL0502013,Air Terjun Golden Valley,Alam,Buleleng,Kabupaten Buleleng,-8.25432,115.073584,buleleng,True
+BL0502014,Candi Budha Kalibukbuk,Umum,Buleleng,Kabupaten Buleleng,-8.163683,115.031635,buleleng,True
+BL0502015,Gerokgak Sunrise View Point (Nyoman Hendradika),Umum,Buleleng,Kabupaten Buleleng,-8.19302,114.845487,buleleng,True
+BL0502016,Dolphin Watching Lovina,Umum,Buleleng,Kabupaten Buleleng,-8.14649,115.043752,buleleng,True
+BL0502017,Wisata Pantai penimbangan,Alam,Buleleng,Kabupaten Buleleng,-8.12312,115.06371,buleleng,True
+BL0502018,Air Terjun Cemara wanagiri,Alam,Buleleng,Kabupaten Buleleng,-8.206438,115.107703,buleleng,True
+BL0502019,Taman Kebangsaan,Rekreasi,Buleleng,Kabupaten Buleleng,-8.103779,115.091081,buleleng,True
+BL0502020,Bali Handara Gate,Umum,Buleleng,Kabupaten Buleleng,-8.252995,115.158276,buleleng,True
+BL0502021,Colek Pamor Waterfall,Alam,Buleleng,Kabupaten Buleleng,-8.19547,115.136429,buleleng,True
+BL0502022,Taman Wisata Alam Danau Buyan - Danau Tamblingan,Alam,Buleleng,Kabupaten Buleleng,-8.247925,115.098167,buleleng,True
+BL0502023,Taman Bung Karno,Rekreasi,Buleleng,Kabupaten Buleleng,-8.134624,115.100522,buleleng,True
+BL0502024,Bali Twin Lake Trekking Point,Alam,Buleleng,Kabupaten Buleleng,-8.24733,115.099107,buleleng,True
+BL0502025,Air Terjun Carat,Alam,Buleleng,Kabupaten Buleleng,-8.136517,115.225644,buleleng,True
+BL0502026,Wisata Monyet,Umum,Buleleng,Kabupaten Buleleng,-8.238056,115.141344,buleleng,True
+BL0502027,Red Coral waterfall,Alam,Buleleng,Kabupaten Buleleng,-8.25809,115.069827,buleleng,True
+BL0502028,Wisata Kubu Abian Bagus,Umum,Buleleng,Kabupaten Buleleng,-8.133996,115.188191,buleleng,True
+BL0502029,Bukit Teletubies Kubutambahan,Alam,Buleleng,Kabupaten Buleleng,-8.080561,115.198119,buleleng,True
+BL0502030,ᬧᬸᬭᬶᬓᬗᬶᬦᬦ᭄ᬩᬸᬮᬾᬮᬾᬂ᭟ Puri Kanginan Buleleng,Budaya,Buleleng,Kabupaten Buleleng,-8.124425,115.097176,buleleng,True
+BL0502031,Pantai Skip,Alam,Buleleng,Kabupaten Buleleng,-8.108476,115.079242,buleleng,True
+BL0502032,Kolam Renang Air Sanih,Umum,Buleleng,Kabupaten Buleleng,-8.077864,115.217038,buleleng,True
+BL0502033,Pantai Lovina,Alam,Buleleng,Kabupaten Buleleng,-8.163427,115.021706,buleleng,True
+BL0502034,Soendaram Spa & Wellness Lovina,Umum,Buleleng,Kabupaten Buleleng,-8.184862,115.105093,buleleng,True
+BL0502035,Swing and Attraction Wanagiri,Rekreasi,Buleleng,Kabupaten Buleleng,-8.203447,115.1384,buleleng,True
+BL0502036,TWA Danau Buyan-Danau Tamblingan,Alam,Buleleng,Kabupaten Buleleng,-8.250904,115.130577,buleleng,True
+BL0502037,Pantai Pasir Putih Lovina,Alam,Buleleng,Kabupaten Buleleng,-8.161273,115.024501,buleleng,True
+BL0502038,Dermaga Cinta,Umum,Buleleng,Kabupaten Buleleng,-8.15972,115.025634,buleleng,True
+BL0502039,Gatep Lawas Ambengan,Umum,Buleleng,Kabupaten Buleleng,-8.189648,115.113445,buleleng,True
+BL0502040,Dolphin Sunrise Lovina,Umum,Buleleng,Kabupaten Buleleng,-8.151158,115.035643,buleleng,True
+BL0502041,Blue Lagoon Sambangan,Umum,Buleleng,Kabupaten Buleleng,-8.177354,115.106228,buleleng,True
+BL0502042,Air Terjun Tirta Buana,Alam,Buleleng,Kabupaten Buleleng,-8.205714,115.161662,buleleng,True
+BL0502043,Klenteng Ling Gwan Kiong,Umum,Buleleng,Kabupaten Buleleng,-8.103899,115.089833,buleleng,True
+BL0502044,Pantai Camplung,Alam,Buleleng,Kabupaten Buleleng,-8.116573,115.072779,buleleng,True
+BL0502045,Air Terjun Tembok Barak,Alam,Buleleng,Kabupaten Buleleng,-8.144509,115.100395,buleleng,True
+BL0502046,Wisata Dolphin Lovina,Umum,Buleleng,Kabupaten Buleleng,-8.146342,115.043093,buleleng,True
+BL0503001,GIRI LUWIH Agro Coffee Adventure,Umum,Busungbiu,Kabupaten Buleleng,-8.235866,115.134866,buleleng,True
+BL0503002,Sekumpul waterfall,Alam,Busungbiu,Kabupaten Buleleng,-8.177531,115.182582,buleleng,True
+BL0503003,Sunset Tembau,Umum,Busungbiu,Kabupaten Buleleng,-8.162633,115.110979,buleleng,True
+BL0503004,Munduk Wilderness Outdoor Activities,Umum,Busungbiu,Kabupaten Buleleng,-8.285768,115.081528,buleleng,True
+BL0503005,Rice terrace,Umum,Busungbiu,Kabupaten Buleleng,-8.264574,114.965405,buleleng,True
+BL0503006,️travelmelali,Umum,Busungbiu,Kabupaten Buleleng,-8.257582,114.971195,buleleng,True
+BL0503007,Lapangan Kecamatan Busungbiu,Umum,Busungbiu,Kabupaten Buleleng,-8.255895,114.962835,buleleng,True
+BL0503008,Pantai Tanjung Karang Patas (TKP),Alam,Busungbiu,Kabupaten Buleleng,-8.186103,114.817294,buleleng,True
+BL0503009,Danau Tamblingan,Alam,Busungbiu,Kabupaten Buleleng,-8.264702,115.091894,buleleng,True
+BL0503010,taman rekreasi camping ground new buyan liang,Rekreasi,Busungbiu,Kabupaten Buleleng,-8.247264,115.135022,buleleng,True
+BL0503011,Mesusun waterfall,Alam,Busungbiu,Kabupaten Buleleng,-8.203622,115.007511,buleleng,True
+BL0503012,Twin Waterfall Wanagiri,Alam,Busungbiu,Kabupaten Buleleng,-8.215095,115.116941,buleleng,True
+BL0503013,Taman Sri Widari,Rekreasi,Busungbiu,Kabupaten Buleleng,-8.250761,114.994178,buleleng,True
+BL0503014,Wanagiri Bali ATV Fun & Adventure,Umum,Busungbiu,Kabupaten Buleleng,-8.239598,115.107773,buleleng,True
+BL0503015,Bosi Garden & Camp,Umum,Busungbiu,Kabupaten Buleleng,-8.281385,115.057831,buleleng,True
+BL0503016,Labuhan Kebo Waterfalls,Alam,Busungbiu,Kabupaten Buleleng,-8.259334,115.065115,buleleng,True
+BL0503017,Jembong Campsite,Umum,Busungbiu,Kabupaten Buleleng,-8.188532,115.117035,buleleng,True
+BL0503018,Wiwanda agrow petik strawberry langsung hidroponik,Umum,Busungbiu,Kabupaten Buleleng,-8.255333,115.159244,buleleng,True
+BL0503019,Buyan Lake View,Alam,Busungbiu,Kabupaten Buleleng,-8.23977,115.140066,buleleng,True
+BL0503020,Hidden Strawberry Garden,Umum,Busungbiu,Kabupaten Buleleng,-8.258111,115.157695,buleleng,True
+BL0503021,Santhipala Spring Waterfall,Alam,Busungbiu,Kabupaten Buleleng,-8.286061,115.023997,buleleng,True
+BL0503022,Bendungan Titab - Ularan,Umum,Busungbiu,Kabupaten Buleleng,-8.244379,114.942983,buleleng,True
+BL0503023,Monumen Bhuana Kertha,Budaya,Busungbiu,Kabupaten Buleleng,-8.160895,115.095882,buleleng,True
+BL0503024,Desa Tinggarsari,Umum,Busungbiu,Kabupaten Buleleng,-8.287204,114.981904,buleleng,True
+BL0503025,Buyan Lake,Alam,Busungbiu,Kabupaten Buleleng,-8.242911,115.123095,buleleng,True
+BL0503026,Moondy Strawberry,Umum,Busungbiu,Kabupaten Buleleng,-8.252758,115.15585,buleleng,True
+BL0503027,Bendungan Gandameru,Umum,Busungbiu,Kabupaten Buleleng,-8.159209,115.170679,buleleng,True
+BL0503028,Taman Denbukit Camping Ground,Alam,Busungbiu,Kabupaten Buleleng,-8.247521,115.147752,buleleng,True
+BL0503029,Mayong Cultural Walk,Umum,Busungbiu,Kabupaten Buleleng,-8.246151,114.961129,buleleng,True
+BL0503030,Water Slide Lemukih,Umum,Busungbiu,Kabupaten Buleleng,-8.182164,115.179434,buleleng,True
+BL0503031,Banyu Wana Amertha Waterfall,Alam,Busungbiu,Kabupaten Buleleng,-8.212829,115.122227,buleleng,True
+BL0503032,Sekumpul and fiji waterfalls trekking start point (Hillside),Alam,Busungbiu,Kabupaten Buleleng,-8.209472,115.171808,buleleng,True
+BL0503033,Air Terjun Umejero,Alam,Busungbiu,Kabupaten Buleleng,-8.29085,115.03837,buleleng,True
+BL0503034,Gitgit dukuh waterfall,Alam,Busungbiu,Kabupaten Buleleng,-8.188007,115.135361,buleleng,True
+BL0503035,Pancoran Kedu,Umum,Busungbiu,Kabupaten Buleleng,-8.190088,115.102314,buleleng,True
+BL0503036,Sekumpul waterfall,Alam,Busungbiu,Kabupaten Buleleng,-8.177426,115.182598,buleleng,True
+BL0504001,Pantai Pemuteran Bali,Alam,Gerokgak,Kabupaten Buleleng,-8.133272,114.644391,buleleng,True
+BL0504002,Wisata Bali Barat,Umum,Gerokgak,Kabupaten Buleleng,-8.13212,114.578503,buleleng,True
+BL0504003,Pantai Gerokgak,Alam,Gerokgak,Kabupaten Buleleng,-8.176212,114.78454,buleleng,True
+BL0505001,Pura Bukit Sinunggal,Alam,Kubutambahan,Kabupaten Buleleng,-8.132784,115.25627,buleleng,True
+BL0505002,Pura Maduwe Karang,Budaya,Kubutambahan,Kabupaten Buleleng,-8.077869,115.175975,buleleng,True
+BL0506001,Goa Raksasa Sawan,Alam,Sawan,Kabupaten Buleleng,-8.097421,115.147588,buleleng,True
+BL0506002,Air Terjun Yeh Mampeh,Alam,Sawan,Kabupaten Buleleng,-8.153293,115.360446,buleleng,True
+BL0506003,Bendungan Tamblang,Umum,Sawan,Kabupaten Buleleng,-8.129757,115.179994,buleleng,True
+BL0506004,Pantai Umeanyar,Alam,Sawan,Kabupaten Buleleng,-8.184068,114.914017,buleleng,True
+BL0506005,Teben Kayoan Hill,Alam,Sawan,Kabupaten Buleleng,-8.194624,115.18906,buleleng,True
+BL0506006,SEKUMPUL WATERFALL OFFICIAL (POST 1),Alam,Sawan,Kabupaten Buleleng,-8.171881,115.186212,buleleng,True
+BL0506007,Sekumpul and fiji waterfalls start point & parking area,Alam,Sawan,Kabupaten Buleleng,-8.189076,115.184015,buleleng,True
+BL0506008,Agrowisata Lalangan,Umum,Sawan,Kabupaten Buleleng,-8.132583,115.180651,buleleng,True
+BL0506009,Pura Dalem Segara Madu Desa Jagaraga,Budaya,Sawan,Kabupaten Buleleng,-8.105878,115.160892,buleleng,True
+BL0506010,Pura Batu Bolong,Budaya,Sawan,Kabupaten Buleleng,-8.139603,115.180975,buleleng,True
+BL0506011,Banyuwedang Hot Spring,Alam,Sawan,Kabupaten Buleleng,-8.13925,114.570685,buleleng,True
+BL0507001,Pura Batu Kursi,Budaya,Seririt,Kabupaten Buleleng,-8.158213,114.662589,buleleng,True
+BL0507002,Pantai Tangguwisia Bali,Alam,Seririt,Kabupaten Buleleng,-8.182496,114.949233,buleleng,True
+BL0507003,Pura Pabean,Budaya,Seririt,Kabupaten Buleleng,-8.144635,114.681233,buleleng,True
+BL0507004,Air Terjun Munduk,Alam,Seririt,Kabupaten Buleleng,-8.254103,115.079149,buleleng,True
+BL0507005,Dolphin BVLGARI Seririt🐬,Umum,Seririt,Kabupaten Buleleng,-8.188438,114.901188,buleleng,True
+BL0507006,Bali Blue Ocean Lovina,Umum,Seririt,Kabupaten Buleleng,-8.162806,115.025563,buleleng,True
+BL0507007,Air terjun yeh selem,Alam,Seririt,Kabupaten Buleleng,-8.260326,114.896239,buleleng,True
+BL0507008,Pura Jaya Prana ᬧᬸᬭᬚᬬᬧ᭄ᬭᬵᬡ᭟,Budaya,Seririt,Kabupaten Buleleng,-8.197932,114.960661,buleleng,True
+BL0507009,Gran Surya Waterpark,Rekreasi,Seririt,Kabupaten Buleleng,-8.191786,114.944285,buleleng,True
+BL0507010,Pantai lokapaksa,Alam,Seririt,Kabupaten Buleleng,-8.183368,114.91922,buleleng,True
+BL0507011,PANTAI SERIRIT,Alam,Seririt,Kabupaten Buleleng,-8.183448,114.93872,buleleng,True
+BL0507012,Pura Agung Pulaki,Budaya,Seririt,Kabupaten Buleleng,-8.145637,114.680338,buleleng,True
+BL0507013,Pantai Penimbangan Timur Pura,Alam,Seririt,Kabupaten Buleleng,-8.120369,115.067246,buleleng,True
+BL0507014,Krisna Eco Village,Umum,Seririt,Kabupaten Buleleng,-8.193005,114.948592,buleleng,True
+BL0507015,Permandian dan Tempat Melukat,Umum,Seririt,Kabupaten Buleleng,-8.250793,114.994246,buleleng,True
+BL0507016,Pura Melanting,Budaya,Seririt,Kabupaten Buleleng,-8.160244,114.68078,buleleng,True
+BL0508001,Bali Farm House,Umum,Sukasada,Kabupaten Buleleng,-8.244324,115.149709,buleleng,True
+BL0508002,ALamandaoe BaLi PooL,Umum,Sukasada,Kabupaten Buleleng,-8.167982,115.152965,buleleng,True
+BL0508003,Wanagiri Heaven Selfie Pucak,Umum,Sukasada,Kabupaten Buleleng,-8.23691,115.136444,buleleng,True
+BL0508004,Monumen Perjuangan Tugu Tiga Singaraja,Budaya,Sukasada,Kabupaten Buleleng,-8.148628,115.105751,buleleng,True
+BL0508005,Wisata Spiritual,Umum,Sukasada,Kabupaten Buleleng,-8.237962,115.103542,buleleng,True
+BL0508006,Cekik Amerta Bhuana Waterfall,Alam,Sukasada,Kabupaten Buleleng,-8.169756,115.1224,buleleng,True
+BL0508007,Lesung Permai Waterfall Ambengan,Alam,Sukasada,Kabupaten Buleleng,-8.17221,115.10925,buleleng,True
+BL0508008,TIBUAN WANAGIRI,Umum,Sukasada,Kabupaten Buleleng,-8.219585,115.099302,buleleng,True
+BL0508009,Alam Sambangan - The Secret Valley Club,Umum,Sukasada,Kabupaten Buleleng,-8.169299,115.104178,buleleng,True
+BL0508010,Munduk Ngandang Camping Ground,Umum,Sukasada,Kabupaten Buleleng,-8.201543,115.128639,buleleng,True
+BL0508011,Pura Ulun Danu Buyan,Budaya,Sukasada,Kabupaten Buleleng,-8.240977,115.143026,buleleng,True
+BL0508012,Fiji trekking official,Umum,Sukasada,Kabupaten Buleleng,-8.198327,115.180604,buleleng,True
+BL0508013,View Sunset Bedugul,Umum,Sukasada,Kabupaten Buleleng,-8.227211,115.14816,buleleng,True
+BL0508014,waterfall bayumala,Alam,Sukasada,Kabupaten Buleleng,-8.239303,115.108318,buleleng,True
+BL0508015,Camping Ground Taman Wisata Gangga Buyan Pancasari,Rekreasi,Sukasada,Kabupaten Buleleng,-8.239687,115.140001,buleleng,True
+BL0508016,Grombong Waterfall,Alam,Sukasada,Kabupaten Buleleng,-8.178076,115.182711,buleleng,True
+BL0508017,Bali Waterfall Trekking,Alam,Sukasada,Kabupaten Buleleng,-8.172692,115.10348,buleleng,True
+BL0508018,"Wanagiri,Pucak manik waterfall",Alam,Sukasada,Kabupaten Buleleng,-8.211928,115.110451,buleleng,True
+BL0509001,Denkavi Beach,Alam,Tejakula,Kabupaten Buleleng,-8.130862,115.368891,buleleng,True
+BL0509002,Pantai sanih,Alam,Tejakula,Kabupaten Buleleng,-8.086763,115.257223,buleleng,True
+BL0509003,Desa Les,Umum,Tejakula,Kabupaten Buleleng,-8.142822,115.368382,buleleng,True
+BL0509004,Goa Maria Air Sanih,Alam,Tejakula,Kabupaten Buleleng,-8.086779,115.224427,buleleng,True
+BL0509005,Sunset View Point,Umum,Tejakula,Kabupaten Buleleng,-8.085714,115.253622,buleleng,True
+BL0509006,Pantai Julah,Alam,Tejakula,Kabupaten Buleleng,-8.105873,115.301426,buleleng,True
+BL0509007,Pantai Sembiran,Alam,Tejakula,Kabupaten Buleleng,-8.103847,115.292315,buleleng,True
+BL0509008,Utara sky,Umum,Tejakula,Kabupaten Buleleng,-8.125073,115.262198,buleleng,True
+BL0509009,Monumen Yudha Mandala Tama,Budaya,Tejakula,Kabupaten Buleleng,-8.103288,115.089233,buleleng,True
+BL0509010,Bukit ceking,Alam,Tejakula,Kabupaten Buleleng,-8.13969,115.322093,buleleng,True
+BL0509011,Pantai Dolphin Tejakula,Alam,Tejakula,Kabupaten Buleleng,-8.121894,115.349772,buleleng,True
+BL0509012,Pantai Palisan,Alam,Tejakula,Kabupaten Buleleng,-8.134395,115.3781,buleleng,True
+BL0509013,Bukit Mende,Alam,Tejakula,Kabupaten Buleleng,-8.156745,115.347717,buleleng,True
+BL0509014,Bukit Ganesha,Alam,Tejakula,Kabupaten Buleleng,-8.107496,115.290257,buleleng,True
+BL0509015,Pantai Tegal Desa,Alam,Tejakula,Kabupaten Buleleng,-8.146676,115.409418,buleleng,True
+BL0509016,PANTAI PONJOK BATU,Alam,Tejakula,Kabupaten Buleleng,-8.094442,115.273295,buleleng,True
+BL0509017,Bembeng Beach,Alam,Tejakula,Kabupaten Buleleng,-8.111231,115.334842,buleleng,True
+BL0509018,Desa wisata les,Umum,Tejakula,Kabupaten Buleleng,-8.137963,115.37031,buleleng,True
+BL0509019,Pura Ponjok Batu,Budaya,Tejakula,Kabupaten Buleleng,-8.094189,115.272258,buleleng,True
+BL0601001,Pura Kehen,Budaya,Bangli,Kabupaten Bangli,-8.441878,115.359875,bangli,True
+BL0601002,Pengibul Waterfall,Alam,Bangli,Kabupaten Bangli,-8.502571,115.330112,bangli,True
+BL0601003,Tibumana Waterfall,Alam,Bangli,Kabupaten Bangli,-8.506838,115.333083,bangli,True
+BL0601004,Air Terjun Desa Kutuh Bangli,Alam,Bangli,Kabupaten Bangli,-8.163494,115.319168,bangli,True
+BL0601005,Objek Wisata Penglipuran,Budaya,Bangli,Kabupaten Bangli,-8.420795,115.360307,bangli,True
+BL0601006,Alun Alun Kota Bangli,Umum,Bangli,Kabupaten Bangli,-8.461332,115.352866,bangli,True
+BL0601007,Mahapraja Bangli,Umum,Bangli,Kabupaten Bangli,-8.394876,115.393654,bangli,True
+BL0601008,Desa Wisata Pule,Umum,Bangli,Kabupaten Bangli,-8.456583,115.35858,bangli,True
+BL0602001,Kintamani ATV adventure,Rekreasi,Kintamani,Kabupaten Bangli,-8.256519,115.394437,bangli,True
+BL0602002,Pura Dalem Balingkang ᬧᬸᬭᬤᬍᬫ᭄ᬩᬮᬶᬗ᭄ᬓᬂ᭟,Budaya,Kintamani,Kabupaten Bangli,-8.204094,115.370052,bangli,True
+BL0602003,Kintamani Explore Jeep Tour,Rekreasi,Kintamani,Kabupaten Bangli,-8.229212,115.405749,bangli,True
+BL0602004,Toya Devasya Geopark Resort & Villas,Rekreasi,Kintamani,Kabupaten Bangli,-8.25055,115.400701,bangli,True
+BL0602005,Pura Puncak Penulisan,Budaya,Kintamani,Kabupaten Bangli,-8.208182,115.327521,bangli,True
+BL0602006,Dermaga Pura Jati,Budaya,Kintamani,Kabupaten Bangli,-8.261529,115.392651,bangli,True
+BL0602007,Rejeng Anyar,Umum,Kintamani,Kabupaten Bangli,-8.262452,115.391444,bangli,True
+BL0602008,Gunung Abang,Alam,Kintamani,Kabupaten Bangli,-8.280278,115.429444,bangli,True
+BL0602009,Pinggir danau batur,Alam,Kintamani,Kabupaten Bangli,-8.278822,115.381922,bangli,True
+BL0602010,Kebun jeruk,Umum,Kintamani,Kabupaten Bangli,-8.277522,115.32443,bangli,True
+BL0602011,Petik jeruk kintamani,Rekreasi,Kintamani,Kabupaten Bangli,-8.290624,115.342212,bangli,True
+BL0602012,Segara Healing Bali Natural Hot Spring,Alam,Kintamani,Kabupaten Bangli,-8.238902,115.406721,bangli,True
+BL0602013,Mount Batur Best Experience,Alam,Kintamani,Kabupaten Bangli,-8.244157,115.40127,bangli,True
+BL0602014,Volcano Sari Hot Springs,Alam,Kintamani,Kabupaten Bangli,-8.249949,115.399191,bangli,True
+BL0602015,Pulak Hill Sunrise Point,Alam,Kintamani,Kabupaten Bangli,-8.234738,115.427687,bangli,True
+BL0602016,Mount Batur View Point,Alam,Kintamani,Kabupaten Bangli,-8.282639,115.364307,bangli,True
+BL0602017,JEEP SUNRISE ACTIVITY,Umum,Kintamani,Kabupaten Bangli,-8.223062,115.412548,bangli,True
+BL0602018,Gunung batur,Alam,Kintamani,Kabupaten Bangli,-8.259093,115.337444,bangli,True
+BL0602019,Tujuan wisata gunung batur,Alam,Kintamani,Kabupaten Bangli,-8.249915,115.397443,bangli,True
+BL0602020,Jeep sunrise tour,Umum,Kintamani,Kabupaten Bangli,-8.23487,115.405722,bangli,True
+BL0602021,Mount Batur ATV adventure,Alam,Kintamani,Kabupaten Bangli,-8.240118,115.377493,bangli,True
+BL0602022,"Tugu TWA Gunung Batur, Bukit Payang",Alam,Kintamani,Kabupaten Bangli,-8.257621,115.392401,bangli,True
+BL0602023,Bali sunrise exploration,Umum,Kintamani,Kabupaten Bangli,-8.223077,115.396058,bangli,True
+BL0602024,Kintamani Jeep Activities,Rekreasi,Kintamani,Kabupaten Bangli,-8.264751,115.387138,bangli,True
+BL0602025,GEOSITE TUMULI TOYA BUNGKAH,Umum,Kintamani,Kabupaten Bangli,-8.258486,115.392349,bangli,True
+BL0602026,Bukit Trunyan,Alam,Kintamani,Kabupaten Bangli,-8.25303,115.430165,bangli,True
+BL0602027,Batur Sari Swing,Alam,Kintamani,Kabupaten Bangli,-8.277185,115.351455,bangli,True
+BL0602028,Mount Batur Sunrise Hike & Jeep Adventure,Alam,Kintamani,Kabupaten Bangli,-8.239233,115.379178,bangli,True
+BL0602029,Mount Batur Trek And Natural Hot Spring Toya bungkah,Alam,Kintamani,Kabupaten Bangli,-8.251426,115.399761,bangli,True
+BL0602030,Royal indah glamping,Umum,Kintamani,Kabupaten Bangli,-8.280915,115.378674,bangli,True
+BL0602031,ATV kintamani batur,Alam,Kintamani,Kabupaten Bangli,-8.282349,115.363078,bangli,True
+BL0602032,Lava Tumuli Gunung Batur,Alam,Kintamani,Kabupaten Bangli,-8.272066,115.379458,bangli,True
+BL0602033,Jeep in mount batur,Alam,Kintamani,Kabupaten Bangli,-8.246711,115.359745,bangli,True
+BL0602034,Kintamani mountain,Alam,Kintamani,Kabupaten Bangli,-8.245223,115.33468,bangli,True
+BL0602035,Jeep sunrise kintamani batur,Alam,Kintamani,Kabupaten Bangli,-8.252227,115.399089,bangli,True
+BL0602036,Tan's Estate at Batur Geopark,Alam,Kintamani,Kabupaten Bangli,-8.255793,115.397976,bangli,True
+BL0602037,Hutan Pinus Desa Batur Selatan,Alam,Kintamani,Kabupaten Bangli,-8.26301,115.334448,bangli,True
+BL0602038,Wisata Kebun Jeruk,Umum,Kintamani,Kabupaten Bangli,-8.304936,115.339054,bangli,True
+BL0602039,Pura Jati Batur,Alam,Kintamani,Kabupaten Bangli,-8.266955,115.384639,bangli,True
+BL0602040,Kintamani Swing,Rekreasi,Kintamani,Kabupaten Bangli,-8.264001,115.333669,bangli,True
+BL0602041,Mt. Batur Trekking & Jeep,Alam,Kintamani,Kabupaten Bangli,-8.250203,115.39719,bangli,True
+BL0602042,BLACK LAVA GUNUNG BATUR,Alam,Kintamani,Kabupaten Bangli,-8.240306,115.352701,bangli,True
+BL0602043,Hutan Folklore,Alam,Kintamani,Kabupaten Bangli,-8.199455,115.336464,bangli,True
+BL0602044,Jembatan Kuning di Hutan Pinus,Alam,Kintamani,Kabupaten Bangli,-8.262973,115.334522,bangli,True
+BL0602045,Batur volcano tour,Alam,Kintamani,Kabupaten Bangli,-8.266872,115.383133,bangli,True
+BL0602046,Kintamani Tour Activity,Rekreasi,Kintamani,Kabupaten Bangli,-8.228816,115.396942,bangli,True
+BL0602047,Mount Batur 4WD Jeep,Alam,Kintamani,Kabupaten Bangli,-8.217358,115.386752,bangli,True
+BL0602048,Sukawana Sunrise Spot,Umum,Kintamani,Kabupaten Bangli,-8.217306,115.356298,bangli,True
+BL0602049,Pura Jati Segara,Budaya,Kintamani,Kabupaten Bangli,-8.269106,115.386217,bangli,True
+BL0602050,Mount batur sunrise trekking,Alam,Kintamani,Kabupaten Bangli,-8.271623,115.3805,bangli,True
+BL0602051,MOUNT BATUR EXPERIENCE BASECAMP,Alam,Kintamani,Kabupaten Bangli,-8.281352,115.362198,bangli,True
+BL0602052,YOLO JEEP AND TREKKING,Umum,Kintamani,Kabupaten Bangli,-8.249911,115.398167,bangli,True
+BL0602053,Batur Water Park,Alam,Kintamani,Kabupaten Bangli,-8.273744,115.379407,bangli,True
+BL0602054,Kintamani Jeep Tour,Rekreasi,Kintamani,Kabupaten Bangli,-8.250012,115.397736,bangli,True
+BL0602055,Pinggan Sunrise View Pohon Cinta,Umum,Kintamani,Kabupaten Bangli,-8.210236,115.364853,bangli,True
+BL0602056,HUTAN PINUS SAYONG ASRI,Alam,Kintamani,Kabupaten Bangli,-8.234633,115.325279,bangli,True
+BL0602057,Kintamani Photo Spot,Rekreasi,Kintamani,Kabupaten Bangli,-8.275881,115.349894,bangli,True
+BL0602058,Taman Pinus Glagahlinggah,Rekreasi,Kintamani,Kabupaten Bangli,-8.249914,115.313534,bangli,True
+BL0602059,Mount Batur Sunrise Trekking Bali,Alam,Kintamani,Kabupaten Bangli,-8.284922,115.364801,bangli,True
+BL0602060,Batur volcano guide,Alam,Kintamani,Kabupaten Bangli,-8.284185,115.36524,bangli,True
+BL0602061,Jeep surise mount batur kintamani,Alam,Kintamani,Kabupaten Bangli,-8.220858,115.417551,bangli,True
+BL0602062,Anjungan Penelokan,Umum,Kintamani,Kabupaten Bangli,-8.282506,115.36409,bangli,True
+BL0602063,Bukit Payang,Alam,Kintamani,Kabupaten Bangli,-8.269111,115.361449,bangli,True
+BL0602064,Museum Geopark Batur,Alam,Kintamani,Kabupaten Bangli,-8.284583,115.364936,bangli,True
+BL0602065,Kintamani Alternative Vacation,Rekreasi,Kintamani,Kabupaten Bangli,-8.226984,115.409588,bangli,True
+BL0602066,Pura Ulun Danu Batur,Alam,Kintamani,Kabupaten Bangli,-8.254367,115.336334,bangli,True
+BL0603001,Suganing,Umum,Susut,Kabupaten Bangli,-8.451846,115.347129,bangli,True
+BL0603002,Susut Kaja,Umum,Susut,Kabupaten Bangli,-8.438174,115.329522,bangli,True
+BL0603003,Danau Batur,Alam,Susut,Kabupaten Bangli,-8.25999,115.408966,bangli,True
+BL0603004,Puri Jati Delod utu,Budaya,Susut,Kabupaten Bangli,-8.472858,115.352629,bangli,True
+BL0603005,mata air segening,Umum,Susut,Kabupaten Bangli,-8.452087,115.348143,bangli,True
+BL0603006,Tukad Barong,Budaya,Susut,Kabupaten Bangli,-8.431402,115.390889,bangli,True
+BL0603007,Penglipuran Village heroes cemetery tour,Budaya,Susut,Kabupaten Bangli,-8.424608,115.357529,bangli,True
+BL0603008,Obyek Wisata Taman Sari,Rekreasi,Susut,Kabupaten Bangli,-8.488521,115.341539,bangli,True
+BL0603009,TBA (TWIN BALI AGROWISATA),Umum,Susut,Kabupaten Bangli,-8.375201,115.337064,bangli,True
+BL0603010,Wisata Alam kutuh,Umum,Susut,Kabupaten Bangli,-8.161674,115.32228,bangli,True
+BL0603011,Krisna Putra Bali,Umum,Susut,Kabupaten Bangli,-8.373563,115.338734,bangli,True
+BL0603012,Desa Wisata Cekeng,Umum,Susut,Kabupaten Bangli,-8.42009,115.354774,bangli,True
+BL0603013,Pura Taman Pecampuhan Sala,Alam,Susut,Kabupaten Bangli,-8.451373,115.326837,bangli,True
+BL0603014,Pancoran Solas Taman Bali,Rekreasi,Susut,Kabupaten Bangli,-8.516007,115.356789,bangli,True
+BL0603015,Obyek Wisata Tamansari,Rekreasi,Susut,Kabupaten Bangli,-8.478392,115.344038,bangli,True
+BL0603016,Wisata Segening Kawan,Umum,Susut,Kabupaten Bangli,-8.452586,115.348493,bangli,True
+BL0603017,Desa Wisata Guliang Kangin,Umum,Susut,Kabupaten Bangli,-8.519807,115.354605,bangli,True
+BL0603018,Air Terjun Langgahan,Alam,Susut,Kabupaten Bangli,-8.317437,115.272434,bangli,True
+BL0603019,Air Terjun Krisik,Alam,Susut,Kabupaten Bangli,-8.457384,115.387643,bangli,True
+BL0603020,Lembah Pantunan,Umum,Susut,Kabupaten Bangli,-8.415233,115.411934,bangli,True
+BL0603021,Air Terjun Goa Giri Campuhan,Alam,Susut,Kabupaten Bangli,-8.458555,115.383074,bangli,True
+BL0603022,Objek Wisata Tukad Batu Liuu,Umum,Susut,Kabupaten Bangli,-8.439384,115.353426,bangli,True
+BL0603023,Tejataki Hill Pinggan,Alam,Susut,Kabupaten Bangli,-8.190032,115.387607,bangli,True
+BL0604001,Yangapi Waterfall,Alam,Tembuku,Kabupaten Bangli,-8.443962,115.38985,bangli,True
+BL0604002,Grudugan waterfall,Alam,Tembuku,Kabupaten Bangli,-8.43329,115.37655,bangli,True
+BL0604003,CASCATA BALI (BALI WATERFALL)GGC WATERFALL ENTRANCE,Alam,Tembuku,Kabupaten Bangli,-8.458514,115.383116,bangli,True
+BL0604004,Krisik Waterfall,Alam,Tembuku,Kabupaten Bangli,-8.454923,115.384946,bangli,True
+BL0604005,Air Terjun Tangkup,Alam,Tembuku,Kabupaten Bangli,-8.454391,115.392357,bangli,True
+BL0604006,Penglukatan Tirta Dari,Umum,Tembuku,Kabupaten Bangli,-8.449373,115.385217,bangli,True
+BL0604007,Central parkir waterfall tukad cepung,Alam,Tembuku,Kabupaten Bangli,-8.440963,115.386928,bangli,True
+BL0604008,Dukuh Hill,Alam,Tembuku,Kabupaten Bangli,-8.410438,115.399825,bangli,True
+BL0604009,Rajo Swings,Rekreasi,Tembuku,Kabupaten Bangli,-8.440397,115.374219,bangli,True
+BL0604010,Angel Waterfall Sidewaas,Alam,Tembuku,Kabupaten Bangli,-8.429983,115.353815,bangli,True
+BL0604011,Wisata Alam Gredeg,Umum,Tembuku,Kabupaten Bangli,-8.465792,115.369835,bangli,True
+BL0604012,Bugbugan waterfall,Alam,Tembuku,Kabupaten Bangli,-8.483633,115.346648,bangli,True
+BL0604013,Aan secret waterfall,Alam,Tembuku,Kabupaten Bangli,-8.513921,115.384269,bangli,True
+BL0701001,Melangit Bali,Umum,Banjarangkan,Kabupaten Klungkung,-8.525436,115.363138,klungkung,True
+BL0701002,Anjungan Break Water Pusat Kebudayaan Bali (PKB) Di Kab. Klungkung,Umum,Banjarangkan,Kabupaten Klungkung,-8.575862,115.427609,klungkung,True
+BL0701003,DESA WISATA BAKAS,Umum,Banjarangkan,Kabupaten Klungkung,-8.521332,115.368006,klungkung,True
+BL0701004,Pura Agung Kentel Gumi | ᬧᬸᬭ ᬓᭂᬦ᭄ᬢᭂᬮ᭄ ᬕᬸᬫᬶ᭟,Budaya,Banjarangkan,Kabupaten Klungkung,-8.546461,115.366018,klungkung,True
+BL0701005,Jembatan Merah Proyek Pusat Kebudayaan Bali,Umum,Banjarangkan,Kabupaten Klungkung,-8.56554,115.42662,klungkung,True
+BL0701006,Gua Jepang Klungkung,Umum,Banjarangkan,Kabupaten Klungkung,-8.552598,115.381315,klungkung,True
+BL0701007,Pantai Karangnadi,Alam,Banjarangkan,Kabupaten Klungkung,-8.571751,115.440982,klungkung,True
+BL0701008,Elephant Safari and Rafting,Umum,Banjarangkan,Kabupaten Klungkung,-8.520518,115.358641,klungkung,True
+BL0701009,Pura Taman Sari,Rekreasi,Banjarangkan,Kabupaten Klungkung,-8.524137,115.397409,klungkung,True
+BL0701010,Pura Tirta Tadah Uwuk,Budaya,Banjarangkan,Kabupaten Klungkung,-8.499091,115.35806,klungkung,True
+BL0701011,Tukad Tista,Umum,Banjarangkan,Kabupaten Klungkung,-8.508746,115.46047,klungkung,True
+BL0701012,"Monkey Hill, Dawan Klungkung",Alam,Banjarangkan,Kabupaten Klungkung,-8.545886,115.460904,klungkung,True
+BL0701013,Pantai Tegal Besar 2,Alam,Banjarangkan,Kabupaten Klungkung,-8.574034,115.375476,klungkung,True
+BL0701014,Tirai Air Terjun Tukad Unda,Alam,Banjarangkan,Kabupaten Klungkung,-8.533849,115.410991,klungkung,True
+BL0701015,Pantai Kusamba,Alam,Banjarangkan,Kabupaten Klungkung,-8.564333,115.452967,klungkung,True
+BL0701016,Angklung River Camp,Umum,Banjarangkan,Kabupaten Klungkung,-8.520985,115.407132,klungkung,True
+BL0701017,Lapangan Puputan Klungkung,Umum,Banjarangkan,Kabupaten Klungkung,-8.535731,115.401742,klungkung,True
+BL0701018,Danau Yeh Malet,Alam,Banjarangkan,Kabupaten Klungkung,-8.541458,115.484426,klungkung,True
+BL0701019,Alun-Alun Ida I Dewa Agung Jambe,Umum,Banjarangkan,Kabupaten Klungkung,-8.53525,115.40181,klungkung,True
+BL0701020,Pura Blanjong,Budaya,Banjarangkan,Kabupaten Klungkung,-8.56765,115.375687,klungkung,True
+BL0701021,Pantai Goa Lawah (Timur Pura - Rest Area),Alam,Banjarangkan,Kabupaten Klungkung,-8.551701,115.470592,klungkung,True
+BL0701022,Wisata Tirta Srinadi,Umum,Banjarangkan,Kabupaten Klungkung,-8.553915,115.412841,klungkung,True
+BL0701023,Pantai Segara Kusamba,Alam,Banjarangkan,Kabupaten Klungkung,-8.563028,115.454556,klungkung,True
+BL0701024,Monumen Puputan Klungkung,Budaya,Banjarangkan,Kabupaten Klungkung,-8.534832,115.403407,klungkung,True
+BL0701025,Pura Watu Klotok,Budaya,Banjarangkan,Kabupaten Klungkung,-8.576449,115.400804,klungkung,True
+BL0701026,Taman Kota Klungkung,Rekreasi,Banjarangkan,Kabupaten Klungkung,-8.525186,115.401808,klungkung,True
+BL0701027,Kebun Bunga Banjarangkan,Alam,Banjarangkan,Kabupaten Klungkung,-8.554298,115.368791,klungkung,True
+BL0701028,Kemoning Klungkung,Umum,Banjarangkan,Kabupaten Klungkung,-8.538531,115.398149,klungkung,True
+BL0701029,Pura Dalem Agung Koripan,Budaya,Banjarangkan,Kabupaten Klungkung,-8.55045,115.376384,klungkung,True
+BL0701030,Goa Lawah Rest Area,Alam,Banjarangkan,Kabupaten Klungkung,-8.550604,115.479152,klungkung,True
+BL0701031,Bakas Bird Walking,Umum,Banjarangkan,Kabupaten Klungkung,-8.523213,115.370226,klungkung,True
+BL0701032,Pantai Sidayu,Alam,Banjarangkan,Kabupaten Klungkung,-8.574815,115.389773,klungkung,True
+BL0701033,Bendungan Tukad Yeh Unda,Umum,Banjarangkan,Kabupaten Klungkung,-8.553689,115.422406,klungkung,True
+BL0701034,Pondok nyuh & kele pan mastri,Umum,Banjarangkan,Kabupaten Klungkung,-8.522568,115.380395,klungkung,True
+BL0701035,Air Terjun Tebing Katik Sai,Alam,Banjarangkan,Kabupaten Klungkung,-8.507243,115.385201,klungkung,True
+BL0701036,Pura Pucaksari,Budaya,Banjarangkan,Kabupaten Klungkung,-8.512396,115.365544,klungkung,True
+BL0701037,Taman Monumen Semarapura,Rekreasi,Banjarangkan,Kabupaten Klungkung,-8.535127,115.403435,klungkung,True
+BL0701038,Wisata Bukit,Alam,Banjarangkan,Kabupaten Klungkung,-8.526379,115.415846,klungkung,True
+BL0701039,Wisata Kali Unda,Umum,Banjarangkan,Kabupaten Klungkung,-8.533525,115.411683,klungkung,True
+BL0701040,Objek Wisata Kerta Gosa,Umum,Banjarangkan,Kabupaten Klungkung,-8.535824,115.403541,klungkung,True
+BL0701041,Air Terjun petapan,Alam,Banjarangkan,Kabupaten Klungkung,-8.501617,115.384608,klungkung,True
+BL0701042,Klungkung Royal Palace,Umum,Banjarangkan,Kabupaten Klungkung,-8.535795,115.402937,klungkung,True
+BL0701043,Pantai Klotok Klungkung,Alam,Banjarangkan,Kabupaten Klungkung,-8.576459,115.399794,klungkung,True
+BL0701044,Pantai Batu Tumpeng,Alam,Banjarangkan,Kabupaten Klungkung,-8.575276,115.411248,klungkung,True
+BL0701045,Pura Batu Lepang,Budaya,Banjarangkan,Kabupaten Klungkung,-8.564124,115.385614,klungkung,True
+BL0701046,Pantai Jumpai,Alam,Banjarangkan,Kabupaten Klungkung,-8.574705,115.420338,klungkung,True
+BL0701047,Wisata Tirta Tadah Uwuk Umanyar,Umum,Banjarangkan,Kabupaten Klungkung,-8.499076,115.358573,klungkung,True
+BL0701048,Desa Wisata Kamasan,Umum,Banjarangkan,Kabupaten Klungkung,-8.547196,115.40605,klungkung,True
+BL0701049,"Pura Taman Sari, Semarapura",Rekreasi,Banjarangkan,Kabupaten Klungkung,-8.53236,115.407502,klungkung,True
+BL0701050,Petapan park,Rekreasi,Banjarangkan,Kabupaten Klungkung,-8.501543,115.383657,klungkung,True
+BL0701051,Pantai Tegal Besar,Alam,Banjarangkan,Kabupaten Klungkung,-8.574448,115.371288,klungkung,True
+BL0701052,"Pantai Monggalan, Klungkung",Alam,Banjarangkan,Kabupaten Klungkung,-8.566468,115.451104,klungkung,True
+BL0701053,Puri Agung Klungkung,Budaya,Banjarangkan,Kabupaten Klungkung,-8.535136,115.402265,klungkung,True
+BL0701054,Jumpai kites point,Umum,Banjarangkan,Kabupaten Klungkung,-8.574298,115.423843,klungkung,True
+BL0701055,Penglukatan Pura Tirta Suranadi,Budaya,Banjarangkan,Kabupaten Klungkung,-8.512528,115.394556,klungkung,True
+BL0702001,Pantai Pesinggahan,Alam,Dawan,Kabupaten Klungkung,-8.554786,115.463692,klungkung,True
+BL0702002,Pura Penataran Agung Catur Parahyangan Ratu Pasek Linggih Ida Betara Mpu Ghana,Budaya,Dawan,Kabupaten Klungkung,-8.539752,115.453692,klungkung,True
+BL0702003,Wantilan Pura Goa Lawah,Alam,Dawan,Kabupaten Klungkung,-8.551665,115.468161,klungkung,True
+BL0702004,Bukit Abah camping ground,Alam,Dawan,Kabupaten Klungkung,-8.511341,115.468864,klungkung,True
+BL0702005,Bukit Tengah,Alam,Dawan,Kabupaten Klungkung,-8.538576,115.476788,klungkung,True
+BL0702006,Pantai Wates Karangasem,Alam,Dawan,Kabupaten Klungkung,-8.550526,115.480083,klungkung,True
+BL0702007,Kawasan Wisata Desa Romantic Hill,Alam,Dawan,Kabupaten Klungkung,-8.530122,115.448841,klungkung,True
+BL0703001,AmrthaSariMadu,Umum,Klungkung,Kabupaten Klungkung,-8.525092,115.395467,klungkung,True
+BL0703002,Museum Kertagosa,Budaya,Klungkung,Kabupaten Klungkung,-8.535622,115.402931,klungkung,True
+BL0703003,PURA DASAR BUANA GELGEL,Budaya,Klungkung,Kabupaten Klungkung,-8.555938,115.408017,klungkung,True
+BL0703004,Pura Goa Lawah,Alam,Klungkung,Kabupaten Klungkung,-8.551552,115.468832,klungkung,True
+BL0703005,D.Best Madu Bali “Madu Kele & Multiflora”,Umum,Klungkung,Kabupaten Klungkung,-8.549119,115.40462,klungkung,True
+BL0703006,Pura Dalem Kerti ᬧᬸᬭᬤᬍᬫ᭄ᬓᭂᬃᬢᬶ᭟,Budaya,Klungkung,Kabupaten Klungkung,-8.557765,115.412313,klungkung,True
+BL0703007,Museum Semarajaya,Budaya,Klungkung,Kabupaten Klungkung,-8.535586,115.402578,klungkung,True
+BL0703008,Masjid Nurul Huda Kampung Gelgel,Umum,Klungkung,Kabupaten Klungkung,-8.55527,115.410944,klungkung,True
+BL0703009,Dantra Art House III,Budaya,Klungkung,Kabupaten Klungkung,-8.562992,115.38465,klungkung,True
+BL0703010,Pasar Umum Klungkung,Umum,Klungkung,Kabupaten Klungkung,-8.537151,115.404638,klungkung,True
+BL0704001,Teluk Gamat,Umum,Nusa Penida,Kabupaten Klungkung,-8.701117,115.469249,klungkung,True
+BL0704002,Saren Cliff Point,Umum,Nusa Penida,Kabupaten Klungkung,-8.77442,115.502352,klungkung,True
+BL0704003,Devil's Billabong,Umum,Nusa Penida,Kabupaten Klungkung,-8.723793,115.448076,klungkung,True
+BL0704004,Teletubbies Hill,Alam,Nusa Penida,Kabupaten Klungkung,-8.785385,115.574784,klungkung,True
+BL0704005,Nusa Penida Manta Poin,Umum,Nusa Penida,Kabupaten Klungkung,-8.682445,115.488461,klungkung,True
+BL0704006,Nusa Penida Activitie,Umum,Nusa Penida,Kabupaten Klungkung,-8.67323,115.552157,klungkung,True
+BL0704007,"IKI SUNSET POIN,nusa penida",Umum,Nusa Penida,Kabupaten Klungkung,-8.729529,115.52372,klungkung,True
+BL0704008,Green Lagoon Lembongan,Umum,Nusa Penida,Kabupaten Klungkung,-8.666305,115.464136,klungkung,True
+BL0704009,"Rumah Pohon ""Tree House""",Umum,Nusa Penida,Kabupaten Klungkung,-8.778511,115.61684,klungkung,True
+BL0704010,Klingking,Umum,Nusa Penida,Kabupaten Klungkung,-8.751254,115.474234,klungkung,True
+BL0704011,Crystal Bay Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.715615,115.4592,klungkung,True
+BL0704012,Ohana's lookout and panoramic photo opportunity,Umum,Nusa Penida,Kabupaten Klungkung,-8.680919,115.446227,klungkung,True
+BL0704013,Banah Cliff Point,Umum,Nusa Penida,Kabupaten Klungkung,-8.767073,115.486904,klungkung,True
+BL0704014,Seganing Waterfall,Alam,Nusa Penida,Kabupaten Klungkung,-8.760954,115.486851,klungkung,True
+BL0704015,Tembeling beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.756755,115.50662,klungkung,True
+BL0704016,Song Lambung Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.680095,115.441908,klungkung,True
+BL0704017,Pantai Sental Nusa Penida,Alam,Nusa Penida,Kabupaten Klungkung,-8.675819,115.540502,klungkung,True
+BL0704018,Pasih Andus (Smoky Beach),Alam,Nusa Penida,Kabupaten Klungkung,-8.723018,115.447915,klungkung,True
+BL0704019,tanjung kuning,Umum,Nusa Penida,Kabupaten Klungkung,-8.693612,115.473113,klungkung,True
+BL0704020,Lembongan Ocean Adventure,Umum,Nusa Penida,Kabupaten Klungkung,-8.666627,115.467523,klungkung,True
+BL0704021,Pura Goa Giri Putri,Alam,Nusa Penida,Kabupaten Klungkung,-8.708926,115.586089,klungkung,True
+BL0704022,Hutan Mangrove,Alam,Nusa Penida,Kabupaten Klungkung,-8.667536,115.459279,klungkung,True
+BL0704023,Wisata nusapenida,Umum,Nusa Penida,Kabupaten Klungkung,-8.74617,115.52108,klungkung,True
+BL0704024,Tembeling Beach and Forest,Alam,Nusa Penida,Kabupaten Klungkung,-8.770699,115.496956,klungkung,True
+BL0704025,Song Tepo Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.69784,115.448802,klungkung,True
+BL0704026,Tama Penida Tour Car with Driver,Umum,Nusa Penida,Kabupaten Klungkung,-8.677689,115.488603,klungkung,True
+BL0704027,The Blue Paradise Island,Umum,Nusa Penida,Kabupaten Klungkung,-8.672167,115.557123,klungkung,True
+BL0704028,DIAMOND BEACH NUSA PENIDA,Alam,Nusa Penida,Kabupaten Klungkung,-8.775135,115.620228,klungkung,True
+BL0704029,Pura Puncak Mundi,Budaya,Nusa Penida,Kabupaten Klungkung,-8.732159,115.52449,klungkung,True
+BL0704030,Atuh,Umum,Nusa Penida,Kabupaten Klungkung,-8.77255,115.622952,klungkung,True
+BL0704031,Pura Paluang,Budaya,Nusa Penida,Kabupaten Klungkung,-8.753852,115.477548,klungkung,True
+BL0704032,Mentigi beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.672376,115.556761,klungkung,True
+BL0704033,Manta Bay,Umum,Nusa Penida,Kabupaten Klungkung,-8.734975,115.448898,klungkung,True
+BL0704034,Nusa Penida Swing,Rekreasi,Nusa Penida,Kabupaten Klungkung,-8.715896,115.589691,klungkung,True
+BL0704035,Broken Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.732794,115.450832,klungkung,True
+BL0704036,Mangrove Point,Umum,Nusa Penida,Kabupaten Klungkung,-8.6663,115.46698,klungkung,True
+BL0704037,Tempat rekreasi,Rekreasi,Nusa Penida,Kabupaten Klungkung,-8.780195,115.615554,klungkung,True
+BL0704038,Lumangan Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.740283,115.454835,klungkung,True
+BL0704039,Smoke Beach Nusa Penida,Alam,Nusa Penida,Kabupaten Klungkung,-8.723119,115.447664,klungkung,True
+BL0704040,Paluang Cliff,Umum,Nusa Penida,Kabupaten Klungkung,-8.753658,115.476901,klungkung,True
+BL0704041,Amazing penida trip,Umum,Nusa Penida,Kabupaten Klungkung,-8.67609,115.49148,klungkung,True
+BL0704042,Aquaman Snorkeling Trip,Umum,Nusa Penida,Kabupaten Klungkung,-8.666596,115.449156,klungkung,True
+BL0704043,Angel's Billabong,Umum,Nusa Penida,Kabupaten Klungkung,-8.7335,115.448979,klungkung,True
+BL0704044,Tebing Atuh,Umum,Nusa Penida,Kabupaten Klungkung,-8.774696,115.620982,klungkung,True
+BL0704045,Air Terjun Guyangan,Alam,Nusa Penida,Kabupaten Klungkung,-8.781255,115.519502,klungkung,True
+BL0704046,Raja Lima/Rumah Pohon Molenteng Nusa Penida,Umum,Nusa Penida,Kabupaten Klungkung,-8.778779,115.616925,klungkung,True
+BL0704047,PRAPAT BEACH,Alam,Nusa Penida,Kabupaten Klungkung,-8.672328,115.500155,klungkung,True
+BL0704048,Mangrove Tour,Umum,Nusa Penida,Kabupaten Klungkung,-8.666205,115.467166,klungkung,True
+BL0704049,Kimanis Sunset Point,Umum,Nusa Penida,Kabupaten Klungkung,-8.757535,115.538363,klungkung,True
+BL0704050,Blue Lagoon Nusa Ceningan,Umum,Nusa Penida,Kabupaten Klungkung,-8.708122,115.438437,klungkung,True
+BL0704051,Panorama point,Umum,Nusa Penida,Kabupaten Klungkung,-8.680831,115.446848,klungkung,True
+BL0704052,pantai Diamond pelilit,Alam,Nusa Penida,Kabupaten Klungkung,-8.775906,115.619001,klungkung,True
+BL0704053,Sunset Point,Umum,Nusa Penida,Kabupaten Klungkung,-8.683507,115.427284,klungkung,True
+BL0704054,Temeling Beach and Spring Water,Alam,Nusa Penida,Kabupaten Klungkung,-8.770746,115.49686,klungkung,True
+BL0704055,Korawa Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.736495,115.455353,klungkung,True
+BL0704056,Nusa Penida Pratiwi Fun Trip,Umum,Nusa Penida,Kabupaten Klungkung,-8.667015,115.467898,klungkung,True
+BL0704057,Lembongan Harbour,Umum,Nusa Penida,Kabupaten Klungkung,-8.676427,115.446818,klungkung,True
+BL0704058,Lembongan watersport,Rekreasi,Nusa Penida,Kabupaten Klungkung,-8.665809,115.464208,klungkung,True
+BL0704059,Pura Dalem Kerangkeng ᬧᬸᬭ ᬤᬮᭂᬫ᭄ ᬓᭂᬭᬂᬓᭂᬂ,Budaya,Nusa Penida,Kabupaten Klungkung,-8.732699,115.52462,klungkung,True
+BL0704060,Gala-Gala Underground House,Umum,Nusa Penida,Kabupaten Klungkung,-8.691898,115.43971,klungkung,True
+BL0704061,Nusa Penida Tour - Atuh Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.773412,115.621819,klungkung,True
+BL0704062,Pura Penataran Ped,Budaya,Nusa Penida,Kabupaten Klungkung,-8.677847,115.518267,klungkung,True
+BL0704063,Sampalan Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.671927,115.559732,klungkung,True
+BL0704064,Puyung Beach,Alam,Nusa Penida,Kabupaten Klungkung,-8.720201,115.453458,klungkung,True
+BL0801001,Candidasa Lotus Lagoon,Umum,Abang,Kabupaten Karangasem,-8.511174,115.572218,karangasem,True
+BL0801002,Air Terjun Yeh Labuh,Alam,Abang,Kabupaten Karangasem,-8.462296,115.531141,karangasem,True
+BL0801003,Puncak Gunung Agung Bali,Alam,Abang,Kabupaten Karangasem,-8.342037,115.503275,karangasem,True
+BL0801004,Pura Gumang ᬧᬸᬭᬕᬸᬫᬂ᭟,Budaya,Abang,Kabupaten Karangasem,-8.505764,115.588716,karangasem,True
+BL0801005,Amed bali trip,Umum,Abang,Kabupaten Karangasem,-8.337598,115.660419,karangasem,True
+BL0801006,Sidemen Bali Swing,Rekreasi,Abang,Kabupaten Karangasem,-8.485738,115.442342,karangasem,True
+BL0801007,Maha Gangga Valley,Umum,Abang,Kabupaten Karangasem,-8.406394,115.590576,karangasem,True
+BL0801008,Pantai Belatung,Alam,Abang,Kabupaten Karangasem,-8.550738,115.478688,karangasem,True
+BL0801009,Jembatan Kuning Tukad Yeh Unda,Umum,Abang,Kabupaten Karangasem,-8.459892,115.445734,karangasem,True
+BL0801010,Bukit Asah Desa Bugbug,Alam,Abang,Kabupaten Karangasem,-8.505565,115.610589,karangasem,True
+BL0801011,Banjar Pangi Karangasem,Alam,Abang,Kabupaten Karangasem,-8.425348,115.611337,karangasem,True
+BL0801012,Tirta Gangga,Umum,Abang,Kabupaten Karangasem,-8.412347,115.587292,karangasem,True
+BL0801013,Jembatan Bukit Avatar,Alam,Abang,Kabupaten Karangasem,-8.359635,115.664033,karangasem,True
+BL0801014,"Wisata LOD BUAH. Sideman-Karangasem, Bali",Umum,Abang,Kabupaten Karangasem,-8.519254,115.436787,karangasem,True
+BL0801015,Pantai Pasir Hitam,Alam,Abang,Kabupaten Karangasem,-8.427799,115.691318,karangasem,True
+BL0801016,Pasir Putih,Umum,Abang,Kabupaten Karangasem,-8.498198,115.611875,karangasem,True
+BL0801017,Pantai Taman Ujung,Alam,Abang,Kabupaten Karangasem,-8.465593,115.632542,karangasem,True
+BL0801018,Pantai Indrawati Ulakan,Alam,Abang,Kabupaten Karangasem,-8.510513,115.510211,karangasem,True
+BL0801019,Pantai Melasti Amed,Alam,Abang,Kabupaten Karangasem,-8.331041,115.639062,karangasem,True
+BL0801020,Bukit CINTA PANGI,Alam,Abang,Kabupaten Karangasem,-8.426259,115.608801,karangasem,True
+BL0801021,Desa Wisata Timbrah,Umum,Abang,Kabupaten Karangasem,-8.478888,115.597373,karangasem,True
+BL0801022,Taman Ujung,Rekreasi,Abang,Kabupaten Karangasem,-8.463081,115.630669,karangasem,True
+BL0801023,Pantai Bias Tugel,Alam,Abang,Kabupaten Karangasem,-8.536223,115.508862,karangasem,True
+BL0801024,Wanna Sunrise volcano & rice view,Umum,Abang,Kabupaten Karangasem,-8.401308,115.617101,karangasem,True
+BL0801025,Pantai Peselatan,Alam,Abang,Kabupaten Karangasem,-8.323654,115.628537,karangasem,True
+BL0801026,Air Terjun Jagasatru,Alam,Abang,Kabupaten Karangasem,-8.459305,115.510225,karangasem,True
+BL0801027,Yeh abian,Umum,Abang,Kabupaten Karangasem,-8.421533,115.582307,karangasem,True
+BL0801028,Taman Edelweis Bali,Rekreasi,Abang,Kabupaten Karangasem,-8.369278,115.463397,karangasem,True
+BL0801029,Telabah Lantang Desa Muncan,Umum,Abang,Kabupaten Karangasem,-8.432801,115.447941,karangasem,True
+BL0801030,Bali Chocolate Factory,Umum,Abang,Kabupaten Karangasem,-8.483365,115.617103,karangasem,True
+BL0801031,Ketut's Hideaway,Umum,Abang,Kabupaten Karangasem,-8.519445,115.507765,karangasem,True
+BL0801032,The Heaven Garden Lempuyang,Umum,Abang,Kabupaten Karangasem,-8.391703,115.631853,karangasem,True
+BL0801033,Pantai Lipah,Alam,Abang,Kabupaten Karangasem,-8.351029,115.684667,karangasem,True
+BL0801034,Bendungan Yeh Unda Hulu,Umum,Abang,Kabupaten Karangasem,-8.453963,115.451557,karangasem,True
+BL0801035,Pantai Prasi,Alam,Abang,Kabupaten Karangasem,-8.496998,115.613122,karangasem,True
+BL0801036,Menara Suar Gili Selang,Umum,Abang,Kabupaten Karangasem,-8.400738,115.709272,karangasem,True
+BL0801037,Royal Palace on the Water,Umum,Abang,Kabupaten Karangasem,-8.464382,115.631048,karangasem,True
+BL0801038,Bayu Beach Bali. Bebayu,Alam,Abang,Kabupaten Karangasem,-8.325597,115.631636,karangasem,True
+BL0801039,Blue Lagoon Beach,Alam,Abang,Kabupaten Karangasem,-8.529851,115.513103,karangasem,True
+BL0801040,Hidden Green Kayoan,Umum,Abang,Kabupaten Karangasem,-8.425828,115.594106,karangasem,True
+BL0801041,Pantai Jemeluk,Alam,Abang,Kabupaten Karangasem,-8.338144,115.660296,karangasem,True
+BL0801042,Batu Manak,Umum,Abang,Kabupaten Karangasem,-8.40013,115.710858,karangasem,True
+BL0801043,Pelabuhan Amuk,Umum,Abang,Kabupaten Karangasem,-8.517692,115.506881,karangasem,True
+BL0801044,Virgin Beach,Alam,Abang,Kabupaten Karangasem,-8.501448,115.610542,karangasem,True
+BL0801045,Agrowisata Abian Salak,Umum,Abang,Kabupaten Karangasem,-8.441318,115.519685,karangasem,True
+BL0801046,Pura Penataran Agung Lempuyang,Budaya,Abang,Kabupaten Karangasem,-8.391788,115.631556,karangasem,True
+BL0801047,Pemandian Umum Tukad Arca,Umum,Abang,Kabupaten Karangasem,-8.407587,115.429629,karangasem,True
+BL0801048,Taman Bunga Teratai,Rekreasi,Abang,Kabupaten Karangasem,-8.510595,115.572353,karangasem,True
+BL0801049,Telaga Waja Waterfall,Alam,Abang,Kabupaten Karangasem,-8.446048,115.434422,karangasem,True
+BL0801050,Lahangan Sweet,Umum,Abang,Kabupaten Karangasem,-8.371877,115.638583,karangasem,True
+BL0801051,Bali Countryside Sidemen,Umum,Abang,Kabupaten Karangasem,-8.505544,115.425761,karangasem,True
+BL0801052,Bukit Asmara,Alam,Abang,Kabupaten Karangasem,-8.460019,115.433524,karangasem,True
+BL0801053,Bukit Asah Bali - Tempat Camping di Bali,Alam,Abang,Kabupaten Karangasem,-8.505087,115.611195,karangasem,True
+BL0801054,Puri Agung Karangasem,Budaya,Abang,Kabupaten Karangasem,-8.443327,115.615911,karangasem,True
+BL0802001,Pantai Jasri,Alam,Bebandem,Kabupaten Karangasem,-8.479354,115.621908,karangasem,True
+BL0802002,Pura Penataran Agung Nangka,Budaya,Bebandem,Kabupaten Karangasem,-8.380535,115.539941,karangasem,True
+BL0802003,Bukit surga,Alam,Bebandem,Kabupaten Karangasem,-8.417601,115.526564,karangasem,True
+BL0802004,Pantai Yeh Malet Kabupaten Karang Asem Bali,Alam,Bebandem,Kabupaten Karangasem,-8.54969,115.484097,karangasem,True
+BL0802005,Obyek Wisata Batu Belah Antiga,Umum,Bebandem,Kabupaten Karangasem,-8.514282,115.492465,karangasem,True
+BL0802006,Telaga Surya,Umum,Bebandem,Kabupaten Karangasem,-8.421957,115.430186,karangasem,True
+BL0802007,Bukit Guungan,Alam,Bebandem,Kabupaten Karangasem,-8.503577,115.571546,karangasem,True
+BL0802008,Jro Mangku Pasek Tohjiwa MPTH,Umum,Bebandem,Kabupaten Karangasem,-8.3885,115.511136,karangasem,True
+BL0802009,Gunung Agung Bali,Alam,Bebandem,Kabupaten Karangasem,-8.343304,115.50751,karangasem,True
+BL0802010,Bendungan Kastala,Umum,Bebandem,Kabupaten Karangasem,-8.446682,115.561643,karangasem,True
+BL0802011,"Pondok GunGGunG - Socio, Art, Cultural & Natural Creative Hub",Budaya,Bebandem,Kabupaten Karangasem,-8.434677,115.516941,karangasem,True
+BL0802012,Pancoran Pengelukatan Sapta Gangga,Umum,Bebandem,Kabupaten Karangasem,-8.477386,115.588192,karangasem,True
+BL0802013,Bukit cemara,Alam,Bebandem,Kabupaten Karangasem,-8.407733,115.519216,karangasem,True
+BL0802014,Tanjung Beach,Alam,Bebandem,Kabupaten Karangasem,-8.459363,115.639261,karangasem,True
+BL0802015,Sibetan Rice Terrace,Umum,Bebandem,Kabupaten Karangasem,-8.436981,115.533557,karangasem,True
+BL0802016,Kantor Wisata Dukuh Lestari,Budaya,Bebandem,Kabupaten Karangasem,-8.451952,115.522517,karangasem,True
+BL0802017,Mt Agung Community Guides,Umum,Bebandem,Kabupaten Karangasem,-8.369234,115.503019,karangasem,True
+BL0802018,Pantai Candidasa,Alam,Bebandem,Kabupaten Karangasem,-8.514373,115.579515,karangasem,True
+BL0802019,Bukit Pemukuran,Alam,Bebandem,Kabupaten Karangasem,-8.455768,115.525451,karangasem,True
+BL0803001,Tirta Ujung Water Spring,Umum,Karangasem,Kabupaten Karangasem,-8.463806,115.626034,karangasem,True
+BL0803002,Mata Air Asam,Umum,Karangasem,Kabupaten Karangasem,-8.377299,115.656687,karangasem,True
+BL0803003,Pantai Payung Teduh,Alam,Karangasem,Kabupaten Karangasem,-8.487292,115.6165,karangasem,True
+BL0803004,Destinasi Karangasem,Umum,Karangasem,Kabupaten Karangasem,-8.4498,115.627313,karangasem,True
+BL0803005,Japanese Ship Wreck Point,Umum,Karangasem,Kabupaten Karangasem,-8.364651,115.700659,karangasem,True
+BL0803006,"Virgin Beach, Karangasem, Bali",Alam,Karangasem,Kabupaten Karangasem,-8.501408,115.61054,karangasem,True
+BL0803007,KENCANA RIVER SIDE,Umum,Karangasem,Kabupaten Karangasem,-8.425299,115.436041,karangasem,True
+BL0803008,"Pantai Bugbug, Manggis, Karangasem",Alam,Karangasem,Kabupaten Karangasem,-8.505833,115.600381,karangasem,True
+BL0804001,Savana Tianyar,Umum,Kubu,Kabupaten Karangasem,-8.225012,115.507786,karangasem,True
+BL0804002,Pantai Baturinggit,Alam,Kubu,Kabupaten Karangasem,-8.243157,115.568302,karangasem,True
+BL0804003,Pantai Labuan Jelung,Alam,Kubu,Kabupaten Karangasem,-8.191081,115.493445,karangasem,True
+BL0804004,Pantai Ketapang Mas Tianyar,Alam,Kubu,Kabupaten Karangasem,-8.199571,115.504697,karangasem,True
+BL0804005,bukit asah,Alam,Kubu,Kabupaten Karangasem,-8.496819,115.603631,karangasem,True
+BL0804006,Beduran view,Umum,Kubu,Kabupaten Karangasem,-8.176438,115.442748,karangasem,True
+BL0804007,Pantai Tulamben Kubu,Alam,Kubu,Kabupaten Karangasem,-8.263468,115.585561,karangasem,True
+BL0804008,Pura Manik Kembar (Kahyangan Jagat),Budaya,Kubu,Kabupaten Karangasem,-8.310101,115.621844,karangasem,True
+BL0804009,Munduk Cinta Tulamben,Umum,Kubu,Kabupaten Karangasem,-8.287667,115.598642,karangasem,True
+BL0804010,Bukit Dap Dap,Alam,Kubu,Kabupaten Karangasem,-8.323426,115.578948,karangasem,True
+BL0804011,Utari Garden,Budaya,Kubu,Kabupaten Karangasem,-8.251721,115.573176,karangasem,True
+BL0804012,Savana Nusu,Umum,Kubu,Kabupaten Karangasem,-8.248815,115.541414,karangasem,True
+BL0804013,Pura Agung Besakih,Budaya,Kubu,Kabupaten Karangasem,-8.373998,115.452557,karangasem,True
+BL0804014,Pantai Tukad Sayung,Alam,Kubu,Kabupaten Karangasem,-8.240998,115.565958,karangasem,True
+BL0804015,Tulamben Beach Viewpoint,Alam,Kubu,Kabupaten Karangasem,-8.275667,115.593045,karangasem,True
+BL0805001,Pantai Wates Yeh Malet,Alam,Manggis,Kabupaten Karangasem,-8.550248,115.480658,karangasem,True
+BL0805002,Sengkidu Beach,Alam,Manggis,Kabupaten Karangasem,-8.504812,115.553876,karangasem,True
+BL0805003,Pantai Tanah Ampo,Alam,Manggis,Kabupaten Karangasem,-8.507756,115.513838,karangasem,True
+BL0805004,Pantai Candidasa,Alam,Manggis,Kabupaten Karangasem,-8.508629,115.564478,karangasem,True
+BL0805005,"Sunrise Pantai Ujung Pesisi, Karangasem. Bali",Alam,Manggis,Kabupaten Karangasem,-8.465071,115.632706,karangasem,True
+BL0805006,Bukit pantira,Alam,Manggis,Kabupaten Karangasem,-8.46564,115.528411,karangasem,True
+BL0805007,Pura Luhur Silayukti,Budaya,Manggis,Kabupaten Karangasem,-8.531064,115.51311,karangasem,True
+BL0805008,Bukit Bulgari,Alam,Manggis,Kabupaten Karangasem,-8.489635,115.547509,karangasem,True
+BL0805009,Pantai buitan,Alam,Manggis,Kabupaten Karangasem,-8.500443,115.531846,karangasem,True
+BL0805010,Pantai Nyuh Gading Mendira,Alam,Manggis,Kabupaten Karangasem,-8.505206,115.544985,karangasem,True
+BL0805011,Virgin Beach Karangasem Bali,Alam,Manggis,Kabupaten Karangasem,-8.497929,115.611974,karangasem,True
+BL0805012,Dulkaso (Dulukauh Sogsogan),Umum,Manggis,Kabupaten Karangasem,-8.476105,115.530034,karangasem,True
+BL0805013,Pantai Pasih Kelod,Alam,Manggis,Kabupaten Karangasem,-8.505829,115.599625,karangasem,True
+BL0805014,Snorkeling Blue Lagoon Amuk bay,Umum,Manggis,Kabupaten Karangasem,-8.521836,115.511649,karangasem,True
+BL0805015,Patung Manggis,Umum,Manggis,Kabupaten Karangasem,-8.492869,115.524449,karangasem,True
+BL0805016,Sawah Agung,Alam,Manggis,Kabupaten Karangasem,-8.449188,115.558312,karangasem,True
+BL0805017,Bukit cinta,Alam,Manggis,Kabupaten Karangasem,-8.492581,115.597626,karangasem,True
+BL0805018,Pantai Bangklangan Perasi,Alam,Manggis,Kabupaten Karangasem,-8.495455,115.612499,karangasem,True
+BL0805019,Batu Engsel Waterfall,Alam,Manggis,Kabupaten Karangasem,-8.466929,115.480633,karangasem,True
+BL0806001,Pemandian Dauh Dalem Rendang,Umum,Rendang,Kabupaten Karangasem,-8.432214,115.423223,karangasem,True
+BL0806002,Air terjun cebure / cebure waterfall,Alam,Rendang,Kabupaten Karangasem,-8.438879,115.435415,karangasem,True
+BL0806003,Bukit Jambul,Alam,Rendang,Kabupaten Karangasem,-8.476983,115.400856,karangasem,True
+BL0806004,Pura Panca Tirta ᬧᬸᬭᬧᬜ᭄ᬘᬢᬶᬃᬢ᭟,Budaya,Rendang,Kabupaten Karangasem,-8.444471,115.421202,karangasem,True
+BL0806005,Pura Gelap Besakih,Budaya,Rendang,Kabupaten Karangasem,-8.372184,115.454916,karangasem,True
+BL0806006,Pura Tirta Pingit Besakih,Budaya,Rendang,Kabupaten Karangasem,-8.365065,115.463443,karangasem,True
+BL0806007,Pura Pengubengan Besakih ᬧᬸᬭᬧᭂᬗᬸᬩᭂᬗᬦ᭄ᬩᭂᬲᬓᬶᬄ᭟,Budaya,Rendang,Kabupaten Karangasem,-8.36377,115.461383,karangasem,True
+BL0806008,Pura Goa Raja,Alam,Rendang,Kabupaten Karangasem,-8.376656,115.450556,karangasem,True
+BL0806009,KarangAwesome Hill,Alam,Rendang,Kabupaten Karangasem,-8.496861,115.547057,karangasem,True
+BL0806010,Pura Peninjoan,Budaya,Rendang,Kabupaten Karangasem,-8.367421,115.449829,karangasem,True
+BL0807001,Pantai Sosro,Alam,Selat,Kabupaten Karangasem,-8.483598,115.617079,karangasem,True
+BL0807002,Dekwar Local Guide Mount Agung Trekking Bali,Umum,Selat,Kabupaten Karangasem,-8.370651,115.502875,karangasem,True
+BL0808001,Cungkube,Umum,Sidemen,Kabupaten Karangasem,-8.49453,115.445568,karangasem,True
+BL0808002,SUNSET point in Sidemen,Umum,Sidemen,Kabupaten Karangasem,-8.485658,115.442204,karangasem,True
+BL0808003,Obyek wisata tibu gantung,Umum,Sidemen,Kabupaten Karangasem,-8.483685,115.447423,karangasem,True
+BL0808004,Buah Gangga Waterfall,Alam,Sidemen,Kabupaten Karangasem,-8.492581,115.445807,karangasem,True
+BL0808005,Pura Dwangga,Budaya,Sidemen,Kabupaten Karangasem,-8.463473,115.461092,karangasem,True
+BL0808006,Taman Asta Gangga,Rekreasi,Sidemen,Kabupaten Karangasem,-8.493884,115.4177,karangasem,True
+BL0808007,DARYA SIDEMEN TREKKING,Umum,Sidemen,Kabupaten Karangasem,-8.457673,115.439617,karangasem,True
+BL0808008,Bukit Asaba Globe Bali,Alam,Sidemen,Kabupaten Karangasem,-8.415746,115.53074,karangasem,True
+BL0808009,Taman Asta Gangga,Rekreasi,Sidemen,Kabupaten Karangasem,-8.493884,115.4177,karangasem,True
+BL0808010,Pelangi Traditional Weaving Sidemen,Umum,Sidemen,Kabupaten Karangasem,-8.466669,115.447958,karangasem,True
+BL0808011,Bukit Miasa,Alam,Sidemen,Kabupaten Karangasem,-8.518627,115.418492,karangasem,True
+BL0808012,Pelangi Workshop,Umum,Sidemen,Kabupaten Karangasem,-8.466713,115.447985,karangasem,True
+BL0808013,HOME SIDEMEN WAYAN GERIA,Umum,Sidemen,Kabupaten Karangasem,-8.459583,115.436065,karangasem,True
+BL0808014,Sidemen Trekking,Umum,Sidemen,Kabupaten Karangasem,-8.456948,115.441433,karangasem,True
+BL0808015,Asti's Offering Class,Umum,Sidemen,Kabupaten Karangasem,-8.472819,115.444514,karangasem,True
+BL0808016,EXPERIENCE TREKKING SIDEMEN,Umum,Sidemen,Kabupaten Karangasem,-8.457497,115.439653,karangasem,True
+BL0808017,PURA GUNUNG RNA SIDEMEN,Alam,Sidemen,Kabupaten Karangasem,-8.463721,115.452052,karangasem,True
+BL0808018,Nukad Tangkup,Umum,Sidemen,Kabupaten Karangasem,-8.504364,115.418484,karangasem,True
+BL0808019,"Bendung Irigasi Bajing, Sidemen Karangasem",Umum,Sidemen,Kabupaten Karangasem,-8.471722,115.413519,karangasem,True
+BL0808020,Sidemen Trekking Manik Padang Rice View,Umum,Sidemen,Kabupaten Karangasem,-8.454887,115.441752,karangasem,True
+BL0808021,Pura Bukit Sangkan Gunung,Alam,Sidemen,Kabupaten Karangasem,-8.467109,115.430407,karangasem,True
+BL0808022,Cepik Villa Sidemen,Umum,Sidemen,Kabupaten Karangasem,-8.478972,115.44058,karangasem,True
+BL0808023,Natya River Sidemen,Umum,Sidemen,Kabupaten Karangasem,-8.49811,115.421851,karangasem,True
+BL0808024,SIDEMEN RICE TERRACE,Umum,Sidemen,Kabupaten Karangasem,-8.470251,115.437217,karangasem,True
+BL0808025,Puri Talibeng,Budaya,Sidemen,Kabupaten Karangasem,-8.498604,115.435652,karangasem,True
+BL0808026,Pura Gunung Sari Sidemen,Alam,Sidemen,Kabupaten Karangasem,-8.466852,115.453621,karangasem,True
+BL0808027,Pelepusa Klod Rice View,Umum,Sidemen,Kabupaten Karangasem,-8.458546,115.442124,karangasem,True
+BL0808028,Sidemen Hidden Gems Trekking,Umum,Sidemen,Kabupaten Karangasem,-8.459932,115.44582,karangasem,True
+BL0808029,Sidemen trekking and tour east bali,Umum,Sidemen,Kabupaten Karangasem,-8.457556,115.44146,karangasem,True
+BL0808030,Panorama Sidemen,Umum,Sidemen,Kabupaten Karangasem,-8.476578,115.434963,karangasem,True
+BL0808031,Activities trekking in sidemen,Umum,Sidemen,Kabupaten Karangasem,-8.457807,115.439755,karangasem,True
+BL0901001,Dlod berawah beach,Alam,Jembrana,Kabupaten Jembrana,-8.399243,114.677372,jembrana,True
+BL0901002,Agro Wisata Dan Edukasi Lembah Permai,Umum,Jembrana,Kabupaten Jembrana,-8.338212,114.620391,jembrana,True
+BL0901003,"TDS, Desa Perancak, Jembrana",Umum,Jembrana,Kabupaten Jembrana,-8.405418,114.619332,jembrana,True
+BL0901004,Batu Belah,Umum,Jembrana,Kabupaten Jembrana,-8.294185,114.639244,jembrana,True
+BL0901005,Pantai Karang Impian,Alam,Jembrana,Kabupaten Jembrana,-8.263532,114.478809,jembrana,True
+BL0901006,Obyek Wisata Kolam Rekreasi Delodbrawah,Rekreasi,Jembrana,Kabupaten Jembrana,-8.398535,114.678884,jembrana,True
+BL0901007,MAKAM WALI BALI 7(PITU),Umum,Jembrana,Kabupaten Jembrana,-8.368783,114.623201,jembrana,True
+BL0901008,PutriMas Collection,Umum,Jembrana,Kabupaten Jembrana,-8.352576,114.647286,jembrana,True
+BL0901009,Pantai Cupel 1,Alam,Jembrana,Kabupaten Jembrana,-8.372711,114.565732,jembrana,True
+BL0901010,KOLAM PANCING BAYU SEGARA,Umum,Jembrana,Kabupaten Jembrana,-8.383958,114.635784,jembrana,True
+BL0901011,"Agrowisata Munduk Nangka Desa Berangbang, Tangimeyeh",Umum,Jembrana,Kabupaten Jembrana,-8.313464,114.608856,jembrana,True
+BL0901012,Monumen Operasi Lintas Laut Jawa - Bali,Alam,Jembrana,Kabupaten Jembrana,-8.192908,114.44332,jembrana,True
+BL0901013,Sidi Tapa Waterfall,Alam,Jembrana,Kabupaten Jembrana,-8.35512,114.705363,jembrana,True
+BL0901014,PUNCAK TIRTA hidden gems,Umum,Jembrana,Kabupaten Jembrana,-8.379818,114.885496,jembrana,True
+BL0901015,Pura Luhur Rambut Siwi,Budaya,Jembrana,Kabupaten Jembrana,-8.403124,114.765816,jembrana,True
+BL0901016,Museum Manusia Purba Gilimanuk,Budaya,Jembrana,Kabupaten Jembrana,-8.167677,114.440644,jembrana,True
+BL0901017,Pantai Cupel,Alam,Jembrana,Kabupaten Jembrana,-8.356061,114.548948,jembrana,True
+BL0901018,Kampung Coklat jembrana,Umum,Jembrana,Kabupaten Jembrana,-8.332496,114.679741,jembrana,True
+BL0901019,Pantai Medewi,Alam,Jembrana,Kabupaten Jembrana,-8.419826,114.80521,jembrana,True
+BL0901020,D'ABIANsy waterpark,Rekreasi,Jembrana,Kabupaten Jembrana,-8.37632,114.691506,jembrana,True
+BL0901021,Pantai Dlod Berawah,Alam,Jembrana,Kabupaten Jembrana,-8.399063,114.677286,jembrana,True
+BL0901022,Kurma Asih Sea Turtle Conservation Center,Umum,Jembrana,Kabupaten Jembrana,-8.40405,114.609549,jembrana,True
+BL0901023,Pantai Melaya,Alam,Jembrana,Kabupaten Jembrana,-8.289392,114.498248,jembrana,True
+BL0901024,Manistutu Camping Ground,Umum,Jembrana,Kabupaten Jembrana,-8.277855,114.605394,jembrana,True
+BL0901025,Pengambengan Sunset View,Umum,Jembrana,Kabupaten Jembrana,-8.387403,114.570497,jembrana,True
+BL0901026,Pantai Baluk Rening,Alam,Jembrana,Kabupaten Jembrana,-8.350825,114.545895,jembrana,True
+BL0901027,Air Terjun Kayangan Sawe,Alam,Jembrana,Kabupaten Jembrana,-8.332804,114.639618,jembrana,True
+BL0901028,"Air Terjun Bidadari, Jembrana",Alam,Jembrana,Kabupaten Jembrana,-8.342738,114.643228,jembrana,True
+BL0901029,Bali Island Coco,Umum,Jembrana,Kabupaten Jembrana,-8.397868,114.647558,jembrana,True
+BL0901030,Ekowisata Tracking Mangrove,Umum,Jembrana,Kabupaten Jembrana,-8.398619,114.62144,jembrana,True
+BL0901031,Taman Prasasti,Rekreasi,Jembrana,Kabupaten Jembrana,-8.343857,114.619936,jembrana,True
+BL0901032,Wisata Puncak JR Jembrana Bali,Umum,Jembrana,Kabupaten Jembrana,-8.301145,114.661746,jembrana,True
+BL0901033,"Pantai Karangsewu, Balai Taman Nasional Bali Barat",Alam,Jembrana,Kabupaten Jembrana,-8.171315,114.444354,jembrana,True
+BL0901034,Wisata,Umum,Jembrana,Kabupaten Jembrana,-8.360635,114.616519,jembrana,True
+BL0901035,Nirwana Garden Bali,Umum,Jembrana,Kabupaten Jembrana,-8.331293,114.639645,jembrana,True
+BL0901036,Taman Pecangakan - Negara,Rekreasi,Jembrana,Kabupaten Jembrana,-8.35812,114.636788,jembrana,True
+BL0901037,Puri Agung Negara Jembrana,Budaya,Jembrana,Kabupaten Jembrana,-8.36001,114.621304,jembrana,True
+BL0901038,ᬢ᭄ᬫ᭄ᬧ᭄ ᬓ᭄ᬱᬢ᭄ᬭᬶᬬ ᬓᬸᬲᬸᬫ ᬫᬦ᭄ᬤᬮ ᬦᬾᬕᬭ᭟ Taman Makam Pahlawan,Rekreasi,Jembrana,Kabupaten Jembrana,-8.357977,114.625037,jembrana,True
+BL0901039,Taman Siwa,Rekreasi,Jembrana,Kabupaten Jembrana,-8.163161,114.437595,jembrana,True
+BL0901040,Puncak dingin sandat kembar,Umum,Jembrana,Kabupaten Jembrana,-8.304087,114.691778,jembrana,True
+BL0901041,Pura Perancak,Budaya,Jembrana,Kabupaten Jembrana,-8.401215,114.611072,jembrana,True
+BL0901042,Hutan Belajar Bali Barat,Alam,Jembrana,Kabupaten Jembrana,-8.318818,114.748499,jembrana,True
+BL0901043,Air Terjun Grojogan Yehembang Kauh (entrance),Alam,Jembrana,Kabupaten Jembrana,-8.338924,114.752126,jembrana,True
+BL0901044,Pura Jagatnatha Jembrana,Budaya,Jembrana,Kabupaten Jembrana,-8.35898,114.638239,jembrana,True
+BL0901045,Tempat mancing fenomenal,Umum,Jembrana,Kabupaten Jembrana,-8.394395,114.631069,jembrana,True
+BL0901046,Pantai Tembles,Alam,Jembrana,Kabupaten Jembrana,-8.39597,114.717813,jembrana,True
+BL0901047,Pantai air kuning,Alam,Jembrana,Kabupaten Jembrana,-8.403848,114.651606,jembrana,True
+BL0901048,Puncak Mawar Jembrana Bali,Umum,Jembrana,Kabupaten Jembrana,-8.293804,114.639346,jembrana,True
+BL0901049,Bendungan Benel,Umum,Jembrana,Kabupaten Jembrana,-8.285208,114.604684,jembrana,True
+BL0901050,Gedung Kesenian Dr. Ir. Soekarno,Budaya,Jembrana,Kabupaten Jembrana,-8.359488,114.636285,jembrana,True
+BL0901051,Alas Utama Medewi (AUM),Umum,Jembrana,Kabupaten Jembrana,-8.386533,114.828546,jembrana,True
+BL0901052,"Goa Maria Palasari, Bali",Alam,Jembrana,Kabupaten Jembrana,-8.254874,114.540855,jembrana,True
+BL0901053,BENHIL SEBUAL,Umum,Jembrana,Kabupaten Jembrana,-8.363931,114.655986,jembrana,True
+BL0901054,Perancak Sunset Point,Umum,Jembrana,Kabupaten Jembrana,-8.402602,114.605413,jembrana,True
+BL0901055,Mecha Sunset View,Umum,Jembrana,Kabupaten Jembrana,-8.365717,114.556635,jembrana,True
+BL0901056,Rumah Tenun Jembrana,Umum,Jembrana,Kabupaten Jembrana,-8.357498,114.629527,jembrana,True
+BL0901057,Kolam Naga,Umum,Jembrana,Kabupaten Jembrana,-8.382914,114.716971,jembrana,True
+BL0901058,ᬤᬸᬲᬸᬦ᭄ᬲᭂᬜ᭄ᬚ᭟ Dusun Senja,Umum,Jembrana,Kabupaten Jembrana,-8.291481,114.525497,jembrana,True
+BL0901059,Wisata Gelar River,Umum,Jembrana,Kabupaten Jembrana,-8.29938,114.655314,jembrana,True
+BL0901060,Wisata tibu bunter,Umum,Jembrana,Kabupaten Jembrana,-8.298667,114.669949,jembrana,True
+BL0902001,Teluk Gilimanuk,Umum,Melaya,Kabupaten Jembrana,-8.164432,114.438004,jembrana,True
+BL0902002,Air Terjun Yeh Buah,Alam,Melaya,Kabupaten Jembrana,-8.339388,114.750404,jembrana,True
+BL0902003,Paragon View,Umum,Melaya,Kabupaten Jembrana,-8.169279,114.433219,jembrana,True
+BL0902004,YMC Waterfall,Alam,Melaya,Kabupaten Jembrana,-8.35225,114.72067,jembrana,True
+BL0902005,Tanah Lot,Budaya,Melaya,Kabupaten Jembrana,-8.169761,114.4338,jembrana,True
+BL0902006,Kubu Mengkeb Villa,Umum,Melaya,Kabupaten Jembrana,-8.257956,114.535177,jembrana,True
+BL0902007,ᬅᬜ᭄ᬚᬸᬗᬦ᭄ᬘᭂᬃᬤᬲ᭄ᬓᭀᬦ᭄ᬲᭂᬃᬧᬲᬶᬫᭂᬮᬬ᭟ Anjungan Cerdas Konservasi Melaya,Umum,Melaya,Kabupaten Jembrana,-8.222253,114.451701,jembrana,True
+BL0902008,ᬕ᭄ᬭᭀᬚᭀᬕᬦ᭄᭟ Grojogan waterfall,Alam,Melaya,Kabupaten Jembrana,-8.22723,114.511449,jembrana,True
+BL0902009,Gapura Gilimanuk Bali,Budaya,Melaya,Kabupaten Jembrana,-8.165845,114.434569,jembrana,True
+BL0902010,Pantai Pebuahan,Alam,Melaya,Kabupaten Jembrana,-8.342765,114.539285,jembrana,True
+BL0902011,Nyiur Melambai Family Park,Rekreasi,Melaya,Kabupaten Jembrana,-8.241033,114.513962,jembrana,True
+BL0902012,ᬘᬦ᭄ᬤᬶᬕᭂᬮᬸᬂᬓᭀᬭᬶᬕᬶᬮᬶᬫᬦᬸᬓ᭄᭟ Candi Gelung Kori Gilimanuk,Umum,Melaya,Kabupaten Jembrana,-8.180541,114.438479,jembrana,True
+BL0902013,Tuwed Mangrove Park,Rekreasi,Melaya,Kabupaten Jembrana,-8.326412,114.519491,jembrana,True
+BL0902014,PUNCAK TIRTA Manggis Sari,Umum,Melaya,Kabupaten Jembrana,-8.379744,114.885516,jembrana,True
+BL0902015,Patung Taman Nasional Bali Barat,Rekreasi,Melaya,Kabupaten Jembrana,-8.188614,114.441464,jembrana,True
+BL0902016,Pura Sumur Kembar,Budaya,Melaya,Kabupaten Jembrana,-8.216738,114.448449,jembrana,True
+BL0902017,Air Terjun Pegubugan,Alam,Melaya,Kabupaten Jembrana,-8.269386,114.612044,jembrana,True
+BL0902018,Kampoeng Palarejo Selfie Spot Jembrana,Umum,Melaya,Kabupaten Jembrana,-8.251399,114.54596,jembrana,True
+BL0902019,Masjid Besar Al-Mubarok,Umum,Melaya,Kabupaten Jembrana,-8.171916,114.435783,jembrana,True
+BL0902020,Pantai Pekutatan,Alam,Melaya,Kabupaten Jembrana,-8.435689,114.836643,jembrana,True
+BL0902021,Alam Karangsewu,Umum,Melaya,Kabupaten Jembrana,-8.172332,114.441924,jembrana,True
+BL0903001,Istana Jimbarwana,Budaya,Mendoyo,Kabupaten Jembrana,-8.383317,114.71731,jembrana,True
+BL0903002,Pantai Pulukan,Alam,Mendoyo,Kabupaten Jembrana,-8.423989,114.811921,jembrana,True
+BL0903003,Tibu boni tempat permandian alami,Umum,Mendoyo,Kabupaten Jembrana,-8.307128,114.697778,jembrana,True
+BL0903004,Hutan Desa,Alam,Mendoyo,Kabupaten Jembrana,-8.392204,114.841085,jembrana,True
+BL0903005,Pantai Medewi,Alam,Mendoyo,Kabupaten Jembrana,-8.419826,114.80521,jembrana,True
+BL0903006,Wisata Alam Teras Pangkung Jangu,Umum,Mendoyo,Kabupaten Jembrana,-8.367864,114.677626,jembrana,True
+BL0903007,Bayu Dan Mei,Umum,Mendoyo,Kabupaten Jembrana,-8.38734,114.626843,jembrana,True
+BL0903008,KARTIKA CINAWING BEACH,Alam,Mendoyo,Kabupaten Jembrana,-8.457485,114.899215,jembrana,True
+BL0903009,Monumen Nasional Nusamara,Budaya,Mendoyo,Kabupaten Jembrana,-8.362142,114.786447,jembrana,True
+BL0903010,Pondok BluePo,Umum,Mendoyo,Kabupaten Jembrana,-8.375412,114.703336,jembrana,True
+BL0903011,Teras Pangkung Jangu,Umum,Mendoyo,Kabupaten Jembrana,-8.332713,114.685141,jembrana,True
+BL0903012,DERIK KREASI,Umum,Mendoyo,Kabupaten Jembrana,-8.364094,114.741325,jembrana,True
+BL0903013,LOVE GARDEN,Umum,Mendoyo,Kabupaten Jembrana,-8.389564,114.774782,jembrana,True
+BL0904001,Pantai pabrik sumina,Alam,Negara,Kabupaten Jembrana,-8.375998,114.568637,jembrana,True
+BL0904002,Taman Sangkur,Rekreasi,Negara,Kabupaten Jembrana,-8.357787,114.621529,jembrana,True
+BL0904003,UPTD Kebun Raya Jagatnatha,Umum,Negara,Kabupaten Jembrana,-8.358586,114.639016,jembrana,True
+BL0904004,Desa Wisata Ekasari,Umum,Negara,Kabupaten Jembrana,-8.262325,114.531345,jembrana,True
+BL0904005,Pura Jati Jembrana,Budaya,Negara,Kabupaten Jembrana,-8.392708,114.587163,jembrana,True
+BL0904006,Wisata Sungai Mdk.tumpeng,Umum,Negara,Kabupaten Jembrana,-8.301423,114.612495,jembrana,True
+BL0905001,Pokdarwis semaya pekutatan,Umum,Pekutatan,Kabupaten Jembrana,-8.437933,114.851969,jembrana,True
+BL0905002,Tukad medewi,Umum,Pekutatan,Kabupaten Jembrana,-8.39387,114.823315,jembrana,True
+BL0905003,Kelapa Beach,Alam,Pekutatan,Kabupaten Jembrana,-8.435194,114.830814,jembrana,True

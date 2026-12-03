@@ -1,0 +1,19 @@
+{
+  "kandidat_kolom_pii": [],
+  "kolom_perlu_peninjauan": [
+    "latitude",
+    "longitude",
+    "link_google_maps",
+    "link_gambar"
+  ],
+  "hasil_scan_email": {
+    "id_tempat": 0,
+    "nama_tempat_wisata": 0,
+    "kategori": 0,
+    "kecamatan": 0,
+    "kabupaten_kota": 0,
+    "link_google_maps": 0,
+    "link_gambar": 0
+  },
+  "tanggal": "2026-12-04T05:08:04.453314+08:00"
+}

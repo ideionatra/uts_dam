@@ -1,0 +1,11 @@
+indikator,hasil
+Jumlah data mentah Kaggle,1452
+Jumlah destinasi setelah cleaning,1452
+Jumlah baris setelah merge API,1452
+Jumlah baris setelah merge Wikipedia,1452
+Duplikasi ID destinasi final,0
+Duplikasi seluruh baris final,0
+Destinasi cocok dengan API,1452
+Destinasi cocok dengan Wikipedia,1452
+Ketinggian tidak tersedia,0
+Wilayah tidak cocok,0
