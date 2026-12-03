@@ -1,0 +1,89 @@
+{
+  "judul": "Integrasi Data Destinasi Wisata Bali dan Karakteristik Geografis",
+  "tanggal_pembuatan": "2026-12-04T05:40:52.088291+08:00",
+  "file": "data\\process\\destinasi_wisata_bali_final.csv",
+  "jumlah_baris": 1452,
+  "jumlah_kolom": 18,
+  "primary_key": "id_tempat",
+  "duplikasi_primary_key": 0,
+  "md5": "df6c4c4f5b26190da1e77f3fed9cbca5",
+  "sumber": {
+    "kaggle": "https://www.kaggle.com/datasets/bertnardomariouskono/bali-tourist-destinations",
+    "api": "https://api.open-meteo.com/v1/elevation",
+    "wikipedia": "https://en.wikipedia.org/wiki/List_of_regencies_and_cities_in_Bali"
+  },
+  "lisensi_sumber": {
+    "kaggle": "Apache 2.0",
+    "api": "CC BY 4.0; Copernicus DEM GLO-90 attribution required",
+    "wikipedia": "CC BY-SA 4.0"
+  },
+  "atribusi": [
+    "Bali Tourist Destinations, Kaggle",
+    "Open-Meteo.com",
+    "Copernicus DEM GLO-90",
+    "https://doi.org/10.5270/ESA-c5d3d65",
+    "Wikipedia contributors"
+  ],
+  "periode": {
+    "kaggle": "Versi 2026",
+    "elevasi": "Copernicus DEM 2021 release",
+    "penduduk": "Juni 2022"
+  },
+  "merge": [
+    {
+      "key": [
+        "latitude",
+        "longitude"
+      ],
+      "validate": "many_to_one",
+      "how": "left"
+    },
+    {
+      "key": [
+        "wilayah_key"
+      ],
+      "validate": "many_to_one",
+      "how": "left"
+    }
+  ],
+  "missing_values": {
+    "id_tempat": 0,
+    "nama_tempat_wisata": 0,
+    "kategori": 0,
+    "kecamatan": 0,
+    "kabupaten_kota": 0,
+    "latitude": 0,
+    "longitude": 0,
+    "wilayah_key": 0,
+    "koordinat_valid": 0,
+    "elevation_m": 0,
+    "status_merge_api": 0,
+    "wilayah_wikipedia": 0,
+    "luas_km2": 0,
+    "jumlah_penduduk_2022": 0,
+    "jumlah_kecamatan": 0,
+    "status_merge_wiki": 0,
+    "kepadatan_penduduk_2022": 0,
+    "kelompok_elevasi": 0
+  },
+  "tipe_data": {
+    "id_tempat": "string",
+    "nama_tempat_wisata": "str",
+    "kategori": "str",
+    "kecamatan": "str",
+    "kabupaten_kota": "str",
+    "latitude": "float64",
+    "longitude": "float64",
+    "wilayah_key": "str",
+    "koordinat_valid": "bool",
+    "elevation_m": "float64",
+    "status_merge_api": "category",
+    "wilayah_wikipedia": "str",
+    "luas_km2": "float64",
+    "jumlah_penduduk_2022": "int64",
+    "jumlah_kecamatan": "int64",
+    "status_merge_wiki": "category",
+    "kepadatan_penduduk_2022": "float64",
+    "kelompok_elevasi": "category"
+  }
+}
